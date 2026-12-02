@@ -43,7 +43,7 @@ Benzer sorulara verilen yanıtlar çoğu zaman birbirine çok yakındır. Yapay 
 
 ## 5. Sık sorulan sorulara ilk yanıt
 
-Web sitesinde ya da mesajlaşma kanallarında; çalışma saatleri, fiyatlandırma mantığı, randevu süreci gibi sık sorulan sorulara ilk yanıtı veren asistanlar kurulabilir. İyi kurulmuş bir asistan, cevaplayamadığı ya da hassas olan soruları ekibinize aktarır. Amaç müşteriyi bir robotla baş başa bırakmak değil, ekibinizin zamanını gerçekten insan gerektiren konuşmalara ayırmaktır.
+Web sitesinde ya da mesajlaşma kanallarında; çalışma saatleri, fiyatlandırma mantığı, randevu süreci gibi sık sorulan sorulara ilk yanıtı veren asistanlar kurulabilir. İyi kurulmuş bir asistan, cevaplayamadığı ya da hassas olan soruları ekibinize aktarır. Amaç müşteriyi bir robotla baş başa bırakmak değil, ekibinizin zamanını gerçekten insan gerektiren konuşmalara ayırmaktır. Hangi mesajların otomatikleştirilip hangilerinin çalışana bırakılacağını [yapay zeka ile müşteri hizmetleri](/blog/yapay-zeka-ile-musteri-hizmetleri/) yazımızda anlattık.
 
 ## 6. Sosyal medya ve blog için ilk taslak
 

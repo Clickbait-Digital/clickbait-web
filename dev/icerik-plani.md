@@ -35,7 +35,7 @@ Hedef kelimeler: ankara web tasarım, ankara web tasarım firmaları, web sitesi
 | ✅ | Aylık sosyal medya içerik planı nasıl hazırlanır? (24 Eki, → /sosyal-medya-yonetimi/) | sosyal medya içerik planı |
 | ✅ | Açık hava reklamı nedir? Billboard, raket ve megalight rehberi (23 Eki, → /ankara-reklam-ajansi/) | açık hava reklamı |
 | ✅ | Web sitenizi yenilerken Google sıralamasını kaybetmemek (22 Eki, /blog/web-sitesi-yenilerken-google-siralamasini-korumak/) | web sitesi yenileme |
-| ⏳ | Ankara'da web tasarım firması seçerken sorulacak 12 soru | ankara web tasarım firmaları |
+| ✅ | Ankara'da web tasarım firması seçerken sorulacak 12 soru (2.12.2026) | ankara web tasarım firmaları |
 
 ## 3. Dijital pazarlama → /dijital-pazarlama/
 Hedef kelimeler: ankara dijital pazarlama ajansı, google ads ajansı ankara, seo ankara, google reklam vermek, yerel seo, google işletme profili
