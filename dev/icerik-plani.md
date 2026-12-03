@@ -69,7 +69,7 @@ Hedef kelimeler: logo tasarımı ankara, kurumsal kimlik nedir, kurumsal kimlik 
 | Durum | Yazı | Ana kelime |
 |---|---|---|
 | ✅ | Kurumsal kimlik nedir, neleri kapsar? (16.11.2026) | kurumsal kimlik nedir |
-| ⏳ | Logo tasarlatırken teslim almanız gereken dosyalar | logo dosya formatları |
+| ✅ | Logo tasarlatırken teslim almanız gereken 9 dosya (3.12.2026) | logo dosya formatları |
 
 ---
 

@@ -24,7 +24,7 @@ Sık karıştırılan iki kavram da şunlardır: **Marka kimliği** markanın de
 
 ## Kurumsal kimliğin 8 parçası
 
-1. **Logo:** Markanın imzasıdır. İyi bir logonun yatay ve dikey kullanımı, tek renkli hâli ve küçük boyutlarda kullanılacak simge hâli de hazırlanır. Tarayıcı sekmesindeki birkaç milimetrelik simgede de, bir binanın cephesinde de okunabilmelidir.
+1. **Logo:** Markanın imzasıdır. İyi bir logonun yatay ve dikey kullanımı, tek renkli hâli ve küçük boyutlarda kullanılacak simge hâli de hazırlanır. Tarayıcı sekmesindeki birkaç milimetrelik simgede de, bir binanın cephesinde de okunabilmelidir. Tasarım bittiğinde hangi logo dosyalarını istemeniz gerektiğini [logo tasarlatırken teslim almanız gereken 9 dosya](/blog/logo-tasarim-teslim-dosyalari/) yazımızda listeledik.
 2. **Renk paleti:** Ana renkler ve yardımcı renkler, her biri için baskıda (CMYK), ekranda (RGB ve HEX) ve gerekiyorsa Pantone karşılığıyla birlikte tanımlanır. Renk kodları yazılı olmazsa her matbaa ve her tasarımcı rengi farklı yorumlar.
 3. **Yazı tipleri:** Başlıklar ve metinler için hangi yazı tiplerinin kullanılacağı belirlenir. Web sitesi ve sunumlar için de kullanılabilen, lisansı uygun yazı tipleri seçmek sonradan çıkacak sorunları önler.
 4. **Görsel dil, ikonlar ve fotoğraf tarzı:** Fotoğrafların nasıl çekileceği (doğal ışık mı, stüdyo mu), illüstrasyon kullanılıp kullanılmayacağı ve ikonların çizgi kalınlığı gibi kurallar markanın her yerde aynı karakterde görünmesini sağlar.
