@@ -8,6 +8,7 @@ kume: dijital-pazarlama
 etiket: DİJİTAL PAZARLAMA
 kapak: Adım adım rehber
 simge: hedef
+guncelleme: 2026-12-04
 kisa_cevap: Instagram reklamı vermenin iki yolu vardır: profildeki bir gönderiyi "Öne çıkar" düğmesiyle tanıtmak ya da Meta Reklam Yöneticisi'nden kampanya kurmak. Sağlıklı bir başlangıç için hesabınızı profesyonel hesaba çevirip bir Meta işletme hesabına bağlayın, kampanya hedefini seçin, kitleyi ve bütçeyi belirleyin, reklamı hazırlayıp yayına alın ve sonuçları ölçerek iyileştirin.
 ---
 Instagram'da reklam vermek teknik olarak birkaç dakikalık bir iş. Bir gönderinin altındaki "Öne çıkar" düğmesine basıp bütçe girmeniz yeterli. Zor olan kısım, reklamın gerçekten müşteri getirmesi: doğru kişilere gösterilmesi, durup bakılacak bir görselle çıkması ve bütçenin sonuç vermeyen yerlere harcanmaması.
@@ -22,6 +23,18 @@ Instagram reklamı vermenin iki yolu var:
 - **Meta Reklam Yöneticisi:** Instagram ve Facebook reklamlarının birlikte yönetildiği paneldir. Kampanya hedefini, kitleyi, reklamın nerede görüneceğini ve ölçümü çok daha ayrıntılı ayarlamanızı sağlar. Aynı anda birden fazla görseli ve kitleyi deneyebilirsiniz.
 
 Bir etkinliği duyurmak ya da beğenilen bir gönderiyi daha fazla kişiye göstermek için "Öne çıkar" yeterli olabilir. Düzenli müşteri kazanmak, mesaj ya da form toplamak ve bütçenin karşılığını görmek istiyorsanız Reklam Yöneticisi'ni kullanmanızı öneririz. Aşağıdaki adımlar Reklam Yöneticisi'ne göre anlatıldı. Çoğu "Öne çıkar" için de geçerli.
+
+## Telefondan Instagram reklamı nasıl verilir?
+
+En hızlı yol, Instagram uygulamasındaki "Öne çıkar" düğmesidir. Hesabınız profesyonel hesapsa adımlar şöyledir:
+
+1. Profilinizde tanıtmak istediğiniz gönderiyi ya da reels videosunu açın ve altındaki **"Öne çıkar"** düğmesine dokunun.
+2. **Hedefi seçin:** Profil ziyaretleri, web sitesi ziyaretleri ya da mesajlar. Müşteri adayı istiyorsanız mesajları ya da web sitesini seçin.
+3. **Kitleyi seçin:** Otomatik kitle yerine kendi kitlenizi oluşturup konumu, yaş aralığını ve ilgi alanlarını belirleyin. Yerel bir işletmeyseniz konumu ilçe ya da adresinizin çevresi olarak daraltın.
+4. **Bütçeyi ve süreyi girin:** Günlük tutarı ve kaç gün yayında kalacağını seçin. İlk denemede kısa bir süre ve küçük bir bütçeyle başlayın.
+5. **Ödeme yöntemini ekleyin** ve gönderiyi öne çıkarın. Reklam incelemeden geçtikten sonra yayına girer.
+
+Seçeneklerin adları uygulamanın sürümüne göre biraz değişebilir. Öne çıkarılan gönderinin sonuçlarını gönderinin altındaki "İstatistikleri gör" bölümünden izleyebilirsiniz. Daha fazla hedef, kitle ve görsel seçeneği için aşağıda anlattığımız Reklam Yöneticisi adımlarını kullanın.
 
 ## Başlamadan önce: hesap hazırlığı
 
@@ -112,6 +125,28 @@ Reklam Yöneticisi'nin gösterdiği rakamlar her zaman gerçek müşteri sayıs�
 - **Her gün değişiklik yapmak:** Meta'nın öğrenme süresini sürekli baştan başlatır.
 - **Reklam hesabını başkasının adına açtırmak:** Ajansla yolunuz ayrıldığında tüm verileri kaybedebilirsiniz.
 - **Mesajlara geç dönmek:** Reklamın getirdiği ilgiyi boşa harcar.
+
+## Sık sorulan sorular
+
+### Instagram reklamı vermek için profesyonel hesap şart mı?
+
+Evet. Reklam vermek ve gönderi istatistiklerini görmek için hesabınızın ayarlardan işletme ya da içerik üreticisi hesabına çevrilmiş olması gerekir. Çevirmek ücretsizdir ve takipçilerinizi etkilemez.
+
+### Reklam ne zaman yayına girer?
+
+Meta her reklamı yayından önce reklam politikalarına göre inceler. İnceleme çoğu zaman kısa sürer, bazen daha uzun sürebilir. İnceleme bitene kadar reklam "İncelemede" olarak görünür.
+
+### Reklamım neden reddedildi?
+
+En sık sebepler; yanıltıcı ya da abartılı vaatler, kişinin özelliklerini hedef alan ifadeler ("Kilolu musunuz?" gibi), izin gerektiren konular (sağlık, finans, konut, alkol) ve görselde çok fazla yazı ya da düşük kalite. Reklam Yöneticisi'nde ret gerekçesi yazar; düzeltip yeniden gönderebilir ya da itiraz edebilirsiniz.
+
+### Takipçi kazanmak için reklam vermeli miyim?
+
+Takipçi sayısı tek başına satış getirmez. Reklamı ölçebileceğiniz bir sonuca (mesaj, form, arama, satış) göre kurmanızı öneririz. Düzenli ve kaliteli içerik paylaşan bir hesap, reklamdan gelen kişileri zaten takipçiye dönüştürür.
+
+### Öne çıkarmak mı, Reklam Yöneticisi mi daha ucuz?
+
+Reklamın maliyeti seçilen yöntemden çok, hedefe, kitleye ve görselin ne kadar ilgi çektiğine bağlıdır. Reklam Yöneticisi daha fazla seçenek sunduğu için bütçeyi sonuç vermeyen kitle ve görsellerden çekmek daha kolaydır. Bütçenin nasıl hesaplanacağını [Google Ads bütçesi nasıl belirlenir?](/blog/google-ads-butcesi-nasil-belirlenir/) yazımızdaki yöntemle Instagram için de uygulayabilirsiniz.
 
 ## Kısa kontrol listesi
 
