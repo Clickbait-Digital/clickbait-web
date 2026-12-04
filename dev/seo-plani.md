@@ -77,7 +77,7 @@ Kural: "ankara seo", "ankara web tasarım" gibi sayfaların hedeflediği aramala
 | ✅ 23 Eki | Açık hava reklamı nedir? Billboard, raket ve megalight rehberi | /ankara-reklam-ajansi/ |
 | ✅ 27 Eki | Küçük işletmeler için dijital pazarlama: nereden başlamalı? 7 adımlık Ankara rehberi | /dijital-pazarlama/ |
 | ✖ | Dil kursları ve eğitim kurumları için dijital pazarlama (sektör sayfası olarak yayında: /egitim-kurumlari-icin-dijital-pazarlama/; ayrı yazı açma, çakışır) | /dijital-pazarlama/ |
-| ⏳ | Emlak ofisleri için Google ve Instagram reklamları | /ankara-instagram-reklam-ajansi/ |
+| ✅ 4 Ara | Emlak ofisleri için Google ve Instagram reklamları (/blog/emlak-ofisleri-icin-google-ve-instagram-reklamlari/; Instagram rehberinden bağlantı) | /ankara-instagram-reklam-ajansi/ |
 | ⏳ | İnşaat firmaları için web sitesi: projeleri doğru göstermek | /web-tasarim/ |
 | ⏳ | Otel ve konaklama işletmeleri için web sitesi ve rezervasyon | /web-tasarim/ |
 

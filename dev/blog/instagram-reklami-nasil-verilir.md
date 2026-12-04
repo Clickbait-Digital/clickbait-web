@@ -57,7 +57,7 @@ Kitle, reklamın kime gösterileceğidir. Reklam Yöneticisi'nde üç tür kitle
 
 Meta son yıllarda kitleyi otomatik genişleten seçenekleri öne çıkarıyor. Bunlar yeterli veri olduğunda iyi sonuç verebilir. Ancak yerel bir işletmeyseniz konum ayarınızın otomatik olarak genişlemediğinden emin olun. Reklamınızın Ankara'da yaşayan kişilere mi, yoksa yalnızca Ankara'yla ilgilenen herkese mi gösterildiğini kontrol edin.
 
-Konut, istihdam, kredi ya da siyasi konularda reklam veriyorsanız Meta ek kurallar uygular ve kampanyayı kurarken bu kategoriyi belirtmenizi isteyebilir. Sağlık ürün ve hizmetlerinin reklamlarında ise hem Meta'nın kuralları hem de Türkiye'deki sağlık tanıtım kuralları geçerlidir.
+Konut, istihdam, kredi ya da siyasi konularda reklam veriyorsanız Meta ek kurallar uygular ve kampanyayı kurarken bu kategoriyi belirtmenizi isteyebilir. Emlak ofisleri için Google ve Instagram reklamlarını nasıl kurduğumuzu [emlak ofisleri için reklam rehberimizde](/blog/emlak-ofisleri-icin-google-ve-instagram-reklamlari/) ayrıca anlattık. Sağlık ürün ve hizmetlerinin reklamlarında ise hem Meta'nın kuralları hem de Türkiye'deki sağlık tanıtım kuralları geçerlidir.
 
 ## 3. Bütçeyi ve süreyi belirleyin
 
