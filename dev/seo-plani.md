@@ -152,7 +152,7 @@ Bundan sonra öncelik: **tıklamayı aramaya çevirmek ve satın almaya yakın k
 | 5 | Kurumsal yapay zeka eğitimi: içerik, süre ve kimler katılmalı? | /yapay-zeka-danismanligi/ | Eğitim yüz yüze/online veriliyor |
 | 6 | Reklam ajansına brief nasıl verilir? | /ankara-reklam-ajansi/ | |
 
-- **Kullanıcının kararı bekleniyor:** SEO sonuç verene kadar küçük bütçeli Google Ads (ör. "ankara web tasarım", "ankara reklam ajansı"). Bütçe harcatan hiçbir şey kullanıcı onayı olmadan açılmaz.
+- Küçük bütçeli Google Ads önerildi; **kullanıcı 4.12.2026: "şimdilik hayır".** Tekrar önerme; kullanıcı kendisi açarsa plan hazırla.
 
 ### Psychology Times makaleleri (12.11.2026 değerlendirmesi)
 PT bize zaten site genelinde bağlantı veriyor (Search Console: 4.870 bağlantı, tek alan adı). Aynı siteden gelen yeni bağlantıların sıralamaya katkısı küçük; asıl değer başka alan adlarında. Bu yüzden genel "psikoloji × pazarlama" dizisi yapılmıyor. Yalnızca **psikologlara yönelik** yazılar değerli: PT okurlarının bir kısmı psikolog (gerçek müşteri adayı) ve konu /psikologlar-icin-web-sitesi/ ile birebir ilgili. Ayda en fazla 1 yazı, metin içinde tek bağlantı, metin yayından önce kullanıcıya gösterilir. PT alt bilgisine dokunma (kullanıcı, 12.11).
