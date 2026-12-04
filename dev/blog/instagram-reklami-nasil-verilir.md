@@ -22,7 +22,7 @@ Instagram reklamı vermenin iki yolu var:
 - **Öne çıkar (gönderiyi tanıtma):** Instagram uygulamasında, profilinizdeki bir gönderinin ya da reels videosunun altındaki "Öne çıkar" düğmesiyle yapılır. Hızlı ve kolaydır. Hedef, kitle ve bütçe seçenekleri sınırlıdır.
 - **Meta Reklam Yöneticisi:** Instagram ve Facebook reklamlarının birlikte yönetildiği paneldir. Kampanya hedefini, kitleyi, reklamın nerede görüneceğini ve ölçümü çok daha ayrıntılı ayarlamanızı sağlar. Aynı anda birden fazla görseli ve kitleyi deneyebilirsiniz.
 
-Bir etkinliği duyurmak ya da beğenilen bir gönderiyi daha fazla kişiye göstermek için "Öne çıkar" yeterli olabilir. Düzenli müşteri kazanmak, mesaj ya da form toplamak ve bütçenin karşılığını görmek istiyorsanız Reklam Yöneticisi'ni kullanmanızı öneririz. Aşağıdaki adımlar Reklam Yöneticisi'ne göre anlatıldı. Çoğu "Öne çıkar" için de geçerli.
+Bir etkinliği duyurmak ya da beğenilen bir gönderiyi daha fazla kişiye göstermek için "Öne çıkar" yeterli olabilir. Düzenli müşteri kazanmak, mesaj ya da form toplamak ve bütçenin karşılığını görmek istiyorsanız Reklam Yöneticisi'ni kullanmanızı öneririz. Aşağıdaki adımlar Reklam Yöneticisi'ne göre anlatıldı. Çoğu "Öne çıkar" için de geçerli. Reklamları kendiniz yönetmekle bir ajansa vermek arasında kararsızsanız [Instagram reklamını kendiniz mi yönetmeli, ajansa mı vermeli?](/blog/instagram-reklami-kendiniz-mi-ajans-mi/) yazımız karar vermenize yardımcı olur.
 
 ## Telefondan Instagram reklamı nasıl verilir?
 

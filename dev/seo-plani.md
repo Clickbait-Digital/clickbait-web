@@ -145,7 +145,7 @@ Bundan sonra öncelik: **tıklamayı aramaya çevirmek ve satın almaya yakın k
 
 | Sıra | Yazı | Bağlanacağı sayfa | Not |
 |---|---|---|---|
-| 1 | Instagram reklamını ajansa mı vermeli, kendiniz mi yönetmeli? | /ankara-instagram-reklam-ajansi/ | En çok okunan yazının okuruna doğrudan karar yazısı; rehberden bağlantı |
+| ✅ 1 | Instagram reklamını kendiniz mi yönetmeli, ajansa mı vermeli? (**4 Ara yayında:** /blog/instagram-reklami-kendiniz-mi-ajans-mi/; 6 soru, karşılaştırma tablosu, 4 SSS) | /ankara-instagram-reklam-ajansi/ | Instagram rehberinden bağlantı |
 | 2 | Google Ads ajansıyla çalışmak: ajans ücreti, reklam bütçesi ve hesap sahipliği | /ankara-google-ads-ajansi/ | Bütçe yazısından bağlantı |
 | 3 | Sosyal medya yönetimi ücretini neler belirler? | /sosyal-medya-yonetimi/ | Rakam yok; kalemler |
 | 4 | E-ticaret sitesi yaptırmanın maliyetini belirleyen kalemler | /ankara-e-ticaret-sitesi/ | WooCommerce yazısından bağlantı |
