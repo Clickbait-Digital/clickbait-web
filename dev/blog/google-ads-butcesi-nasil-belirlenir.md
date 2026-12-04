@@ -1,7 +1,7 @@
 ---
 baslik: Google Ads bütçesi nasıl belirlenir? Hedeften geriye doğru 6 adımlık hesap
-title: Google Ads Bütçesi Nasıl Belirlenir? 6 Adım | Clickbait
-description: Google Ads bütçesi nasıl belirlenir? Hedef müşteri sayısından geriye doğru hesap, tıklama maliyeti, günlük bütçe, test dönemi ve bütçeyi artırma zamanı.
+title: Google Ads Bütçesi Nasıl Belirlenir ve Ayarlanır? 6 Adım | Clickbait
+description: Google Ads'de bütçe nasıl ayarlanır? Hedef müşteri sayısından geriye doğru hesap, tıklama maliyeti, günlük bütçe ayarı, test dönemi ve bütçeyi artırma zamanı.
 ozet: "Google reklamına ayda ne kadar ayırmalıyım?" sorusunun tek bir doğru rakamı yok, ama doğru bir hesabı var. Hedeflediğiniz müşteri sayısından geriye doğru giderek bütçenizi 6 adımda nasıl belirleyeceğinizi anlattık.
 tarih: 2026-10-29
 kume: dijital-pazarlama

@@ -1,7 +1,7 @@
 ---
 baslik: Aylık sosyal medya içerik planı nasıl hazırlanır? 7 adımda örnek takvim
-title: Aylık Sosyal Medya İçerik Planı: 7 Adım | Clickbait
-description: Aylık sosyal medya içerik planı nasıl hazırlanır? Hedef, özel günler, içerik sütunları, paylaşım sıklığı, örnek takvim, onay ve ölçüm: 7 adım.
+title: Aylık Sosyal Medya İçerik Planı ve Takvimi: 7 Adım | Clickbait
+description: Aylık sosyal medya içerik planı ve içerik takvimi nasıl hazırlanır? Hedef, özel günler, içerik sütunları, paylaşım sıklığı, örnek takvim tablosu, onay ve ölçüm.
 ozet: Her gün "bugün ne paylaşsak?" diye düşünmek yerine ayın içeriklerini önceden planlamak hem zaman kazandırır hem de hesabınızı tutarlı kılar. Aylık sosyal medya içerik planını 7 adımda, örnek bir takvim tablosuyla anlattık.
 tarih: 2026-10-24
 kume: sosyal-medya-yonetimi

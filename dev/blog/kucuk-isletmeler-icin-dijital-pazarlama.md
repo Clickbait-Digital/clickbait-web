@@ -1,7 +1,7 @@
 ---
 baslik: Küçük işletmeler için dijital pazarlama: nereden başlamalı? 7 adımlık Ankara rehberi
-title: Küçük İşletmeler İçin Dijital Pazarlama Rehberi | Clickbait
-description: Küçük işletmeler dijital pazarlamaya nereden başlamalı? Hedef, web sitesi ve ölçüm, Google, Instagram, bütçe testi ve aylık takip: 7 adımda Ankara rehberi.
+title: Küçük İşletmeler İçin Dijital Pazarlama: 7 Adımlık Strateji | Clickbait
+description: Küçük işletmeler için dijital pazarlama nereden başlar? Hedef, web sitesi, ölçüm, Google, Instagram, küçük bütçeyle test ve aylık takipten oluşan 7 adımlık strateji.
 ozet: Sınırlı bir bütçeyle her kanala aynı anda girmek yerine doğru sırayla ilerlemek, küçük işletmelerin dijital pazarlamada en çok para kaybettiği hataları önler. Hedeften ölçüme 7 adımda nereden başlayacağınızı anlattık.
 tarih: 2026-10-27
 kume: dijital-pazarlama
