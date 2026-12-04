@@ -99,6 +99,7 @@ Referans logo şeridi tek sıra, sürekli kayan (`<!-- KAYAN ŞERİT -->` … `<
 - Sıradaki yazılar `dev/seo-plani.md` takviminde (hafta 5: "Aylık sosyal medya içerik planı nasıl hazırlanır?"). Search Console (20.10, veri 17.10'a kadar): /ankara-seo/ "ankara seo"da ~20–24. sırada, "yapay zeka danışmanlığı" ~11; bir sonraki iş /ankara-seo/'yu iç bağlantı ve içerikle güçlendirmek.
 
 ## SEO (kullanıcının en önemli önceliği)
+- **Öncelik müşteri getirmek (4.12.2026):** kullanıcı "tıklama var, telefon çalmıyor" dedi. Blog yazılarında konuya göre çağrı kutuları var (`CAGRILAR`, `cagri_kutusu()`); yeni yazılar satın almaya yakın konulardan seçilir (takvim: seo-plani.md → "Müşteri getiren işler"). Raporlarda tıklama/gösterimi değil, arama/WhatsApp ve form sayısını öne koy.
 - **Rakip analizi: `dev/rakip-analizi.md`** (19.10.2026; 11 Ankara aramasında sıramız, rakiplerin yaptıkları, öneriler). Değerlendirme haftalarında aynı aramalarla karşılaştır.
 - **Plan ve kelime haritası: `dev/seo-plani.md`** (12 haftalık takvim, hangi sayfa hangi kelimeyi hedefler, kullanıcının site dışı işleri). Yeni sayfa/yazı açmadan önce kelime haritasına bak, çakışma yaratma; işi bitince planı güncelle.
 - Hedef: önce Ankara aramaları, ikinci olarak uzaktan verilebilen hizmetlerde Türkiye geneli.

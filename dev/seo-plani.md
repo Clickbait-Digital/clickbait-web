@@ -137,6 +137,23 @@ Kurallar:
 | ~18 Kas | **Psychology Times konuk yazısı (3.)**: "Psikologlar sosyal medyada nelere dikkat etmeli? Tanıtım kuralları ve danışan mahremiyeti" (Dijital Psikoloji, Şakir Yavuz adına). Metin içinde tek bağlantı → /psikologlar-icin-web-sitesi/ (bağlantı metni doğal ifade ya da "Clickbait Dijital"; "psikolog web sitesi" gibi anahtar kelime yok). Yayından önce metni kullanıcıya göster. Sonrasında ayda en fazla 1 konuk yazı (bir sonraki ~16 Ara) | psikologlar için web sitesi | ✅ 16 Kas |
 | 9–12 Kas | Değerlendirme ölçümü, /ankara-seo/ kararı, yeni iki haftalık takvim (ertelenenler: araştırmadan sektör analizi, /ankara-e-ticaret-sitesi/ güçlendirme, logolar WebP, KVKK yazısı) | | ⏳ |
 
+### Müşteri getiren işler (4.12.2026, kullanıcı onayladı)
+Kullanıcı: "Bu kadar tıklama ve gösterim var ama telefon bir kez bile çalmadı." Search Console 4 Kas–2 Ara: 170 tıklamanın büyük kısmı "nasıl yapılır" yazılarından (Instagram rehberi 40, Google Ads bütçesi 26); bu okurlar işi kendisi yapmak istiyor. Satın alma niyetli aramalarda ("ankara web tasarım", "ankara seo", "ankara reklam ajansı") sıra 16–50, yani ilk sayfa değil. Telefon/WhatsApp bağlantıları doğru (0507 923 85 75).
+Bundan sonra öncelik: **tıklamayı aramaya çevirmek ve satın almaya yakın konular.**
+- ✅ 4 Ara: Tüm blog yazılarına konuya göre değişen çağrı kutusu (yazının ortasında kısa koyu kutu, sonunda büyük mavi kutu; Hemen ara + WhatsApp, WhatsApp mesajı konuyla dolu gelir). Üreticide `CAGRILAR` / `CAGRI_ANAHTAR`; ön bilgide `cagri:` ile elle seçilebilir. Ölçüm: Analytics `iletisim_tiklama` olayı (yalnızca çerez onayı verenler) + kullanıcının gelen arama/WhatsApp sayısı; ~18 Ara'da kullanıcıya sor.
+- Yazı takvimi bu noktadan itibaren **satın almaya yakın** konulardan (karar, ajans seçimi, maliyet kalemleri; fiyat rakamı yok):
+
+| Sıra | Yazı | Bağlanacağı sayfa | Not |
+|---|---|---|---|
+| 1 | Instagram reklamını ajansa mı vermeli, kendiniz mi yönetmeli? | /ankara-instagram-reklam-ajansi/ | En çok okunan yazının okuruna doğrudan karar yazısı; rehberden bağlantı |
+| 2 | Google Ads ajansıyla çalışmak: ajans ücreti, reklam bütçesi ve hesap sahipliği | /ankara-google-ads-ajansi/ | Bütçe yazısından bağlantı |
+| 3 | Sosyal medya yönetimi ücretini neler belirler? | /sosyal-medya-yonetimi/ | Rakam yok; kalemler |
+| 4 | E-ticaret sitesi yaptırmanın maliyetini belirleyen kalemler | /ankara-e-ticaret-sitesi/ | WooCommerce yazısından bağlantı |
+| 5 | Kurumsal yapay zeka eğitimi: içerik, süre ve kimler katılmalı? | /yapay-zeka-danismanligi/ | Eğitim yüz yüze/online veriliyor |
+| 6 | Reklam ajansına brief nasıl verilir? | /ankara-reklam-ajansi/ | |
+
+- **Kullanıcının kararı bekleniyor:** SEO sonuç verene kadar küçük bütçeli Google Ads (ör. "ankara web tasarım", "ankara reklam ajansı"). Bütçe harcatan hiçbir şey kullanıcı onayı olmadan açılmaz.
+
 ### Psychology Times makaleleri (12.11.2026 değerlendirmesi)
 PT bize zaten site genelinde bağlantı veriyor (Search Console: 4.870 bağlantı, tek alan adı). Aynı siteden gelen yeni bağlantıların sıralamaya katkısı küçük; asıl değer başka alan adlarında. Bu yüzden genel "psikoloji × pazarlama" dizisi yapılmıyor. Yalnızca **psikologlara yönelik** yazılar değerli: PT okurlarının bir kısmı psikolog (gerçek müşteri adayı) ve konu /psikologlar-icin-web-sitesi/ ile birebir ilgili. Ayda en fazla 1 yazı, metin içinde tek bağlantı, metin yayından önce kullanıcıya gösterilir. PT alt bilgisine dokunma (kullanıcı, 12.11).
 - ~18 Kas: Psikologlar sosyal medyada nelere dikkat etmeli? Tanıtım kuralları ve danışan mahremiyeti → /psikologlar-icin-web-sitesi/
