@@ -6,7 +6,7 @@ Metinleri değiştirmek için aşağıdaki HIZMETLER listesini düzenleyip çal�
 
     python3 dev/sayfalar.py
 """
-import json, os, re, datetime, html, sys
+import urllib.parse, json, os, re, datetime, html, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cizimler import cizim, kart_simgesi, blog_kapagi   # açılış bölümündeki hizmete özel çizimler
@@ -1394,6 +1394,47 @@ def kisa_cevap_kutusu(y):
     return (f'<div class="rounded-[24px] bg-sky-50 border border-sky-100 p-5 md:p-6"><p class="!mt-0 text-xs font-bold tracking-widest text-sky-700">KISA CEVAP</p>'
             f'<p class="!mt-2 text-slate-800 font-medium">{e(y["kisa_cevap"])}</p></div>\n')
 
+# Blog yazılarındaki "bunu sizin için yapalım" kutusu: yazının konusuna göre (adres anahtar kelimesi > küme)
+CAGRILAR = {
+  'instagram': ('/ankara-instagram-reklam-ajansi/', 'Instagram reklamınızı biz yönetelim', 'Hedef kitleyi, reklam görsellerini ve bütçeyi Ankara’daki ekibimiz kursun ve yönetsin; siz gelen mesaj ve aramalarla ilgilenin.', 'Instagram reklamı'),
+  'google-ads': ('/ankara-google-ads-ajansi/', 'Google Ads kampanyanızı biz kuralım', 'Kelimeleri, reklam metinlerini ve dönüşüm takibini kuruyor, bütçenizin ne getirdiğini düzenli olarak raporluyoruz.', 'Google Ads'),
+  'seo': ('/ankara-seo/', 'SEO çalışmanızı biz yürütelim', 'Teknik düzeltmelerden içerik üretimine kadar SEO’yu her ay sizin yerinize yürütüyor, gelişmeyi raporluyoruz.', 'SEO'),
+  'reklam': ('/ankara-reklam-ajansi/', 'Reklam kampanyanızı birlikte planlayalım', 'TV, radyo, açık hava ve dijital mecraları tek ekipte planlıyor, tasarımdan uygulamaya kadar yürütüyoruz.', 'reklam kampanyası'),
+  'e-ticaret': ('/ankara-e-ticaret-sitesi/', 'E-ticaret sitenizi biz kuralım', 'Ödeme, kargo ve stok altyapısıyla birlikte satışa hazır bir mağaza kuruyoruz.', 'e-ticaret sitesi'),
+  'web-tasarim': ('/web-tasarim/', 'Web sitenizi biz yapalım', 'Hızlı açılan, Google’da bulunabilen ve ziyaretçiyi aramaya yönlendiren bir site tasarlıyoruz.', 'web sitesi'),
+  'dijital-pazarlama': ('/dijital-pazarlama/', 'Dijital pazarlamanızı biz yürütelim', 'Google, Instagram ve sitenizi tek planda yönetiyor, harcamanın ne getirdiğini düzenli olarak raporluyoruz.', 'dijital pazarlama'),
+  'sosyal-medya-yonetimi': ('/sosyal-medya-yonetimi/', 'Sosyal medyanızı biz yönetelim', 'İçerik planından tasarıma ve paylaşıma kadar hesaplarınızı her ay sizin yerinize yönetiyoruz.', 'sosyal medya yönetimi'),
+  'kreatif-hizmetler': ('/kreatif-hizmetler/', 'Logonuzu ve kurumsal kimliğinizi biz tasarlayalım', 'Logodan kurumsal kimlik kılavuzuna kadar tüm dosyaları eksiksiz teslim ediyoruz.', 'logo ve kurumsal kimlik'),
+  'yapay-zeka-danismanligi': ('/yapay-zeka-danismanligi/', 'Yapay zekayı işletmenize birlikte kuralım', 'Hangi işlerde zaman kazanacağınızı birlikte belirliyor, araçları kurup ekibinizi eğitiyoruz.', 'yapay zeka danışmanlığı'),
+}
+CAGRI_ANAHTAR = [('instagram', 'instagram'), ('emlak', 'instagram'), ('google-ads', 'google-ads'), ('donusum', 'google-ads'), ('woocommerce', 'e-ticaret'),
+                 ('seo', 'seo'), ('geo-', 'seo'), ('google-isletme', 'seo'), ('acik-hava', 'reklam')]
+
+def cagri_kutusu(y, buyuk=False):
+    anahtar = y.get('cagri') or next((c for k, c in CAGRI_ANAHTAR if k in y['adres']), y['kume'])
+    sayfa, baslik, metin, konu = CAGRILAR.get(anahtar, CAGRILAR[y['kume']])
+    wa = WHATSAPP + '?text=' + urllib.parse.quote(f'Merhaba, {konu} hakkında bilgi almak istiyorum.')
+    dugmeler = (f'<div class="!mt-5 flex flex-wrap gap-2">'
+        f'<a href="{TEL_LINK}" class="inline-flex items-center gap-2 rounded-full bg-[#D8F83C] text-black px-5 py-2.5 text-xs font-bold tracking-wider hover:scale-105 transition-all">HEMEN ARA · {TEL_GORUNEN}</a>'
+        f'<a href="{wa}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-white text-slate-900 px-5 py-2.5 text-xs font-bold tracking-wider hover:scale-105 transition-all">WHATSAPP’TAN YAZ ↗</a></div>')
+    if buyuk:
+        return (f'<aside class="cagri on-blue !mt-12 rounded-[24px] p-6 md:p-8 text-white" style="background:linear-gradient(160deg,#0866c9 0%,#1283e8 55%,#48a6fb 100%)" aria-label="Hizmet">'
+                f'<p class="!mt-0 text-xs font-bold tracking-widest text-white/85">BUNU SİZİN İÇİN YAPALIM</p>'
+                f'<p class="!mt-2 text-2xl font-extrabold tracking-tight">{e(baslik)}</p>'
+                f'<p class="!mt-3 text-white leading-relaxed">{e(metin)} Ankara Çayyolu’ndaki ofisimizde ya da online görüşebiliriz; ilk görüşme ücretsiz.</p>{dugmeler}'
+                f'<p class="!mt-4 text-sm"><a href="{sayfa}" class="text-white underline underline-offset-4">Hizmeti incele ↗</a></p></aside>\n')
+    return (f'<aside class="cagri rounded-[24px] bg-[#111315] p-5 md:p-6 text-white" aria-label="Hizmet">'
+            f'<p class="!mt-0 text-xs font-bold tracking-widest text-[#D8F83C]">UĞRAŞMAK İSTEMİYOR MUSUNUZ?</p>'
+            f'<p class="!mt-2 text-lg font-extrabold">{e(baslik)}</p>'
+            f'<p class="!mt-2 text-base text-white/80">{e(metin)}</p>{dugmeler}</aside>\n')
+
+def govdeye_cagri(y):
+    """Kısa kutuyu yazının ortasındaki bir H2'nin önüne koyar (en az 4 H2 varsa)."""
+    g = y['govde']; yerler = [m.start() for m in re.finditer(r'<h2[ >]', g)]
+    if len(yerler) < 4: return g
+    hedef = min(yerler[1:-1], key=lambda i: abs(i - len(g) * 0.45))
+    return g[:hedef] + cagri_kutusu(y) + g[hedef:]
+
 def yazi_sayfasi(y):
     adres = f"/blog/{y['adres']}/"
     gorsel = f"/assets/img/blog/{y['adres']}.jpg"   # dev/kapaklar.py üretir
@@ -1430,8 +1471,8 @@ def yazi_sayfasi(y):
 <main id="icerik" class="py-14 md:py-20 bg-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
     <article class="yazi lg:col-span-8 min-w-0">
-{kisa_cevap_kutusu(y)}{y['govde']}
-<div class="!mt-12 flex gap-4 items-start rounded-[24px] border border-slate-100 bg-[#fafafa] p-5 md:p-6"><img src="{KURUCU['foto_kare']}" alt="" width="96" height="96" loading="lazy" class="w-14 h-14 shrink-0 rounded-full object-cover bg-slate-200"><div><p class="!mt-0 text-xs font-bold tracking-widest text-slate-500">YAZAR</p><p class="!mt-1 font-extrabold text-slate-900">{e(KURUCU['ad'])}</p><p class="!mt-2 text-base text-slate-600">{e(KURUCU['yazar_notu'])}</p><p class="!mt-2 text-sm"><a href="{KURUCU['linkedin']}" target="_blank" rel="noopener">LinkedIn profili ↗</a></p></div></div>
+{kisa_cevap_kutusu(y)}{govdeye_cagri(y)}
+{cagri_kutusu(y, True)}<div class="!mt-12 flex gap-4 items-start rounded-[24px] border border-slate-100 bg-[#fafafa] p-5 md:p-6"><img src="{KURUCU['foto_kare']}" alt="" width="96" height="96" loading="lazy" class="w-14 h-14 shrink-0 rounded-full object-cover bg-slate-200"><div><p class="!mt-0 text-xs font-bold tracking-widest text-slate-500">YAZAR</p><p class="!mt-1 font-extrabold text-slate-900">{e(KURUCU['ad'])}</p><p class="!mt-2 text-base text-slate-600">{e(KURUCU['yazar_notu'])}</p><p class="!mt-2 text-sm"><a href="{KURUCU['linkedin']}" target="_blank" rel="noopener">LinkedIn profili ↗</a></p></div></div>
     </article>
     <aside class="lg:col-span-4">
       <div class="lg:sticky lg:top-8 grid gap-6">
