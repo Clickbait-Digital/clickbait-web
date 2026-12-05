@@ -95,6 +95,6 @@ Test döneminden sonra bütçeyi şu durumda artırın: **talep başına maliyet
 - Aylık bütçeyi 30,4'e bölerek günlük bütçeye çevirin; küçük bütçeyi dar bir alanda kullanın.
 - Birkaç hafta test edin; bütçeyi yalnızca talep başına maliyet hedefinizin altındayken artırın.
 
-Google reklamı mı yoksa SEO mu ile başlamanız gerektiğinden emin değilseniz [Google Ads mi SEO mu?](/blog/google-ads-mi-seo-mu/) yazımıza, dijital pazarlamaya hangi sırayla başlamanız gerektiğine [küçük işletmeler için dijital pazarlama rehberimize](/blog/kucuk-isletmeler-icin-dijital-pazarlama/) göz atabilirsiniz.
+Google reklamı mı yoksa SEO mu ile başlamanız gerektiğinden emin değilseniz [Google Ads mi SEO mu?](/blog/google-ads-mi-seo-mu/) yazımıza, dijital pazarlamaya hangi sırayla başlamanız gerektiğine [küçük işletmeler için dijital pazarlama rehberimize](/blog/kucuk-isletmeler-icin-dijital-pazarlama/) göz atabilirsiniz. Reklamları bir ajansla yürütmeyi düşünüyorsanız ajans ücretinin nasıl belirlendiğini ve hesabın kimin adına açılması gerektiğini [Google Ads ajansıyla çalışmak](/blog/google-ads-ajansiyla-calismak/) yazımızda anlattık.
 
 > Clickbait Dijital olarak Google reklamlarına her zaman bu hesapla başlıyoruz: hedefinizi ve sitenizin talep alma oranını birlikte belirliyor, küçük bir test bütçesiyle gerçek rakamları ölçüyor ve bütçeyi yalnızca talep getiren aramalara yoğunlaştırıyoruz. Ayrıntılar için [Ankara Google Ads ajansı](/ankara-google-ads-ajansi/) sayfamıza bakabilirsiniz. Çayyolu'ndaki ofisimizde yüz yüze görüşebilir, Türkiye'nin her yerinden online çalışabiliriz.
