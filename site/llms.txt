@@ -1,6 +1,6 @@
 # Clickbait Dijital
 
-> Clickbait Dijital, Ankara Çayyolu'nda 2013'ten beri hizmet veren bir dijital ajanstır (resmî unvan: Clickbait Medya Limited Şirketi). Yapay zeka danışmanlığı, web tasarım, dijital pazarlama (Google Ads, Meta reklamları, SEO), sosyal medya yönetimi ve kreatif hizmetler sunar. Ankara'daki işletmelerle yüz yüze, Türkiye'nin her yerinden işletmelerle online çalışır.
+> Clickbait Dijital, Ankara Çayyolu'nda 2013'ten beri hizmet veren bir dijital ajanstır (resmî unvan: Clickbait Medya Limited Şirketi). Yapay zeka danışmanlığı, web tasarım, yazılım ve mobil uygulama geliştirme, dijital pazarlama (Google Ads, Meta reklamları, SEO), sosyal medya yönetimi ve kreatif hizmetler sunar. Ankara'daki işletmelerle yüz yüze, Türkiye'nin her yerinden işletmelerle online çalışır.
 
 - Adres: Ümit Mah. Meksika Cad. No:56/21, Çayyolu, Ankara
 - Telefon ve WhatsApp: 0507 923 85 75
@@ -18,6 +18,7 @@
 - [Dijital pazarlama](https://clickbait.com.tr/dijital-pazarlama/): Dijital pazarlama; Google Ads, Instagram ve Facebook (Meta) reklamları, SEO ve dijital medya planlamasıyla bir işletmenin internette müşteriye ulaşmasını sağlayan çalışmaların tamamıdır. Clickbait Dijital, Ankara’daki ve Türkiye genelindeki işletmeler için reklam hesaplarını kurar ve yönetir, SEO çalışmasını aynı ekipte yürütür ve sonuçları her ay raporlar.
 - [Sosyal medya yönetimi](https://clickbait.com.tr/sosyal-medya-yonetimi/): Sosyal medya yönetimi; bir markanın hesaplarında aylık içerik planının hazırlanması, tasarımların ve metinlerin üretilmesi, paylaşımların takvime göre yayınlanması ve sonuçların raporlanmasıdır. Clickbait Dijital, Ankara’da markaların sosyal medya hesaplarını ağırlıklı olarak Instagram ve LinkedIn’de yönetir; her ayın planı ve tasarımları yayından önce müşteri onayına sunulur.
 - [Kreatif hizmetler](https://clickbait.com.tr/kreatif-hizmetler/): Kreatif hizmetler; logo, kurumsal kimlik, sosyal medya şablonları, kartvizit, katalog ve sunum gibi bir markanın görsel dilini oluşturan tasarım işleridir. Clickbait Dijital, Ankara Çayyolu’ndaki ofisinde markaların logo ve kurumsal kimliğini tasarlar ve bu kimliğin tüm kullanım alanları için uygulamalarını hazırlar.
+- [Yazılım ve mobil uygulama](https://clickbait.com.tr/yazilim-ve-mobil-uygulama/): Yazılım ve mobil uygulama geliştirme; bir işletmeye özel iOS ve Android uygulamaların, müşteri yönetim sistemlerinin (CRM), yönetim panellerinin ve web yazılımlarının tasarlanması, geliştirilmesi, mevcut sistemlerle entegre edilmesi ve yayından sonra bakımıdır. Clickbait Dijital, Ankara Çayyolu’ndaki ofisinden ve online olarak yazılım ve mobil uygulama geliştirir; Saye Emlak ve EKM için CRM, bir klinik için klinik yönetim sistemi, Psychology Times ve Sports Buddy için mobil uygulama geliştirmiştir.
 
 ## Ankara'ya özel hizmetler
 

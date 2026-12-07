@@ -270,12 +270,32 @@ def otel():
       + _rozet(f'<span class="text-[#D8F83C]">{_svg(ARA)}</span>“çayyolu otel”', '-bottom-1 left-0', 'bg-[#111315] text-white', '-3s'))
 
 
+def yazilim():
+    satirlar = (('Yeni müşteri', 'bg-[#D8F83C]'), ('Görüşme planlandı', 'bg-sky-400'), ('Teklif gönderildi', 'bg-slate-800'))
+    panel = _tarayici('panel.markaniz.com.tr', f'''<div class="flex">
+      <div class="w-16 shrink-0 border-r border-slate-100 p-3 grid content-start gap-2.5">{_cubuk("w-8", "bg-slate-900")}{_cubuk("w-10")}{_cubuk("w-9")}{_cubuk("w-10")}</div>
+      <div class="flex-1 p-3.5">
+        <div class="grid grid-cols-3 gap-2">{''.join(f'<span class="rounded-xl bg-slate-50 border border-slate-100 p-2 grid gap-1.5">{_cubuk("w-3/4", "bg-slate-800", "h-2.5")}{_cubuk("w-1/2")}</span>' for _ in range(3))}</div>
+        <ul class="mt-3 grid gap-1.5">{''.join(f'<li class="flex items-center gap-2 rounded-lg border border-slate-100 px-2.5 py-1.5 text-[10px] font-semibold text-slate-600"><span class="w-2 h-2 rounded-full {r}"></span>{t}<span class="ml-auto w-8">{_cubuk("w-full")}</span></li>' for t, r in satirlar)}</ul>
+      </div></div>''')
+    telefon = _telefon(f'''<div class="pt-8 px-2.5 pb-3">
+      <div class="rounded-xl p-2.5 bg-gradient-to-br from-sky-500 to-sky-700 grid gap-1.5">{_cubuk("w-3/4", "bg-white", "h-2")}{_cubuk("w-1/2", "bg-white/70", "h-2")}</div>
+      <div class="mt-2 grid grid-cols-2 gap-1.5">{''.join(f'<span class="rounded-lg bg-slate-50 border border-slate-100 p-1.5 grid gap-1"><span class="w-4 h-4 rounded-md {r}"></span>{_cubuk("w-full", "bg-slate-200", "h-1.5")}</span>' for r in ("bg-[#D8F83C]", "bg-sky-400", "bg-slate-800", "bg-sky-200"))}</div>
+      <span class="mt-2 block rounded-full bg-[#111315] py-1.5 text-center text-[9px] font-bold text-white">Devam et</span>
+    </div>''', 'w-[130px] sm:w-[140px]')
+    return _sahne(f'<div class="w-[300px] sm:w-[340px] -translate-x-4">{panel}</div>'
+      + f'<div class="absolute bottom-0 right-0 sm:right-1 z-10">{telefon}</div>'
+      + _rozet(f'<span class="text-sky-600">{_svg(KOD)}</span>iOS · Android', 'top-0 left-0')
+      + _rozet(f'<span class="text-[#D8F83C]">{_svg(DISLI)}</span>Muhasebe · ödeme · CRM', 'bottom-2 left-0', 'bg-[#111315] text-white', '-3s'))
+
+
 CIZIMLER = {
   'yapay-zeka-danismanligi': yapay_zeka,
   'web-tasarim': web_tasarim,
   'dijital-pazarlama': dijital_pazarlama,
   'sosyal-medya-yonetimi': sosyal_medya,
   'kreatif-hizmetler': kreatif,
+  'yazilim-ve-mobil-uygulama': yazilim,
   'ankara-seo': ankara_seo,
   'ankara-google-ads-ajansi': ankara_google_ads,
   'ankara-reklam-ajansi': ankara_reklam,
@@ -343,6 +363,8 @@ KART_SIMGE = {
   'Psikolog web sitesi': SITE, 'Bilgilendirici yazılar': KALEM, 'Danışan mahremiyeti ve KVKK': KILIT,
   'Kayıt dönemi kampanyaları': TAKVIM, 'Program ve kurs sayfaları': SITE, 'Talep ve kayıt ölçümü': GRAFIK,
   'Otel web sitesi': SITE, 'Doğrudan rezervasyon': YATAK, 'Çok dilli site ve SEO': DUNYA, 'Rezervasyon ve talep ölçümü': GRAFIK,
+  'Mobil uygulama (iOS ve Android)': OYNAT, 'Özel web yazılımı': KOD, 'Entegrasyon ve otomasyon': DISLI,
+  'Arayüz ve kullanıcı deneyimi': DUZEN, 'Yayın ve mağaza süreçleri': KUTU, 'Bakım ve geliştirme': YENILE,
   'Hedef kitle kurgusu': KITLE, 'Mesaj ve form kampanyaları': MESAJ, 'Yeniden pazarlama': YENILE, 'Ölçüm kurulumu': HEDEF,
 }
 

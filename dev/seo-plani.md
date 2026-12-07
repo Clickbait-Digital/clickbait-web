@@ -24,6 +24,7 @@ Kural: **Her kelimeyi tek bir sayfa hedefler.** Aynı kelime için iki sayfa aç
 | `/blog/acik-hava-reklami-rehberi/` | açık hava reklamı | billboard reklam, raket reklam, megalight (→ /ankara-reklam-ajansi/) |
 | `/ankara-instagram-reklam-ajansi/` | instagram reklam ajansı ankara | instagram reklam verme, meta reklam ajansı |
 | `/sosyal-medya-yonetimi/` | ankara sosyal medya ajansı | sosyal medya yönetimi ankara, instagram yönetimi |
+| `/yazilim-ve-mobil-uygulama/` | ankara mobil uygulama geliştirme | ankara yazılım firması, özel yazılım, crm yazılımı (7 Ara 2026'da açıldı) |
 | `/kreatif-hizmetler/` | ankara logo tasarım | kurumsal kimlik tasarımı, grafik tasarım ankara |
 | `/yapay-zeka-danismanligi/` | yapay zeka danışmanlığı | ankara yapay zeka danışmanlığı, ai danışmanlığı, işletmeler için yapay zeka, kurumsal yapay zeka eğitimi |
 | Sektör sayfaları (Ekim–Kasım 2026, kullanıcı kararı) | "<sektör> için reklam ajansı / dijital pazarlama / seo" | Türkiye geneli (uzaktan verilebilir); her sektöre tek sayfa, yalnızca gerçek referansı olan sektörler. Doktor ve avukat sayfaları reklam yasağı nedeniyle "SEO ve bilgilendirici web sitesi" olarak anlatılır, reklam/iş getirme vaadi yok |

@@ -23,6 +23,7 @@ Kullanıcı teknik değil: talimatları adım adım, "şuraya tıkla / şunu yaz
 3. Dijital pazarlama — /dijital-pazarlama/ (eski adı "Dijital medya")
 4. Sosyal medya yönetimi — /sosyal-medya-yonetimi/
 5. Kreatif hizmetler — /kreatif-hizmetler/
+6. Yazılım ve mobil uygulama — /yazilim-ve-mobil-uygulama/ (7.12.2026, kullanıcı isteğiyle: iOS/Android, özel web yazılımı/CRM, entegrasyon, bakım. Referanslar kullanıcıdan: Saye Emlak ve EKM CRM (crm.sayeemlak.tr), bir klinik yönetim sistemi (müşteri adı yok), Psychology Times mobil uygulaması, Sports Buddy mobil uygulaması; mağaza bağlantıları doğrulanmadı, özellik/teknoloji uydurma. Ana sayfada 06 numaralı tam genişlik kart, formda seçenek, JSON-LD Offer.)
 Sağlık turizmi hizmeti **kaldırıldı**, geri ekleme.
 **SEO danışmanlığı** (rapor/yol haritası verip uygulamayı müşterinin ekibine bırakma) hizmeti **verilmiyor** (kullanıcı, 21.10.2026); SEO yalnızca aylık hizmet olarak anlatılır.
 

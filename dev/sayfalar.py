@@ -232,6 +232,44 @@ HIZMETLER = [
       ('Logomu marka olarak tescil ettirebilir miyim?', 'Marka tescil başvurusu Türk Patent ve Marka Kurumu’na yapılır. Başvurudan önce bir marka vekiliyle benzer marka araştırması yaptırmanızı öneririz. Tasarım sürecinde de logonun bilinen markalara benzememesine dikkat ediyoruz.'),
     ],
   },
+  {
+    'adres': 'yazilim-ve-mobil-uygulama', 'kisa': 'Yazılım ve mobil uygulama', 'renk': 'blue', 'guncelleme': '2026-12-07',
+    'title': 'Ankara Mobil Uygulama ve Yazılım Geliştirme | Clickbait',
+    'description': 'Ankara’da mobil uygulama ve özel yazılım geliştirme: iOS ve Android uygulamalar, CRM ve yönetim panelleri, entegrasyonlar, bakım ve geliştirme. Türkiye geneline online.',
+    'h1': 'Ankara mobil uygulama ve yazılım geliştirme: işinize özel, büyüdükçe geliştirilen çözümler',
+    'giris': 'iOS ve Android uygulamalar, müşteri yönetim sistemleri (CRM), yönetim panelleri ve şirketinize özel web yazılımları geliştiriyoruz. Kullandığınız sistemleri birbirine bağlıyor, yayından sonra bakım ve geliştirmeyi sürdürüyoruz.',
+    'kapsam': 'Yazılım ve mobil uygulama geliştirmede neler yapıyoruz?',
+    'kartlar': [
+      ('Mobil uygulama (iOS ve Android)', 'App Store ve Google Play’de yayınlanan, telefonda hızlı ve kolay kullanılan uygulamalar.'),
+      ('Özel web yazılımı', 'CRM, yönetim paneli, randevu, teklif ve sipariş takibi gibi işinize özel yazılımlar.'),
+      ('Entegrasyon ve otomasyon', 'Muhasebe, ödeme, pazaryeri ve diğer sistemlerinizi birbirine bağlayarak elle yapılan işleri azaltıyoruz.'),
+      ('Arayüz ve kullanıcı deneyimi', 'Ekranları kodlamadan önce tasarlıyor, kullanıcıların işini kolaylaştıran akışları birlikte belirliyoruz.'),
+      ('Yayın ve mağaza süreçleri', 'Uygulamanın App Store ve Google Play’e gönderilmesi ve mağaza incelemesi sürecini yürütüyoruz.'),
+      ('Bakım ve geliştirme', 'Yayından sonra güncellemeleri, hata düzeltmelerini ve yeni özellikleri planlı olarak sürdürüyoruz; mevcut bir yazılımı da devralabiliyoruz.'),
+    ],
+    'adimlar': [
+      ('İhtiyaç analizi', 'Yazılımın çözeceği işi, kullanıcıları ve olmazsa olmaz özellikleri birlikte netleştiriyoruz.'),
+      ('Tasarım ve plan', 'Ekran tasarımlarını ve ilk sürümün kapsamını onayınıza sunuyoruz.'),
+      ('Geliştirme ve test', 'Yazılımı aşama aşama geliştiriyor, her aşamada sizinle birlikte deniyoruz.'),
+      ('Yayın ve bakım', 'Yayına alıyor, kullanıcı geri bildirimlerine göre geliştirmeyi sürdürüyoruz.'),
+    ],
+    'metin': [
+      ('Hangi işleri yaptık?', 'Saye Emlak ve EKM (Emlak Kariyer Merkezi) için müşteri yönetim sistemi (CRM) geliştirdik; iki markanın ekipleri müşteri kayıtlarını bu sistem üzerinden takip ediyor. Bir klinik için klinik yönetim sistemi, Psychology Times için mobil uygulama ve Sports Buddy mobil uygulamasını geliştirdik. Bu projelerin bir kısmında web sitesi, reklam ve sosyal medya çalışmalarını da yürüttüğümüz için yazılımı markanın diğer dijital kanallarıyla birlikte ele alıyoruz.'),
+      ('Hazır yazılım mı, özel yazılım mı?', 'Her iş için özel yazılım gerekmez. İhtiyacınızı büyük ölçüde karşılayan hazır bir program varsa onu önermek sizin için daha hızlı ve daha ucuzdur. Özel yazılım; iş yapış biçiminiz hazır programlara uymadığında, birden fazla sistemi tek ekranda toplamak istediğinizde, kullanıcı başına ödediğiniz lisans ücretleri büyüdüğünde ya da verilerinizin tamamen sizin kontrolünüzde olmasını istediğinizde mantıklı hâle gelir. İlk görüşmede bu soruyu birlikte cevaplıyoruz; hazır bir çözüm yetiyorsa bunu açıkça söylüyoruz.'),
+      ('Mobil uygulama mı, mobil uyumlu web sitesi mi?', 'Müşterileriniz sizi ara sıra ziyaret ediyorsa, iyi tasarlanmış ve telefonda hızlı açılan bir [web sitesi](/web-tasarim/) çoğu zaman yeterlidir. Mobil uygulama ise kullanıcıların düzenli olarak döndüğü işlerde öne çıkar: bildirim göndermek, üyelik ve kişisel hesap, telefonun kamera ya da konum gibi özelliklerini kullanmak, sık tekrarlanan bir işlemi birkaç dokunuşa indirmek gerektiğinde. Uygulama mağazaya yüklendikten sonra kullanıcıların onu indirmesi gerektiğini de hesaba katmak gerekir; bu yüzden uygulamanın tanıtımını [dijital pazarlama](/dijital-pazarlama/) planıyla birlikte düşünüyoruz.'),
+      ('İlk sürüm neden küçük olmalı?', 'Bir yazılımı bütün özellikleriyle tek seferde yapmaya çalışmak süreyi ve maliyeti uzatır, üstelik kullanıcıların gerçekten neye ihtiyaç duyduğu ancak kullanmaya başladıklarında ortaya çıkar. Bu yüzden ilk sürümü işin özünü çözen özelliklerle sınırlı tutuyor, yayından sonra kullanıcı geri bildirimlerine göre geliştiriyoruz. Böylece yazılımı daha erken kullanmaya başlıyor, bütçeyi gerçekten işe yarayan özelliklere harcıyorsunuz.'),
+      ('Sistemlerinizi birbirine bağlıyoruz', 'Pek çok şirkette aynı bilgi birkaç farklı programa elle giriliyor: sipariş bir yerde, fatura başka bir yerde, müşteri bilgisi bir tabloda. Muhasebe programınızı, ödeme altyapınızı, e-ticaret sitenizi ya da pazaryeri hesaplarınızı birbirine bağlayarak bu tekrarları azaltıyoruz. Tekrar eden işlerde yapay zekadan da yararlanmak isterseniz [yapay zeka danışmanlığı](/yapay-zeka-danismanligi/) hizmetimizle aynı plana ekleyebiliriz.'),
+      ('Teklif isterken neler paylaşmalısınız?', 'Yazılımın hangi sorunu çözeceğini, kimlerin kullanacağını (ekibiniz mi, müşterileriniz mi), olmazsa olmaz özellikleri, şu anda kullandığınız programları ve bağlanması gereken sistemleri, beğendiğiniz örnek uygulamaları ve varsa hedeflediğiniz bir tarihi paylaşmanız yeterli. Bu bilgilerle ilk sürümün kapsamını ve takvimini netleştiriyor, teklifte nelerin dahil olduğunu ayrı ayrı yazıyoruz.'),
+    ],
+    'sss': [
+      ('iOS ve Android için ayrı ayrı uygulama mı yapılıyor?', 'Projenin ihtiyacına göre karar veriyoruz. Çoğu işte iki platformda da çalışan tek bir uygulama geliştirmek süreyi ve maliyeti azaltır; telefonun özelliklerini yoğun kullanan uygulamalarda farklı bir yol gerekebilir. İhtiyaç analizinden sonra size önerimizi gerekçesiyle sunuyoruz.'),
+      ('Bir yazılım ne kadar sürede tamamlanır?', 'Kapsama göre değişir. İhtiyaç analizinden sonra ilk sürümün kapsamını ve takvimini netleştirip size yazılı olarak veriyoruz.'),
+      ('Mevcut uygulamamızı ya da yazılımımızı devralabilir misiniz?', 'Evet. Önce mevcut yapıyı inceliyor, ardından bakım, hata düzeltme ve yeni özellikler için bir plan öneriyoruz.'),
+      ('Uygulamayı mağazalara siz mi yüklüyorsunuz?', 'Evet. App Store ve Google Play’e gönderim ve mağaza incelemesi sürecini yürütüyoruz. Geliştirici hesaplarının şirketiniz adına açılmasını öneriyoruz.'),
+      ('Yayından sonra destek veriyor musunuz?', 'Evet. İşletim sistemi güncellemelerine uyum, hata düzeltmeleri ve yeni özellikler için bakım ve geliştirme hizmeti sunuyoruz.'),
+      ('Ankara dışındaki şirketlerle çalışıyor musunuz?', 'Evet. Analiz, tasarım onayı, test ve teslim süreçlerini online yürütebiliyoruz; Ankara’daki şirketlerle Çayyolu’ndaki ofisimizde de görüşebiliyoruz.'),
+    ],
+  },
 ]
 
 # ---------------------------------------------------------------- Ankara'ya özel sayfalar
@@ -674,6 +712,7 @@ TANIMLAR = {
   'dijital-pazarlama': 'Dijital pazarlama; Google Ads, Instagram ve Facebook (Meta) reklamları, SEO ve dijital medya planlamasıyla bir işletmenin internette müşteriye ulaşmasını sağlayan çalışmaların tamamıdır. Clickbait Dijital, Ankara’daki ve Türkiye genelindeki işletmeler için reklam hesaplarını kurar ve yönetir, SEO çalışmasını aynı ekipte yürütür ve sonuçları her ay raporlar.',
   'sosyal-medya-yonetimi': 'Sosyal medya yönetimi; bir markanın hesaplarında aylık içerik planının hazırlanması, tasarımların ve metinlerin üretilmesi, paylaşımların takvime göre yayınlanması ve sonuçların raporlanmasıdır. Clickbait Dijital, Ankara’da markaların sosyal medya hesaplarını ağırlıklı olarak Instagram ve LinkedIn’de yönetir; her ayın planı ve tasarımları yayından önce müşteri onayına sunulur.',
   'kreatif-hizmetler': 'Kreatif hizmetler; logo, kurumsal kimlik, sosyal medya şablonları, kartvizit, katalog ve sunum gibi bir markanın görsel dilini oluşturan tasarım işleridir. Clickbait Dijital, Ankara Çayyolu’ndaki ofisinde markaların logo ve kurumsal kimliğini tasarlar ve bu kimliğin tüm kullanım alanları için uygulamalarını hazırlar.',
+  'yazilim-ve-mobil-uygulama': 'Yazılım ve mobil uygulama geliştirme; bir işletmeye özel iOS ve Android uygulamaların, müşteri yönetim sistemlerinin (CRM), yönetim panellerinin ve web yazılımlarının tasarlanması, geliştirilmesi, mevcut sistemlerle entegre edilmesi ve yayından sonra bakımıdır. Clickbait Dijital, Ankara Çayyolu’ndaki ofisinden ve online olarak yazılım ve mobil uygulama geliştirir; Saye Emlak ve EKM için CRM, bir klinik için klinik yönetim sistemi, Psychology Times ve Sports Buddy için mobil uygulama geliştirmiştir.',
   'ankara-seo': 'Ankara SEO, Ankara’da hizmet veren bir işletmenin web sitesinin Google’da Ankara ve bölge adıyla yapılan aramalarda üst sıralarda görünmesi için yapılan çalışmalardır: teknik düzeltmeler, anahtar kelime araştırması, sayfa içi düzenlemeler, içerik ve Google İşletme Profili. Clickbait Dijital, Çayyolu’ndaki ofisinden Ankara’daki işletmelere SEO hizmeti verir, ilerlemeyi her ay Search Console verileriyle raporlar ve sıra garantisi vermez.',
   'ankara-google-ads-ajansi': 'Google Ads ajansı, işletmelerin Google arama, YouTube ve görüntülü reklam kampanyalarını kurup yöneten ajanstır. Clickbait Dijital, Ankara’daki işletmeler için doğru kelimeleri seçer, alakasız tıklamaları eler, telefon, form ve WhatsApp taleplerini ölçer ve harcanan bütçenin neye dönüştüğünü her ay raporlar.',
   'ankara-reklam-ajansi': 'Clickbait Dijital, Ankara Çayyolu’nda 2013’ten beri hizmet veren tam kapsamlı bir reklam ajansıdır. Kampanya fikri ve strateji, TV reklam filmi ve yayın planlaması, radyo reklamı, açık hava reklamı (billboard, raket, megalight), medya planlama ile Google ve Instagram reklamları aynı ekipte planlanır ve yürütülür.',
@@ -704,7 +743,7 @@ def alt_bilgi():
     <div class="grid gap-10 md:grid-cols-12 text-sm text-slate-600">
       <div class="md:col-span-4">
         <a href="/" aria-label="Clickbait, ana sayfa"><img src="/assets/img/logo-siyah.svg" alt="Clickbait" width="103" height="24" class="h-6 w-auto"></a>
-        <p class="mt-4 max-w-xs leading-relaxed">Ankara merkezli dijital ajans. Yapay zeka danışmanlığı, web tasarım, dijital pazarlama ve sosyal medya.</p>
+        <p class="mt-4 max-w-xs leading-relaxed">Ankara merkezli dijital ajans. Yapay zeka danışmanlığı, web tasarım, yazılım ve mobil uygulama, dijital pazarlama ve sosyal medya.</p>
         <div class="mt-5 flex gap-2">
           <a href="{INSTAGRAM}" target="_blank" rel="noopener" aria-label="Instagram: @clickbaitdijital" class="w-10 h-10 rounded-full bg-slate-100 hover:bg-[#D8F83C] text-slate-800 flex items-center justify-center transition-colors">{IKON_IG}</a>
           <a href="{LINKEDIN}" target="_blank" rel="noopener" aria-label="LinkedIn: Clickbait Digital Agency" class="w-10 h-10 rounded-full bg-slate-100 hover:bg-[#D8F83C] text-slate-800 flex items-center justify-center transition-colors">{IKON_LI}</a>
@@ -750,6 +789,7 @@ MENU_ACIKLAMA = {
   'dijital-pazarlama': 'Google Ads, Meta reklamları ve SEO',
   'sosyal-medya-yonetimi': 'İçerik planı, tasarım ve raporlama',
   'kreatif-hizmetler': 'Logo ve kurumsal kimlik',
+  'yazilim-ve-mobil-uygulama': 'iOS, Android, CRM ve özel yazılımlar',
 }
 
 def menu(ana=False):
@@ -1161,7 +1201,7 @@ def llms_txt():
     yaz = '\n'.join(f'- [{y["baslik"]}]({ALAN}/blog/{y["adres"]}/): {y.get("kisa_cevap") or y["description"]}' for y in YAZILAR)
     metin = f"""# Clickbait Dijital
 
-> Clickbait Dijital, Ankara Çayyolu'nda 2013'ten beri hizmet veren bir dijital ajanstır (resmî unvan: Clickbait Medya Limited Şirketi). Yapay zeka danışmanlığı, web tasarım, dijital pazarlama (Google Ads, Meta reklamları, SEO), sosyal medya yönetimi ve kreatif hizmetler sunar. Ankara'daki işletmelerle yüz yüze, Türkiye'nin her yerinden işletmelerle online çalışır.
+> Clickbait Dijital, Ankara Çayyolu'nda 2013'ten beri hizmet veren bir dijital ajanstır (resmî unvan: Clickbait Medya Limited Şirketi). Yapay zeka danışmanlığı, web tasarım, yazılım ve mobil uygulama geliştirme, dijital pazarlama (Google Ads, Meta reklamları, SEO), sosyal medya yönetimi ve kreatif hizmetler sunar. Ankara'daki işletmelerle yüz yüze, Türkiye'nin her yerinden işletmelerle online çalışır.
 
 - Adres: Ümit Mah. Meksika Cad. No:56/21, Çayyolu, Ankara
 - Telefon ve WhatsApp: {TEL_GORUNEN}
@@ -1405,6 +1445,7 @@ CAGRILAR = {
   'dijital-pazarlama': ('/dijital-pazarlama/', 'Dijital pazarlamanızı biz yürütelim', 'Google, Instagram ve sitenizi tek planda yönetiyor, harcamanın ne getirdiğini düzenli olarak raporluyoruz.', 'dijital pazarlama'),
   'sosyal-medya-yonetimi': ('/sosyal-medya-yonetimi/', 'Sosyal medyanızı biz yönetelim', 'İçerik planından tasarıma ve paylaşıma kadar hesaplarınızı her ay sizin yerinize yönetiyoruz.', 'sosyal medya yönetimi'),
   'kreatif-hizmetler': ('/kreatif-hizmetler/', 'Logonuzu ve kurumsal kimliğinizi biz tasarlayalım', 'Logodan kurumsal kimlik kılavuzuna kadar tüm dosyaları eksiksiz teslim ediyoruz.', 'logo ve kurumsal kimlik'),
+  'yazilim-ve-mobil-uygulama': ('/yazilim-ve-mobil-uygulama/', 'Uygulamanızı ve yazılımınızı biz geliştirelim', 'iOS ve Android uygulamalardan CRM ve yönetim panellerine kadar işinize özel yazılımlar geliştiriyoruz.', 'yazılım ve mobil uygulama'),
   'yapay-zeka-danismanligi': ('/yapay-zeka-danismanligi/', 'Yapay zekayı işletmenize birlikte kuralım', 'Hangi işlerde zaman kazanacağınızı birlikte belirliyor, araçları kurup ekibinizi eğitiyoruz.', 'yapay zeka danışmanlığı'),
 }
 CAGRI_ANAHTAR = [('instagram', 'instagram'), ('emlak', 'instagram'), ('google-ads', 'google-ads'), ('donusum', 'google-ads'), ('woocommerce', 'e-ticaret'),
