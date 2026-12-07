@@ -34,7 +34,7 @@ Firmaya açıkça sorun: Tasarım sizin için sıfırdan mı hazırlanacak, yoks
 
 ## 4. Hangi altyapıyı öneriyorsunuz ve neden?
 
-WordPress, hazır e-ticaret altyapıları ya da özel yazılım; her birinin artısı ve eksisi var. İyi bir firma, sizin ihtiyacınızı dinledikten sonra bir altyapı önerir ve nedenini sade bir dille anlatabilir. Her müşteriye aynı altyapıyı öneren firmalara dikkat edin.
+WordPress, hazır e-ticaret altyapıları ya da özel yazılım; her birinin artısı ve eksisi var. İyi bir firma, sizin ihtiyacınızı dinledikten sonra bir altyapı önerir ve nedenini sade bir dille anlatabilir. Her müşteriye aynı altyapıyı öneren firmalara dikkat edin. İhtiyacınız bir siteden çok müşteri yönetim paneli ya da mobil uygulamaysa bu ayrı bir iştir; bunu [mobil uygulama ve yazılım geliştirme](/yazilim-ve-mobil-uygulama/) sayfamızda anlattık.
 
 Altyapının ileride sizi bir firmaya bağlayıp bağlamayacağını da sorun: Firmayı değiştirmek isterseniz siteyi başka bir ekip devralabilir mi? E-ticarette bu kararın ayrıntılarını [WooCommerce mi, hazır e-ticaret altyapısı mı?](/blog/woocommerce-mi-hazir-e-ticaret-altyapisi-mi/) yazımızda anlattık.
 

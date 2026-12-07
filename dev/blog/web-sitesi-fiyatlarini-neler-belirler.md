@@ -65,6 +65,8 @@ Sitenin başka sistemlerle konuşması gerekiyorsa fiyat artar. Sık karşılaş
 - WhatsApp, canlı destek ya da yapay zeka destekli soru-cevap asistanı
 - Reklam ve analiz araçlarının dönüşüm takibiyle birlikte kurulması
 
+Bu bağlantılardan biri hazır bir eklentiyle kurulamıyorsa işinize özel bir yazılım gerekir; bu tür işleri [özel yazılım ve entegrasyon](/yazilim-ve-mobil-uygulama/) sayfamızda anlattık.
+
 ## 8. Alan adı, hosting ve yıllık giderler
 
 Web sitesi tek seferlik bir harcama değildir. Alan adı ve hosting her yıl yenilenir; SSL sertifikası, e-posta hizmeti ve kullanılan bazı eklenti ya da yazılımların lisansları da yıllık giderler arasında olabilir. Teklifte bu kalemlerin dahil olup olmadığını ve ikinci yıldan itibaren ne ödeyeceğinizi mutlaka sorun.

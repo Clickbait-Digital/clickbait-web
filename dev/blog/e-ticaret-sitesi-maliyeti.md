@@ -45,7 +45,7 @@ E-ticarette müşteri ürüne dokunamaz; kararını fotoğraf ve açıklamaya ba
 
 ### 5. Ödeme ve kargo entegrasyonları
 
-Kartla ödeme almak için bir ödeme kuruluşu ya da bankanın sanal POS'u ile anlaşma yapmanız, bu bağlantının siteye kurulması gerekir. Kargo tarafında da anlaşmalı kargo firmanızın sistemiyle sipariş ve takip numarası aktarımı kurulur. Muhasebe programı, pazaryeri ya da depo yazılımı gibi ek bağlantılar varsa her biri ayrı bir iştir.
+Kartla ödeme almak için bir ödeme kuruluşu ya da bankanın sanal POS'u ile anlaşma yapmanız, bu bağlantının siteye kurulması gerekir. Kargo tarafında da anlaşmalı kargo firmanızın sistemiyle sipariş ve takip numarası aktarımı kurulur. Muhasebe programı, pazaryeri ya da depo yazılımı gibi ek bağlantılar varsa her biri ayrı bir iştir. Hazır bir eklentisi olmayan bağlantılar için [işe özel entegrasyon yazılımı](/yazilim-ve-mobil-uygulama/) gerekebilir.
 
 ### 6. Yasal metinler ve kayıtlar
 
