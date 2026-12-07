@@ -69,7 +69,7 @@ Mevcut bir mağazayı yeni bir altyapıya taşıyorsanız en büyük risk, eski 
 
 ## Maliyeti neler belirler?
 
-Her iki yolda da maliyeti altyapı ücretinden çok tasarım, ürün sayısı, entegrasyonlar ve açılıştan sonraki bakım ile reklam belirler. Ürün fotoğrafları, yasal metinler, ödeme kuruluşu ve kargo anlaşmaları da hesaba katılması gereken kalemlerdir. Genel tabloyu [web sitesi fiyatlarını neler belirler?](/blog/web-sitesi-fiyatlarini-neler-belirler/) yazımızda bulabilirsiniz.
+Her iki yolda da maliyeti altyapı ücretinden çok tasarım, ürün sayısı, entegrasyonlar ve açılıştan sonraki bakım ile reklam belirler. Ürün fotoğrafları, yasal metinler, ödeme kuruluşu ve kargo anlaşmaları da hesaba katılması gereken kalemlerdir. Açılışta, her ay ve her satışta karşınıza çıkan kalemlerin tam listesini [e-ticaret sitesi kurmanın maliyetini belirleyen kalemler](/blog/e-ticaret-sitesi-maliyeti/) yazımızda topladık; genel tabloyu [web sitesi fiyatlarını neler belirler?](/blog/web-sitesi-fiyatlarini-neler-belirler/) yazımızda bulabilirsiniz.
 
 ## Özetle
 
