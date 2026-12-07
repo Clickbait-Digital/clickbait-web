@@ -115,7 +115,7 @@ Aynı kalemlere bakmazsanız teklifleri karşılaştıramazsınız. Her teklif i
 8. Sözleşme süresi ve sonlandırma koşulları
 9. Aylık ücret
 
-Fiyatı düşük ama bu kalemlerin yarısını içermeyen bir teklif, sonunda daha pahalıya gelebilir.
+Fiyatı düşük ama bu kalemlerin yarısını içermeyen bir teklif, sonunda daha pahalıya gelebilir. Bu kalemlerin her birinin aylık ücreti nasıl etkilediğini [sosyal medya yönetimi ücretini neler belirler?](/blog/sosyal-medya-yonetimi-ucreti/) yazımızda ayrıntılı anlattık.
 
 ## Kısa kontrol listesi
 

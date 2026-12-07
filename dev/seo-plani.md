@@ -147,7 +147,7 @@ Bundan sonra öncelik: **tıklamayı aramaya çevirmek ve satın almaya yakın k
 |---|---|---|---|
 | ✅ 1 | Instagram reklamını kendiniz mi yönetmeli, ajansa mı vermeli? (**4 Ara yayında:** /blog/instagram-reklami-kendiniz-mi-ajans-mi/; 6 soru, karşılaştırma tablosu, 4 SSS) | /ankara-instagram-reklam-ajansi/ | Instagram rehberinden bağlantı |
 | ✅ 2 | Google Ads ajansıyla çalışmak (**5 Ara yayında:** /blog/google-ads-ajansiyla-calismak/; ajansın işleri, ücret modelleri tablosu, hesap sahipliği, ilk 3 ay, 7 soru, 4 SSS) | /ankara-google-ads-ajansi/ | Bütçe yazısından bağlantı |
-| 3 | Sosyal medya yönetimi ücretini neler belirler? | /sosyal-medya-yonetimi/ | Rakam yok; kalemler |
+| ✅ 3 | Sosyal medya yönetimi ücretini neler belirler? (**7 Ara yayında:** /blog/sosyal-medya-yonetimi-ucreti/; 8 etken, boş teklif karşılaştırma tablosu, düşük fiyatın gizli maliyetleri, 4 SSS) | /sosyal-medya-yonetimi/ | Rakam yok; ajans seçme yazısından bağlantı |
 | 4 | E-ticaret sitesi yaptırmanın maliyetini belirleyen kalemler | /ankara-e-ticaret-sitesi/ | WooCommerce yazısından bağlantı |
 | 5 | Kurumsal yapay zeka eğitimi: içerik, süre ve kimler katılmalı? | /yapay-zeka-danismanligi/ | Eğitim yüz yüze/online veriliyor |
 | 6 | Reklam ajansına brief nasıl verilir? | /ankara-reklam-ajansi/ | |
