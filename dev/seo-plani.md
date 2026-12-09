@@ -150,9 +150,10 @@ Bundan sonra öncelik: **tıklamayı aramaya çevirmek ve satın almaya yakın k
 | ✅ 2 | Google Ads ajansıyla çalışmak (**5 Ara yayında:** /blog/google-ads-ajansiyla-calismak/; ajansın işleri, ücret modelleri tablosu, hesap sahipliği, ilk 3 ay, 7 soru, 4 SSS) | /ankara-google-ads-ajansi/ | Bütçe yazısından bağlantı |
 | ✅ 3 | Sosyal medya yönetimi ücretini neler belirler? (**7 Ara yayında:** /blog/sosyal-medya-yonetimi-ucreti/; 8 etken, boş teklif karşılaştırma tablosu, düşük fiyatın gizli maliyetleri, 4 SSS) | /sosyal-medya-yonetimi/ | Rakam yok; ajans seçme yazısından bağlantı |
 | ✅ 4 | E-ticaret sitesi kurmanın maliyetini belirleyen kalemler (**7 Ara yayında:** /blog/e-ticaret-sitesi-maliyeti/; açılış / süren / satış başına 14 kalem, teklif tablosu, 4 SSS) | /ankara-e-ticaret-sitesi/ | Rakam yok; WooCommerce yazısından bağlantı |
-| 5 | Kurumsal yapay zeka eğitimi: içerik, süre ve kimler katılmalı? | /yapay-zeka-danismanligi/ | Eğitim yüz yüze/online veriliyor |
+| ✅ 5 | Kurumsal yapay zeka eğitimi: içerik, süre ve kimler katılmalı? (**9 Ara yayında:** /blog/kurumsal-yapay-zeka-egitimi/; 7 konu, katılımcı grupları, eğitim biçimi tablosu, yüz yüze/online, hazırlık listesi, 4 SSS) | /yapay-zeka-danismanligi/ | Nereden başlamalı ve danışmanlık nedir yazılarından bağlantı |
 | 6 | Reklam ajansına brief nasıl verilir? | /ankara-reklam-ajansi/ | |
 
+- ✅ 9 Ara: **İlk e-postayla gelen iş talebi** (Bursa'da bir klinik psikolog; SEO + site yönetimi + GEO). Search Console: "psikolog seo" 53 gösterim, sıra ~23, tıklama yok (veri 7 Ara'ya kadar; 8 Ara verisini 11–12 Ara'da kontrol et). Analytics'te görünmedi (çerez onayı yok). Yapılan: /psikologlar-icin-web-sitesi/'ne 4 yazıdan çeşitli bağlantı metinleriyle bağlantı (İşletme Profili → "psikologlar için SEO", SEO nedir → "psikolog SEO çalışması", GEO → "psikologlar için web sitesi ve SEO", SEO firması → "psikolog sitelerinde SEO"). Sayfanın kendisine Aralık çekirdek güncellemesi (24 Kas başladı, 9 Ara'da sürüyor; 8 Ara'da spam güncellemesi de başladı) bitip 1 hafta geçmeden dokunulmadı. **Güncelleme bitince:** sayfaya "psikolog SEO" odaklı bölüm/SSS ekle, title'ı değerlendir.
 - Küçük bütçeli Google Ads önerildi; **kullanıcı 4.12.2026: "şimdilik hayır".** Tekrar önerme; kullanıcı kendisi açarsa plan hazırla.
 
 ### Psychology Times makaleleri (12.11.2026 değerlendirmesi)

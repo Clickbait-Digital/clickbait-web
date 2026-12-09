@@ -60,7 +60,7 @@ Başka sitelerden alınan bağlantılar SEO'nun önemli bir parçasıdır, ama y
 
 ### 7. İçerikleri kim yazıyor?
 
-SEO'nun büyük kısmı içerikten oluşur. Hizmet sayfalarınızı ve blog yazılarınızı kimin yazacağını, metinlerin onayınıza sunulup sunulmayacağını sorun. Sektörünüzü anlamayan biri tarafından hızla üretilmiş, birbirine benzeyen yazılar ne ziyaretçiyi ikna eder ne de Google'da uzun süre tutunur.
+SEO'nun büyük kısmı içerikten oluşur. Hizmet sayfalarınızı ve blog yazılarınızı kimin yazacağını, metinlerin onayınıza sunulup sunulmayacağını sorun. Sektörünüzü anlamayan biri tarafından hızla üretilmiş, birbirine benzeyen yazılar ne ziyaretçiyi ikna eder ne de Google'da uzun süre tutunur. Sağlık alanında bu daha da önemlidir: [psikolog sitelerinde SEO](/psikologlar-icin-web-sitesi/) yaparken her metni yayından önce uzmanın onayına sunuyoruz.
 
 ### 8. Hangi raporları, ne sıklıkla göreceğiz?
 

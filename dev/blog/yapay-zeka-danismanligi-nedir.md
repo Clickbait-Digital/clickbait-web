@@ -98,7 +98,7 @@ Kişisel verilerin işlenmesiyle ilgili yükümlülükleriniz için hukuk danı�
 
 Ankara'da kamu kurumlarıyla çalışan firmalar, mühendislik ve savunma sanayii tedarikçileri, sağlık kuruluşları ve eğitim kurumları gibi **hassas veriyle çalışan** çok sayıda işletme var. Bu işletmelerde yapay zekayı kontrolsüz kullanmak, zaman kazancından daha büyük bir risk yaratabilir. Bu yüzden Ankara'da yapay zeka danışmanlığında hız kadar **kurallar ve güvenlik** de önceliklidir.
 
-Yerel bir danışmanla çalışmanın bir avantajı da keşif ve eğitim aşamalarının yüz yüze yapılabilmesidir. Ekibin aynı odada araçları denemesi, uzaktan verilen eğitimlere göre alışmayı genellikle kolaylaştırır. Bununla birlikte sürecin büyük kısmı online da yürütülebilir.
+Yerel bir danışmanla çalışmanın bir avantajı da keşif ve eğitim aşamalarının yüz yüze yapılabilmesidir. Ekibin aynı odada araçları denemesi, uzaktan verilen eğitimlere göre alışmayı genellikle kolaylaştırır. Bununla birlikte sürecin büyük kısmı online da yürütülebilir. Yüz yüze ve online eğitimi nasıl planladığımızı [kurumsal yapay zeka eğitimi](/blog/kurumsal-yapay-zeka-egitimi/) rehberimizde anlattık.
 
 ## Sonuç: küçük başlayın, ölçün, büyütün
 

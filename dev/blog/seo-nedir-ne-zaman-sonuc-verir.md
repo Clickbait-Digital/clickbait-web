@@ -63,7 +63,7 @@ Burada nicelikten çok nitelik önemlidir. Para karşılığı alınan toplu ba�
 
 ### Yerel işletmeler için: yerel SEO
 
-Belirli bir şehirde hizmet veriyorsanız, Google'da bölge adıyla yapılan aramalarda ve haritada görünmek de önemlidir. Bunun temeli Google İşletme Profili, müşteri yorumları ve adres bilgilerinin her yerde aynı yazılmasıdır. Ayrıntılar için [Google İşletme Profili ile yerel aramalarda öne çıkmak](/blog/google-isletme-profili-ile-yerel-aramalarda-one-cikmak/) yazımıza bakabilirsiniz.
+Belirli bir şehirde hizmet veriyorsanız, Google'da bölge adıyla yapılan aramalarda ve haritada görünmek de önemlidir. Bunun temeli Google İşletme Profili, müşteri yorumları ve adres bilgilerinin her yerde aynı yazılmasıdır. Ayrıntılar için [Google İşletme Profili ile yerel aramalarda öne çıkmak](/blog/google-isletme-profili-ile-yerel-aramalarda-one-cikmak/) yazımıza bakabilirsiniz. Sağlık gibi tanıtım kurallarının sıkı olduğu alanlarda SEO'nun nasıl yürütüldüğünü [doktorlar için SEO](/doktorlar-icin-seo/) ve [psikolog SEO çalışması](/psikologlar-icin-web-sitesi/) sayfalarımızda anlattık.
 
 ## SEO ne zaman sonuç verir?
 

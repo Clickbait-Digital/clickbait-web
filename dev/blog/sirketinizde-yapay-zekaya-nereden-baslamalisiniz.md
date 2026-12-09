@@ -79,7 +79,7 @@ Pilot işe yaradıysa aynı yöntemi listedeki diğer işlere ve diğer ekiplere
 - Kullanım kurallarına uymak
 - İşe yarayan komutları ekiple paylaşmak
 
-Eğitim almadan araç verilen ekipler genellikle birkaç denemeden sonra eski yöntemlere döner.
+Eğitim almadan araç verilen ekipler genellikle birkaç denemeden sonra eski yöntemlere döner. Eğitimin içeriğini ve kimlerin katılması gerektiğini [kurumsal yapay zeka eğitimi](/blog/kurumsal-yapay-zeka-egitimi/) yazımızda ayrıntılı anlattık.
 
 ## En sık yapılan 5 hata
 

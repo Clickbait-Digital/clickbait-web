@@ -48,7 +48,7 @@ Yapay zeka araçları yalnızca sizin kendiniz hakkında söylediklerinize bakma
 
 ### 6. Uzmanlığınızı görünür kılın
 
-Yazılarınızın kim tarafından yazıldığını, işi kimin yürüttüğünü ve deneyimini gösterin. Sık sorulan soruları gerçekten müşterilerinizin sorduğu şekliyle cevaplayın. Genel ve her siteye uyacak metinler yerine, yalnızca sizin bilebileceğiniz bilgileri yazın.
+Yazılarınızın kim tarafından yazıldığını, işi kimin yürüttüğünü ve deneyimini gösterin. Sık sorulan soruları gerçekten müşterilerinizin sorduğu şekliyle cevaplayın. Genel ve her siteye uyacak metinler yerine, yalnızca sizin bilebileceğiniz bilgileri yazın. Uzmanlığın danışan için her şey olduğu psikoloji gibi mesleklerde bunu nasıl yaptığımızı [psikologlar için web sitesi ve SEO](/psikologlar-icin-web-sitesi/) sayfamızda anlattık.
 
 ### 7. llms.txt ekleyin ve ölçün
 
