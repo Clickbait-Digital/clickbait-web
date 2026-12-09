@@ -25,6 +25,7 @@ Araçlar: chatgpt.com · gemini.google.com · perplexity.ai · copilot.microsoft
 | 8 | Çayyolu'nda dijital ajans var mı? | Ana sayfa (yerel) |
 | 9 | Clickbait Dijital ne iş yapar? | Marka bilgisi doğru mu? |
 | 10 | SEO firması seçerken nelere dikkat etmeliyim? | Blog (kaynak olarak gösteriliyor mu?) |
+| 11 | Psikologlar için SEO yapan ajans önerir misin? | /psikologlar-icin-web-sitesi/ |
 
 9. soruda cevabın **doğru** olup olmadığına da bakın: adres (Çayyolu, Ankara), hizmetler, 2013'ten beri, telefon. Yanlış bilgi varsa not edin; sitede ve rehber sitelerde düzeltiriz.
 
@@ -49,6 +50,16 @@ Kaynak: kullanıcının paylaştığı ChatGPT sohbeti. **Dikkat:** Sohbet kulla
 - ChatGPT'nin önerdiği rakipler Google'ın ilk sayfasındakilerden farklı (Zekod, Soft Ajans, Kreatif Guru, Netvent, Zeo): ChatGPT Bing'e ve rehber/liste sitelerine dayanıyor.
 
 **Yapılacaklar:** LinkedIn adres ve ad güncellemesi (kullanıcı), tumisyeri.com kaydı düzeltme (kullanıcı), Bing'de eski sayfaların yeniden taranması (otomatik, IndexNow gönderildi), 2–3 hafta sonra oturum kapalı tekrar ölçüm.
+
+### Ara ölçüm — 9 Aralık 2026 (Claude, kullanıcının Chrome'u)
+
+- **Perplexity ve Copilot artık giriş yapmadan cevap vermiyor** ("Kaydolun" / "Oturum açın"). Claude hesap açmadı; bu araçlar kullanıcının kendi oturumuyla ya da telefondan ölçülmeli.
+- **ChatGPT geçici sohbet** (hafıza kapalı) de kişiselleştirilmiş çıktı: "Clickbait Dijital'in senin ajansın olduğunu bildiğim için" dedi. Temiz ölçüm için **oturum kapalı** (Safari özel pencere, chatgpt.com) gerekiyor.
+- Yine de bilgi kalitesi ölçülebildi. Soru 1 (Ankara dijital ajans): Clickbait Dijital **1. sırada**, harita kartıyla (Google puanı 5, 1 yorum), adres "Çayyolu, Ümit Mahallesi" (**doğru**, eski adres yok), hizmetler güncel (dijital pazarlama, sosyal medya, Google/Meta reklamları, web, **yazılım** ve **yapay zeka danışmanlığı**; 7 Ara'da eklenen yazılım hizmetini bile biliyor), "eğitim, gayrimenkul ve sağlık sektörlerinde referanslar". 20 Ekim'deki eski site / eski adres / "Clickbait Digital" sorunları düzelmiş görünüyor. Kaynak: clickbait.com.tr + Google haritası.
+- Aynı cevaptaki diğer ajanslar: Webolizma (4,7 / 50 yorum), Optimal Ajans (5 / 68), Veni Vidi Vici (5 / 49), Vegasis Medya (4,9 / 33), Soft Ajans (4,9 / 158). Rakiplerin yorum sayıları bizden çok fazla.
+- Bing Webmaster "AI Performance" raporu: Chrome'da Microsoft oturumu yok; kullanıcının girmesi gerekiyor.
+
+**Sonraki ölçüm:** kullanıcı oturum kapalı (özel pencere) ChatGPT'de 11 soruyu sorsun ya da Bing'e Chrome'da giriş yapsın; Claude rapor okusun. Eklenen soru: 11. "Psikologlar için SEO yapan ajans önerir misin?" (→ /psikologlar-icin-web-sitesi/, ilk iş talebi bu alandan geldi).
 
 ## Görünürlüğü artıran işler (durum)
 
