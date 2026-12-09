@@ -98,7 +98,7 @@ Bu metinlerin içeriği işletmenize göre değiştiği için hazır bir metni k
 Yukarıdaki 8 sayfa her kurumsal sitenin temelidir. Sektörünüze ve hedeflerinize göre şu sayfaları da eklemeyi düşünebilirsiniz:
 
 - **Kariyer:** Düzenli olarak personel alıyorsanız açık pozisyonlar ve başvuru formu.
-- **Ekibimiz:** Danışmanlık, sağlık ya da hukuk gibi kişiye güvenin önemli olduğu alanlarda ekip üyelerinin tanıtımı.
+- **Ekibimiz:** Danışmanlık, sağlık ya da hukuk gibi kişiye güvenin önemli olduğu alanlarda ekip üyelerinin tanıtımı. Hekim ve klinik sitelerinde bu sayfanın Google'daki önemini [doktor ve klinik SEO'su](/doktorlar-icin-seo/) sayfamızda anlattık.
 - **Bölge sayfaları:** Birden fazla şehirde hizmet veriyorsanız her bölge için ayrı bir sayfa.
 - **Satış ve iade koşulları:** Siteden satış yapıyorsanız teslimat, iade ve mesafeli satış ile ilgili metinler.
 

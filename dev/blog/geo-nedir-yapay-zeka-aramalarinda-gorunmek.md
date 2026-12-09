@@ -10,7 +10,7 @@ kapak: Yapay zeka aramaları
 simge: parilti
 kisa_cevap: GEO (Generative Engine Optimization), bir işletmenin ChatGPT, Gemini, Perplexity ve Google'ın yapay zeka özetleri gibi araçların verdiği cevaplarda doğru bilgiyle görünmesi için yapılan çalışmalardır. Temeli iyi bir SEO'dur; buna ek olarak işletme bilgilerinin her yerde tutarlı olması, yapılandırılmış veri, kısa ve alıntılanabilir tanımlar, güvenilir sitelerde anılmak ve görünürlüğün ölçülmesi gerekir.
 ---
-"Ankara'da hangi ajansla çalışmalıyım?", "Çayyolu'nda iyi bir diş kliniği önerir misin?" Müşterileriniz bu soruları artık yalnızca Google'a değil, ChatGPT'ye, Gemini'ye ya da Perplexity'ye de soruyor. Google da birçok aramada sonuçların en üstünde yapay zekayla hazırlanmış bir özet gösteriyor. Bu cevaplarda adınızın geçip geçmemesi, yeni bir görünürlük alanı hâline geldi.
+"Ankara'da hangi ajansla çalışmalıyım?", "Çayyolu'nda iyi bir diş kliniği önerir misin?" Müşterileriniz bu soruları artık yalnızca Google'a değil, ChatGPT'ye, Gemini'ye ya da Perplexity'ye de soruyor. Google da birçok aramada sonuçların en üstünde yapay zekayla hazırlanmış bir özet gösteriyor. Bu cevaplarda adınızın geçip geçmemesi, yeni bir görünürlük alanı hâline geldi. Diş kliniği örneğindeki gibi sağlık işletmelerinde bunu [klinik SEO](/doktorlar-icin-seo/) çalışmasının bir parçası olarak ele alıyoruz.
 
 **GEO** (Generative Engine Optimization, Türkçesiyle üretken yapay zeka motorları için optimizasyon), işletmenizin bu yapay zeka cevaplarında doğru bilgiyle yer alması için yapılan çalışmalara verilen addır.
 

@@ -115,7 +115,7 @@ Sektörleri dört grupta topladık. Gruplar arasındaki fark, sektörlerin kendi
 | Profesyonel hizmetler | 17 | 60 | 8,0 sn | %82 |
 | Üretim ve ticaret | 18 | 59 | 13,9 sn | %78 |
 
-Hız puanı ve yüklenme süresi ortanca değerlerdir. **Sağlık ve bakım:** diş, veteriner, psikolog, fizik tedavi, güzellik. **Ev ve teknik hizmetler:** kombi, nakliyat, halı yıkama. **Profesyonel hizmetler:** muhasebe, mimarlık, emlak, dil okulu. **Üretim ve ticaret:** matbaa, mobilya, inşaat, otomotiv, otel, düğün salonu. Sağlık ve bakım grubunun ayrıntılı sonuçlarını [Ankara'daki sağlık işletmelerinin web siteleri](/blog/ankara-saglik-isletmeleri-web-siteleri-2026/) yazımızda ayrıca paylaştık.
+Hız puanı ve yüklenme süresi ortanca değerlerdir. **Sağlık ve bakım:** diş, veteriner, psikolog, fizik tedavi, güzellik. **Ev ve teknik hizmetler:** kombi, nakliyat, halı yıkama. **Profesyonel hizmetler:** muhasebe, mimarlık, emlak, dil okulu. **Üretim ve ticaret:** matbaa, mobilya, inşaat, otomotiv, otel, düğün salonu. Sağlık ve bakım grubunun ayrıntılı sonuçlarını [Ankara'daki sağlık işletmelerinin web siteleri](/blog/ankara-saglik-isletmeleri-web-siteleri-2026/) yazımızda ayrıca paylaştık; hekim ve kliniklerin sitelerinde neleri düzelttiğimizi [diş ve sağlık kliniklerinde SEO](/doktorlar-icin-seo/) sayfamızda anlattık.
 
 Altyapı açısından incelediğimiz sitelerin **%44'ü** WordPress ile yapılmış. Geri kalanların çoğu özel yazılım ya da altyapısı dışarıdan anlaşılamayan siteler. WordPress sitelerinin ortanca hız puanı 60, diğerlerinin 62,5. Yani sonucu belirleyen altyapıdan çok, sitenin nasıl yapıldığı ve ne kadar özenle bakıldığı.
 
