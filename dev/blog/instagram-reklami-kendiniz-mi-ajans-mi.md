@@ -57,7 +57,7 @@ Bu işlerin hiçbiri tek başına zor değil. Zor olan, işinizi yürütürken h
 **Eksileri:**
 
 - **Ajans ücreti ödersiniz.** Reklam bütçesine ek bir maliyettir; bu yüzden çok küçük bütçelerde mantıklı olmayabilir.
-- **İşinizi anlatmanız gerekir.** Ajans sizin müşterinizi sizin kadar tanımaz; ilk haftalarda bilgi paylaşımı ve görsel onayı için zaman ayırmanız gerekir.
+- **İşinizi anlatmanız gerekir.** Ajans sizin müşterinizi sizin kadar tanımaz; ilk haftalarda bilgi paylaşımı ve görsel onayı için zaman ayırmanız gerekir. Bu süreci kısaltmak için ajansa vereceğiniz bilgileri [reklam ajansına brief nasıl verilir?](/blog/reklam-ajansina-brief-nasil-verilir/) yazımızdaki şablonla hazırlayabilirsiniz.
 - **Yanlış ajans, bütçeyi de zamanı da harcar.** Raporunda yalnızca beğeni ve erişim gösteren, hesabı kendi adına açan bir ajansla çalışmak kendiniz yapmaktan daha kötü sonuç verebilir.
 
 ## Kısa karşılaştırma
