@@ -20,6 +20,7 @@ Hedef kelimeler: yapay zeka danışmanlığı, işletmeler için yapay zeka, yap
 | ✅ | Yapay zeka araçlarını kullanırken KVKK'ya uygun kalmak | yapay zeka KVKK |
 | ⏳ | Yapay zeka ile müşteri hizmetleri: neyi otomatikleştirmeli, neyi değil? | yapay zeka müşteri hizmetleri |
 | ✅ | Kurumsal yapay zeka eğitimi: içerik, süre ve kimler katılmalı? (9.12.2026) | kurumsal yapay zeka eğitimi, yapay zeka eğitimi şirket |
+| ✅ | Mali müşavirlik bürolarında yapay zeka: hangi işler kolaylaşır, nereden başlanır? (11.12.2026) | muhasebe yapay zeka, mali müşavir yapay zeka |
 | ⏳ | Markanın sesini kaybetmeden yapay zeka ile içerik üretmek | yapay zeka ile içerik üretimi |
 
 ## 2. Web tasarım → /web-tasarim/

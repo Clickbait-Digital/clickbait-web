@@ -55,7 +55,7 @@ Prosedürler, ürün kataloğu, geçmiş teklifler ya da eğitim dokümanları b
 
 ## 8. Tablo ve veri işleri
 
-Dağınık müşteri listelerini düzenlemek, farklı kaynaklardan gelen verileri birleştirmek ya da Excel formüllerini yazmak gibi işler yapay zekayla çok daha hızlı yapılır. Özellikle teknik bilgisi sınırlı ekip üyeleri için büyük kolaylık sağlar.
+Dağınık müşteri listelerini düzenlemek, farklı kaynaklardan gelen verileri birleştirmek ya da Excel formüllerini yazmak gibi işler yapay zekayla çok daha hızlı yapılır. Özellikle teknik bilgisi sınırlı ekip üyeleri için büyük kolaylık sağlar. Belge ve tablo yükü en ağır sektörlerden biri için örnekleri [muhasebe bürolarında yapay zeka](/blog/mali-musavirlik-burolarinda-yapay-zeka/) yazımızda topladık.
 
 ## Nerede dikkatli olmalısınız?
 
