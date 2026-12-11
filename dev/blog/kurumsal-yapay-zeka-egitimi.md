@@ -17,7 +17,7 @@ Bu yazıda kurumsal bir yapay zeka eğitiminde hangi konuların olması gerekti�
 
 ## Kurumsal yapay zeka eğitimi neden genel bir kurstan farklıdır?
 
-İnternetteki genel kurslar herkese aynı örnekleri gösterir. Kurumsal eğitimin farkı, **sizin şirketinizin işleri, belgeleri ve kurallarıyla** ilerlemesidir. Satış ekibi kendi teklif metinleri üzerinde, insan kaynakları kendi ilan ve yazışmaları üzerinde, muhasebe kendi tabloları üzerinde çalışır.
+İnternetteki genel kurslar herkese aynı örnekleri gösterir. Kurumsal eğitimin farkı, **sizin şirketinizin işleri, belgeleri ve kurallarıyla** ilerlemesidir. Satış ekibi kendi teklif metinleri üzerinde, insan kaynakları kendi ilan ve yazışmaları üzerinde, muhasebe kendi tabloları üzerinde çalışır. Muhasebe tarafında hangi işlerin öne çıktığını [mali müşavirlik ve muhasebe işlerinde yapay zeka](/blog/mali-musavirlik-burolarinda-yapay-zeka/) yazımızda örnekledik.
 
 Bu farkın iki önemli sonucu vardır. Birincisi, ekip eğitimden çıktığında yarın sabah ne yapacağını bilir. İkincisi, şirketin hangi bilgiyi yapay zeka araçlarına verip veremeyeceği eğitim sırasında netleşir; böylece "herkes kendi bildiği aracı, kendi bildiği şekilde kullanıyor" durumunun önüne geçilir.
 
