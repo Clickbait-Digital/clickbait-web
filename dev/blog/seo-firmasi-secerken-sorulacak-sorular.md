@@ -114,7 +114,7 @@ Teklifleri karşılaştırırken aynı kalemlere bakın:
 7. Sözleşme süresi ve sonlandırma koşulları
 8. Aylık ücret ve ücrete neyin dahil olmadığı
 
-Fiyatı düşük ama bu kalemlerin yarısını içermeyen bir teklif, sonunda daha pahalıya gelebilir.
+Fiyatı düşük ama bu kalemlerin yarısını içermeyen bir teklif, sonunda daha pahalıya gelebilir. Aylık ücretin hangi kalemlere göre değiştiğini [SEO fiyatlarını belirleyen 8 etken](/blog/seo-hizmeti-ucreti/) yazımızda ayrıntılı anlattık.
 
 ## Kısa kontrol listesi
 
