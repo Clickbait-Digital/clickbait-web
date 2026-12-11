@@ -94,7 +94,7 @@ Aşağıdaki tabloyu kopyalayıp kendi bilgilerinizle doldurabilirsiniz. Sağ s�
 
 ## Mecraya göre ek bilgiler
 
-**TV reklamı:** Film süresini, yayın dönemini, ulusal mı yerel mi yayın düşündüğünüzü ve filmde yer alması gereken ürün ya da mekânları yazın. Oyuncu, mekân ve müzik telif hakları prodüksiyon bütçesini etkiler.
+**TV reklamı:** Film süresini, yayın dönemini, ulusal mı yerel mi yayın düşündüğünüzü ve filmde yer alması gereken ürün ya da mekânları yazın. Oyuncu, mekân ve müzik telif hakları prodüksiyon bütçesini etkiler. Film bütçesini belirleyen diğer kalemleri [reklam filmi maliyetini belirleyen 9 kalem](/blog/reklam-filmi-maliyeti/) yazımızda topladık.
 
 **Radyo reklamı:** Spotun süresini, hangi saatlerde dinlenen kitleye ulaşmak istediğinizi ve seslendirmede tercih ettiğiniz tonu (samimi, kurumsal, enerjik) belirtin.
 

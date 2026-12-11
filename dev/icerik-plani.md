@@ -49,6 +49,7 @@ Hedef kelimeler: ankara dijital pazarlama ajansı, google ads ajansı ankara, se
 | ✅ | SEO hizmeti ücretini neler belirler? (12.12.2026) | seo fiyatları, seo hizmeti ücreti |
 | ✅ | Web sitesi bakımı nedir, neleri kapsar? (13.12.2026) | web sitesi bakımı, web sitesi bakım hizmeti |
 | ✅ | Mobil uygulama yaptırmak: maliyeti belirleyen 9 kalem (14.12.2026) | mobil uygulama maliyeti |
+| ✅ | Reklam filmi yaptırmak: maliyeti belirleyen 9 kalem (15.12.2026) | reklam filmi maliyeti |
 | ⏳ | Google Ads bütçesi nasıl belirlenir? | google ads bütçesi |
 | ✅ | SEO nedir, ne zaman sonuç verir? | seo nedir |
 | ✅ | Instagram reklamı nasıl verilir? Adım adım rehber (→ /ankara-instagram-reklam-ajansi/) | instagram reklamı nasıl verilir |
