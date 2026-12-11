@@ -65,7 +65,7 @@ Sitenin başka sistemlerle konuşması gerekiyorsa fiyat artar. Sık karşılaş
 - WhatsApp, canlı destek ya da yapay zeka destekli soru-cevap asistanı
 - Reklam ve analiz araçlarının dönüşüm takibiyle birlikte kurulması
 
-Bu bağlantılardan biri hazır bir eklentiyle kurulamıyorsa işinize özel bir yazılım gerekir; bu tür işleri [özel yazılım ve entegrasyon](/yazilim-ve-mobil-uygulama/) sayfamızda anlattık.
+Bu bağlantılardan biri hazır bir eklentiyle kurulamıyorsa işinize özel bir yazılım gerekir; bu tür işleri [özel yazılım ve entegrasyon](/yazilim-ve-mobil-uygulama/) sayfamızda anlattık. Site yerine ya da siteye ek olarak bir uygulama düşünüyorsanız, [mobil uygulama maliyetini belirleyen kalemleri](/blog/mobil-uygulama-maliyeti/) ayrı bir yazıda topladık.
 
 ## 8. Alan adı, hosting ve yıllık giderler
 
