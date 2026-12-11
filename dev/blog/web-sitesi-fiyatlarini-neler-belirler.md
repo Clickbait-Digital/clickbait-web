@@ -75,7 +75,7 @@ Hatırlatma: Alan adı ve hosting **sizin işletmenizin adına** kayıtlı olmal
 
 ## 9. Bakım ve destek
 
-Yayına alınan bir sitenin düzenli olarak yedeklenmesi, yazılımlarının güncellenmesi ve güvenliğinin takip edilmesi gerekir. Bazı teklifler bu hizmeti içermez; bazıları belirli bir süre ücretsiz destek verir; bazıları ise aylık ya da yıllık bakım paketi sunar. Teklifleri karşılaştırırken bakımın kapsamını ve süresini de hesaba katın.
+Yayına alınan bir sitenin düzenli olarak yedeklenmesi, yazılımlarının güncellenmesi ve güvenliğinin takip edilmesi gerekir. Bazı teklifler bu hizmeti içermez; bazıları belirli bir süre ücretsiz destek verir; bazıları ise aylık ya da yıllık bakım paketi sunar. Teklifleri karşılaştırırken bakımın kapsamını ve süresini de hesaba katın. Bakım hizmetinin hangi işleri kapsaması gerektiğini [web sitesi bakımı nedir?](/blog/web-sitesi-bakimi-nedir/) yazımızda ayrıntılı anlattık.
 
 ## Düşük fiyatın gizli maliyetleri
 

@@ -47,6 +47,7 @@ Hedef kelimeler: ankara dijital pazarlama ajansı, google ads ajansı ankara, se
 | ✅ | Google İşletme Profili ile yerel aramalarda öne çıkmak | google işletme profili |
 | ✅ | SEO firması seçerken sorulacak 10 soru: Ankara rehberi | seo firması nasıl seçilir |
 | ✅ | SEO hizmeti ücretini neler belirler? (12.12.2026) | seo fiyatları, seo hizmeti ücreti |
+| ✅ | Web sitesi bakımı nedir, neleri kapsar? (13.12.2026) | web sitesi bakımı, web sitesi bakım hizmeti |
 | ⏳ | Google Ads bütçesi nasıl belirlenir? | google ads bütçesi |
 | ✅ | SEO nedir, ne zaman sonuç verir? | seo nedir |
 | ✅ | Instagram reklamı nasıl verilir? Adım adım rehber (→ /ankara-instagram-reklam-ajansi/) | instagram reklamı nasıl verilir |
