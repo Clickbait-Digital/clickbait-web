@@ -18,7 +18,7 @@ SEO'yu reklamdan ayıran en önemli fark, tıklama başına ödeme yapmamanızd�
 
 SEO (Search Engine Optimization), bir web sitesinin Google gibi arama motorlarında, reklam ödemeden, **doğal sonuçlarda** daha üst sıralarda görünmesi için yapılan çalışmalardır. Google'da bir arama yaptığınızda en üstte "Sponsorlu" etiketli reklamlar, bazen bir harita ve altında doğal sonuçlar çıkar. SEO, bu doğal sonuçlardaki yerinizle ilgilenir.
 
-SEO tek bir işlem değildir. Sitenin teknik altyapısından içeriklerine, diğer sitelerden aldığı bağlantılardan Google İşletme Profili'ne kadar birçok parçanın birlikte çalışmasıdır.
+SEO tek bir işlem değildir. Sitenin teknik altyapısından içeriklerine, diğer sitelerden aldığı bağlantılardan Google İşletme Profili'ne kadar birçok parçanın birlikte çalışmasıdır. Bugün buna bir parça daha eklendi: ChatGPT ve Gemini gibi yapay zeka araçlarının cevaplarında görünmek. Bu yeni alanı ve SEO ile farkını [GEO ne demek, SEO'dan farkı ne?](/blog/geo-nedir-yapay-zeka-aramalarinda-gorunmek/) yazımızda anlattık.
 
 ## Google siteleri nasıl bulur ve sıralar?
 

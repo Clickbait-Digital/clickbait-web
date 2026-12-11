@@ -1,9 +1,10 @@
 ---
 baslik: GEO nedir? İşletmeniz ChatGPT ve Gemini'nin cevaplarında nasıl görünür?
-title: GEO Nedir? Yapay Zeka Aramalarında Görünmek | Clickbait
-description: GEO nedir, SEO'dan farkı ne? İşletmenizin ChatGPT, Gemini, Perplexity ve Google'ın yapay zeka özetlerinde görünmesi için yapılabilecekleri anlattık.
+title: GEO Nedir? SEO Farkı ve Yapay Zeka Görünürlüğü | Clickbait
+description: GEO nedir, ne demek, SEO'dan farkı ne? İşletmenizin ChatGPT, Gemini, Perplexity ve Google'ın yapay zeka özetlerinde görünmesi için 7 adım, GEO, SEO ve AEO karşılaştırması ve görünürlüğü ölçme tablosu.
 ozet: Müşterileriniz artık yalnızca Google'da arama yapmıyor, yapay zeka asistanlarına da soru soruyor. GEO'nun ne olduğunu, SEO ile ilişkisini ve işletmenizin bu cevaplarda görünmesi için atabileceğiniz adımları anlattık.
 tarih: 2026-10-21
+guncelleme: 2026-12-11
 kume: dijital-pazarlama
 etiket: DİJİTAL PAZARLAMA
 kapak: Yapay zeka aramaları
@@ -13,6 +14,19 @@ kisa_cevap: GEO (Generative Engine Optimization), bir işletmenin ChatGPT, Gemin
 "Ankara'da hangi ajansla çalışmalıyım?", "Çayyolu'nda iyi bir diş kliniği önerir misin?" Müşterileriniz bu soruları artık yalnızca Google'a değil, ChatGPT'ye, Gemini'ye ya da Perplexity'ye de soruyor. Google da birçok aramada sonuçların en üstünde yapay zekayla hazırlanmış bir özet gösteriyor. Bu cevaplarda adınızın geçip geçmemesi, yeni bir görünürlük alanı hâline geldi. Diş kliniği örneğindeki gibi sağlık işletmelerinde bunu [klinik SEO](/doktorlar-icin-seo/) çalışmasının bir parçası olarak ele alıyoruz.
 
 **GEO** (Generative Engine Optimization, Türkçesiyle üretken yapay zeka motorları için optimizasyon), işletmenizin bu yapay zeka cevaplarında doğru bilgiyle yer alması için yapılan çalışmalara verilen addır.
+
+## GEO ne demek? SEO ve AEO ile farkı
+
+Bu alanda üç kısaltma sık geçiyor ve çoğu zaman birbirinin yerine kullanılıyor. Aralarındaki fark, hedeflenen sonuçtadır:
+
+| | SEO | AEO | GEO |
+|---|---|---|---|
+| Açılımı | Search Engine Optimization (arama motoru optimizasyonu) | Answer Engine Optimization (cevap motoru optimizasyonu) | Generative Engine Optimization (üretken yapay zeka optimizasyonu) |
+| Nerede görünmek | Google ve Bing'in sonuç listesi | Öne çıkan snippet'lar, sesli asistan cevapları, "Diğer kullanıcılar şunları da sordu" kutuları | ChatGPT, Gemini, Perplexity, Copilot ve Google'ın yapay zeka özetleri |
+| Başarı ölçüsü | Sıra ve tıklama | Sorunun cevabı olarak gösterilmek | Cevabın içinde adınızın doğru bilgiyle geçmesi |
+| Temel iş | Teknik altyapı, içerik, bağlantı | Soruya kısa ve net cevap veren içerik | SEO + AEO + işletme bilgisinin her yerde tutarlı olması ve güvenilir sitelerde anılmak |
+
+Kısacası GEO ayrı bir dünya değildir: iyi bir SEO'nun ve soruya net cevap veren içeriğin üzerine kurulur.
 
 ## GEO, SEO'nun yerini mi alıyor?
 
@@ -53,6 +67,39 @@ Yazılarınızın kim tarafından yazıldığını, işi kimin yürüttüğünü
 ### 7. llms.txt ekleyin ve ölçün
 
 **llms.txt**, yapay zeka araçları için sitenizin kısa bir özetini sunan, sitenin kök dizinine konan bir metin dosyasıdır. Henüz bütün araçların kullandığı resmî bir standart değildir, ancak eklemesi kolaydır ve zararı yoktur. Görünürlüğünüzü ölçmek için Bing Webmaster Tools'taki yapay zeka performansı raporuna bakabilir, ayda bir kez müşterilerinizin sorabileceği soruları ChatGPT, Gemini ve Perplexity'ye sorup cevapları not edebilirsiniz.
+
+## GEO çalışmasının sonucu nasıl ölçülür?
+
+Klasik SEO'da sırayı ve tıklamayı Search Console'da görürsünüz. Yapay zeka cevaplarında ise henüz her aracın verdiği hazır bir rapor yok. Bu yüzden ölçüm iki yoldan yapılır:
+
+- **Araçların kendi raporları:** Bing Webmaster Tools'taki yapay zeka performansı raporu, sitenizin Copilot gibi Microsoft araçlarının cevaplarında kaynak olarak ne sıklıkla gösterildiğini gösterir. Google Search Console'daki veriler de yapay zeka özetlerinde görünen sayfaların gösterimlerini genel performans raporunun içinde sayar.
+- **Elle test:** Müşterilerinizin sorabileceği 8–10 soruyu belirleyin ve ayda bir aynı soruları aynı araçlara sorun. Cevapları aşağıdaki gibi bir tabloya yazın.
+
+| Soru | ChatGPT | Gemini | Perplexity | Google yapay zeka özeti |
+|---|---|---|---|---|
+| "Ankara'da [hizmetiniz] için hangi firmayı önerirsin?" | Adımız geçiyor mu? | | | |
+| "[İşletme adınız] ne iş yapar?" | Bilgi doğru mu? | | | |
+| "[Semtiniz]de iyi bir [sektörünüz] önerir misin?" | Kaçıncı sırada? | | | |
+
+Cevaplar kişiye, konuma ve zamana göre değişebildiği için tek bir testten sonuç çıkarmayın; aylar içindeki eğilime bakın. Biz kendi sitemiz için bu testi ayda bir yapıyoruz.
+
+## Sık sorulan sorular
+
+### GEO ile SEO aynı şey mi?
+
+Hayır, ama birbirinden ayrılmazlar. SEO, sitenizin arama sonuçlarında üst sıralarda görünmesi için yapılır; GEO ise yapay zeka araçlarının verdiği cevaplarda adınızın doğru geçmesini hedefler. Yapay zeka araçları büyük ölçüde arama motorlarının dizinlerinden ve web'deki sayfalardan yararlandığı için iyi bir SEO, GEO'nun temelidir.
+
+### GEO için ayrı bir web sitesi ya da ayrı içerik gerekir mi?
+
+Gerekmez. Aynı sitede, her hizmet için kısa ve net bir tanım, gerçek müşteri sorularını cevaplayan sık sorulan sorular, yapılandırılmış veri ve güncel işletme bilgileri yeterlidir. Yapay zeka için ayrı yazılmış, insanlara hitap etmeyen metinler işe yaramaz.
+
+### Küçük bir işletme için GEO gerekli mi?
+
+Müşterileriniz yapay zeka asistanlarına "Ankara'da iyi bir … önerir misin?" diye soruyorsa evet. İyi haber şu: küçük bir işletme için yapılacakların çoğu (net tanım, tutarlı bilgi, Google İşletme Profili, yapılandırılmış veri) zaten iyi bir yerel SEO'nun parçasıdır.
+
+### ChatGPT'ye işletmemi önermesi için ödeme yapabilir miyim?
+
+Organik cevaplarda bir işletmenin önerilmesi için ödeme yapılan bir yol yoktur; cevaplar araçların web'deki bilgilerden derlediği içeriklere dayanır. Bazı araçlarda reklam alanları ayrıca bulunabilir, ama bunlar cevabın kendisinden ayrı tutulur ve reklam olarak işaretlenir.
 
 ## Kısaca
 

@@ -97,6 +97,8 @@ Aldığınız teklifleri aşağıdaki gibi bir tabloya yazın. Boş kalan her sa
 | Sözleşme süresi ve fesih koşulu | | | |
 | Aylık ücret | | | |
 
+Tabloda "yapay zeka aramalarında görünürlük" satırı yeni bir kalem; ChatGPT ve Gemini gibi araçların cevaplarında görünmek için neler yapıldığını [yapay zeka aramalarında görünmek (GEO)](/blog/geo-nedir-yapay-zeka-aramalarinda-gorunmek/) yazımızda anlattık.
+
 ## Ucuz SEO'nun gizli maliyetleri
 
 Aylık ücreti belirgin biçimde düşük bir teklif cazip görünebilir. Ama şunlara dikkat edin:
