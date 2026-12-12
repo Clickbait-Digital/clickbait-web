@@ -33,7 +33,7 @@ Reklam ve SEO, ziyaretçiyi sitenize getirir; ziyaretçiyi müşteriye çeviren 
 - Ne yaptığınız, nerede olduğunuz ve neden size güvenilmesi gerektiği ilk ekranda anlaşılıyor mu?
 - Kısa ve kolay doldurulan bir iletişim formu var mı?
 
-Sitenizde hangi sayfaların bulunması gerektiğini [kurumsal web sitesinde olması gereken 8 sayfa](/blog/kurumsal-web-sitesinde-olmasi-gereken-sayfalar/) yazımızda anlattık. Ankara'daki işletme sitelerinin çoğunun telefonda yavaş açıldığını [Ankara işletme siteleri araştırmamızda](/blog/ankara-isletme-siteleri-arastirmasi-2026/) gördük; bu adım çoğu işletme için en hızlı kazançtır.
+Sitenizde hangi sayfaların bulunması gerektiğini [kurumsal web sitesinde olması gereken 8 sayfa](/blog/kurumsal-web-sitesinde-olmasi-gereken-sayfalar/) yazımızda anlattık. Ankara'daki işletme sitelerinin çoğunun telefonda yavaş açıldığını [Ankara işletme siteleri araştırmamızda](/blog/ankara-isletme-siteleri-arastirmasi-2026/) gördük; bu adım çoğu işletme için en hızlı kazançtır. Sitenizi bu hâle getirmek için [Ankara web tasarım firması](/web-tasarim/) olarak nasıl çalıştığımızı da anlattık.
 
 ## 3. Gelen talepleri ölçün
 
@@ -50,7 +50,7 @@ Google Analytics bunları ücretsiz ölçer; doğru kurulduğunda reklam hesapla
 Hizmetiniz Google'da aranıyorsa en sıcak müşteriler oradadır: ihtiyacı olan, şu an çözüm arayan kişiler. Burada iki yol var:
 
 - **Google Ads:** Reklamınız ilk gün görünür, bütçeyi siz belirlersiniz ve yalnızca tıklamalar için ödersiniz. Ödemeyi durdurduğunuzda görünürlük de durur.
-- **SEO:** Sitenizin aynı aramalarda reklam ödemeden üst sıralara çıkması için yapılan çalışmadır. Sonuç vermesi aylar sürer ama kalıcıdır.
+- **SEO:** Sitenizin aynı aramalarda reklam ödemeden üst sıralara çıkması için yapılan çalışmadır. Sonuç vermesi aylar sürer ama kalıcıdır. Ankara'daki işletmeler için bu çalışmayı nasıl yürüttüğümüzü [Ankara SEO ajansı](/ankara-seo/) sayfamızda anlattık.
 
 Küçük işletmeler için sık işe yarayan yol, Google Ads ile başlayıp hangi aramaların talep getirdiğini öğrenmek ve SEO'yu bu aramalara göre planlamaktır. İkisinin farkını [Google Ads mi SEO mu?](/blog/google-ads-mi-seo-mu/) yazımızda, SEO'nun ne zaman sonuç verdiğini [SEO nedir, ne zaman sonuç verir?](/blog/seo-nedir-ne-zaman-sonuc-verir/) yazımızda anlattık.
 

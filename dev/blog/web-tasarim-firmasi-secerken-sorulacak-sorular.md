@@ -54,7 +54,7 @@ Hangi sayfaların olması gerektiğini [kurumsal web sitesinde olması gereken 8
 
 ## 8. SEO ve hız teklife dahil mi?
 
-Bir siteyi "SEO uyumlu" yapmak ile o site için aylık SEO çalışması yürütmek farklı işlerdir. Teklifte en azından şunların olup olmadığını sorun: her sayfa için başlık ve açıklama, düzgün adres yapısı, site haritası, Search Console kurulumu, görsel optimizasyonu ve mobil hız.
+Bir siteyi "SEO uyumlu" yapmak ile o site için aylık SEO çalışması yürütmek farklı işlerdir. Teklifte en azından şunların olup olmadığını sorun: her sayfa için başlık ve açıklama, düzgün adres yapısı, site haritası, Search Console kurulumu, görsel optimizasyonu ve mobil hız. Site açıldıktan sonra süren aylık çalışmayı [Ankara'da SEO ajansı olarak sunduğumuz hizmet](/ankara-seo/) sayfasında ayrıca anlattık.
 
 Mevcut bir siteyi yeniliyorsanız eski adreslerin yenilerine yönlendirilip yönlendirilmeyeceğini mutlaka sorun. Bu adım atlanırsa sitenin Google'da kazandığı sıralamalar kaybolabilir; ayrıntısını [web sitenizi yenilerken Google sıralamanızı korumak](/blog/web-sitesi-yenilerken-google-siralamasini-korumak/) yazımızda anlattık.
 

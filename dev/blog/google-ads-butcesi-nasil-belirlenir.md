@@ -25,7 +25,7 @@ Bu iki bilgi, bir talep için ne kadar ödeyebileceğinizi belirler. Bir müşte
 
 ## 2. Kaç tıklamadan bir talep geldiğini tahmin edin
 
-Reklamınıza tıklayan herkes sizi aramaz. Sitenize gelen ziyaretçilerin ne kadarının arama yaptığı, WhatsApp'tan yazdığı ya da form doldurduğu, sitenizin kalitesine bağlıdır. Telefonda hızlı açılan, tek dokunuşla arama yapılabilen ve ne sunduğunuzu ilk ekranda anlatan bir site, aynı tıklamadan çok daha fazla talep alır.
+Reklamınıza tıklayan herkes sizi aramaz. Sitenize gelen ziyaretçilerin ne kadarının arama yaptığı, WhatsApp'tan yazdığı ya da form doldurduğu, sitenizin kalitesine bağlıdır. Telefonda hızlı açılan, tek dokunuşla arama yapılabilen ve ne sunduğunuzu ilk ekranda anlatan bir site, aynı tıklamadan çok daha fazla talep alır. Reklamdan gelen ziyaretçiyi talebe çeviren bir siteyi nasıl kurduğumuzu [Ankara web tasarım ajansı](/web-tasarim/) olarak hizmet sayfamızda anlattık.
 
 Daha önce reklam verdiyseniz bu oranı Google Analytics'ten ya da reklam hesabınızdaki dönüşüm verisinden bulabilirsiniz. İlk kez reklam veriyorsanız ihtiyatlı bir tahminle başlayın ve test döneminde gerçek rakamla değiştirin. Sitenizi bu açıdan nasıl hazırlayacağınızı [kurumsal web sitesinde olması gereken 8 sayfa](/blog/kurumsal-web-sitesinde-olmasi-gereken-sayfalar/) yazımızda anlattık.
 

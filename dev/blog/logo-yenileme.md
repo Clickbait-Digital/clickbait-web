@@ -106,7 +106,7 @@ Bunu önlemek için logonun kullanıldığı tüm yerleri bir tabloya yazın ve 
 
 Dijital kullanım yerleri birkaç gün içinde değiştirilebilir; tabela, araç ve ambalaj gibi yerler ise daha fazla zaman ve bütçe ister. Eski basılı stokları bitirmeye mi yoksa yeni logoyla hemen basmaya mı karar vereceğinizi de baştan belirleyin.
 
-Web sitesinde logo ve sekme simgesi değiştiğinde, Google arama sonuçlarında görünen küçük simgenin güncellenmesi biraz zaman alabilir; bu normaldir. Logo değişikliği bir web sitesi yenilemesiyle aynı döneme denk geliyorsa, [web sitesi yenilerken Google sıralamanızı korumak](/blog/web-sitesi-yenilerken-google-siralamasini-korumak/) yazımıza da göz atın.
+Web sitesinde logo ve sekme simgesi değiştiğinde, Google arama sonuçlarında görünen küçük simgenin güncellenmesi biraz zaman alabilir; bu normaldir. Logo değişikliği bir web sitesi yenilemesiyle aynı döneme denk geliyorsa, [web sitesi yenilerken Google sıralamanızı korumak](/blog/web-sitesi-yenilerken-google-siralamasini-korumak/) yazımıza da göz atın. Yeni kimliği sitenizin tamamına yansıtmak isterseniz [kurumsal web sitesi tasarımı](/web-tasarim/) hizmetimize göz atabilirsiniz.
 
 ## Yeni logoyu duyurmak
 

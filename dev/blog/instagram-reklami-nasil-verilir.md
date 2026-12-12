@@ -43,7 +43,7 @@ Reklama başlamadan önce şu dört şeyin hazır olması, ileride yaşanacak bi
 1. **Profesyonel hesap:** Instagram hesabınızı ayarlardan "işletme" ya da "içerik üreticisi" hesabına çevirin. Reklam vermek ve istatistikleri görmek için gereklidir.
 2. **Meta işletme hesabı:** Instagram hesabınızı ve varsa Facebook sayfanızı Meta Business Suite üzerinden bir işletme hesabına bağlayın. Reklam hesabı da bu işletme hesabının altında açılır.
 3. **Ödeme yöntemi:** Reklam hesabına bir ödeme yöntemi ekleyin. Reklam bütçesi doğrudan Meta'ya ödenir.
-4. **Ölçüm:** Web sitenize trafik ya da form getirmek istiyorsanız sitenize Meta pikselini kurun. Piksel, reklamı görüp sitenize gelen kişilerin ne yaptığını ölçer ve sonradan bu kişilere tekrar ulaşmanızı sağlar.
+4. **Ölçüm:** Web sitenize trafik ya da form getirmek istiyorsanız sitenize Meta pikselini kurun. Piksel, reklamı görüp sitenize gelen kişilerin ne yaptığını ölçer ve sonradan bu kişilere tekrar ulaşmanızı sağlar. Reklamdan gelen ziyaretçiyi karşılayacak hızlı ve mobil uyumlu bir siteniz yoksa [Ankara'da web sitesi yaptırma](/web-tasarim/) sürecini anlattığımız sayfaya bakabilirsiniz.
 
 Bir ajansla çalışıyorsanız reklam hesabının ve işletme hesabının **sizin adınıza** açılmasına, ajansın yalnızca yönetici olarak eklenmesine dikkat edin. Böylece ajansla çalışmayı bıraksanız bile verileriniz ve geçmiş kampanyalarınız sizde kalır.
 

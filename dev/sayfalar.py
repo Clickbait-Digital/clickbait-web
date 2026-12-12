@@ -281,7 +281,7 @@ ANKARA = [
     'adres': 'ankara-seo', 'kisa': 'Ankara SEO', 'ust': 'dijital-pazarlama', 'renk': 'blue',
     'title': 'Ankara SEO Ajansı | Aylık SEO Hizmeti | Clickbait', 'guncelleme': '2026-11-23',
     'description': 'Ankara SEO hizmeti: teknik SEO, yerel SEO, Google İşletme Profili ve içerikle sitenizi Google’da öne çıkarmak için çalışıyoruz. Her ay şeffaf rapor.',
-    'h1': 'Ankara SEO: Google’da sizi arayan müşteriler sizi bulsun',
+    'h1': 'Ankara SEO ajansı: Google’da sizi arayan müşteriler sizi bulsun',
     'giris': 'Sitenizin teknik altyapısını düzeltiyor, müşterilerinizin Ankara’da ve Türkiye genelinde gerçekten aradığı kelimelere göre içerik planlıyor, Google İşletme Profilinizi güçlendiriyoruz. Her ay neyin değiştiğini sade bir raporla paylaşıyoruz.',
     'kapsam': 'Ankara SEO ajansı olarak neler yapıyoruz?',
     'kartlar': [

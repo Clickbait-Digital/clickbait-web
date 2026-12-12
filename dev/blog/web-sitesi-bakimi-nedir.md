@@ -72,7 +72,7 @@ Siteyi kendiniz güncellemek istiyorsanız, bakım yapan ekibin size yönetim pa
 
 ### 8. Search Console ve teknik hataların takibi
 
-Google Search Console, sitenizde Google'ın fark ettiği sorunları bildirir: dizine eklenemeyen sayfalar, bulunamayan adresler (404), mobil kullanım sorunları, güvenlik uyarıları. Bu bildirimleri kimse okumuyorsa sorunlar aylarca fark edilmeden kalabilir. Bakım kapsamında bu hataların takip edilip düzeltilmesi, sitenin Google'daki görünürlüğünü de korur. Kendi başınıza bakabileceğiniz kontrolleri [teknik SEO kontrol listesi](/blog/teknik-seo-kontrol-listesi/) yazımızda topladık.
+Google Search Console, sitenizde Google'ın fark ettiği sorunları bildirir: dizine eklenemeyen sayfalar, bulunamayan adresler (404), mobil kullanım sorunları, güvenlik uyarıları. Bu bildirimleri kimse okumuyorsa sorunlar aylarca fark edilmeden kalabilir. Bakım kapsamında bu hataların takip edilip düzeltilmesi, sitenin Google'daki görünürlüğünü de korur. Kendi başınıza bakabileceğiniz kontrolleri [teknik SEO kontrol listesi](/blog/teknik-seo-kontrol-listesi/) yazımızda topladık. Bu bildirimleri aylık çalışmanın parçası olarak nasıl takip ettiğimizi [Ankara SEO hizmeti](/ankara-seo/) sayfamızda anlattık.
 
 ## Bakım yapılmayan sitelerde en sık görülen sorunlar
 
