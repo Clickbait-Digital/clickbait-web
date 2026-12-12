@@ -99,7 +99,7 @@ Aşağıdakilerden biriyle karşılaşırsanız iki kez düşünün:
 
 - **Yüz yüze çalışma imkânı:** Ürün, ofis ya da ekip çekimi gerekiyorsa, ajansın Ankara'da olması çekimleri planlamayı kolaylaştırır. Başlangıç toplantısının yüz yüze yapılması da markanızı anlatmanızı kolaylaştırır.
 - **Yerel hedef kitle:** Ankara'daki müşterilere ulaşmak istiyorsanız, ajansın paylaşımlarda ve reklamlarda bölge hedeflemesini nasıl kullandığını sorun.
-- **LinkedIn'in önemi:** Ankara'da firmalara, kurumlara ve mühendislik ya da teknoloji alanlarına hizmet veren çok sayıda işletme var. Bu işletmeler için LinkedIn şirket sayfası, Instagram'dan daha fazla iş getirebilir. Ajansın LinkedIn deneyimini de sorun.
+- **LinkedIn'in önemi:** Ankara'da firmalara, kurumlara ve mühendislik ya da teknoloji alanlarına hizmet veren çok sayıda işletme var. Bu işletmeler için LinkedIn şirket sayfası, Instagram'dan daha fazla iş getirebilir. Ajansın LinkedIn deneyimini de sorun. Bir şirket sayfasının nasıl kurulup yönetileceğini [LinkedIn şirket sayfası rehberimizde](/blog/linkedin-sirket-sayfasi-yonetimi/) anlattık.
 
 ## Teklifleri karşılaştırırken
 
