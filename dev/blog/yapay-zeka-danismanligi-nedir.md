@@ -81,7 +81,7 @@ Yapay zeka danışmanlığının maliyeti tek bir fiyatla ifade edilemez; şu et
 - Ekip eğitiminin kapsamı ve kaç kişiye verileceği
 - Kurulumdan sonra düzenli destek ve bakım istenip istenmediği
 
-Kullanılacak araçların kendi abonelik ücretleri de ayrıca hesaba katılmalıdır. Pilot uygulama ile başlamak, büyük bir bütçe ayırmadan önce kazancı görmenizi sağlar.
+Kullanılacak araçların kendi abonelik ücretleri de ayrıca hesaba katılmalıdır. Pilot uygulama ile başlamak, büyük bir bütçe ayırmadan önce kazancı görmenizi sağlar. Ücreti belirleyen etkenleri ve teklifleri karşılaştırma tablosunu [yapay zeka danışmanlığı ücretini neler belirler?](/blog/yapay-zeka-danismanligi-ucreti/) yazımızda ayrıntılı anlattık.
 
 ## KVKK ve veri güvenliği: atlanmaması gereken adım
 
