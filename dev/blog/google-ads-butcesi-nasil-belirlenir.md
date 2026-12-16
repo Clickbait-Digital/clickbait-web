@@ -1,18 +1,45 @@
 ---
-baslik: Google Ads bütçesi nasıl belirlenir? Hedeften geriye doğru 6 adımlık hesap
-title: Google Ads Bütçesi Nasıl Belirlenir ve Ayarlanır? 6 Adım | Clickbait
-description: Google Ads'de bütçe nasıl ayarlanır? Hedef müşteri sayısından geriye doğru hesap, tıklama maliyeti, günlük bütçe ayarı, test dönemi ve bütçeyi artırma zamanı.
+baslik: Google Ads bütçesi nasıl ayarlanır ve belirlenir? Panel ayarı ve 6 adımlık hesap
+title: Google Ads Bütçesi Nasıl Ayarlanır? Panel + Hesap | Clickbait
+description: Google Ads'de reklam bütçesi nasıl ayarlanır? Panelde 5 adım, günlük / paylaşılan / toplam bütçe farkı, teklif stratejisi seçimi ve ne kadar ayıracağınızı bulan örnek hesap.
 ozet: "Google reklamına ayda ne kadar ayırmalıyım?" sorusunun tek bir doğru rakamı yok, ama doğru bir hesabı var. Hedeflediğiniz müşteri sayısından geriye doğru giderek bütçenizi 6 adımda nasıl belirleyeceğinizi anlattık.
 tarih: 2026-10-29
+guncelleme: 2026-12-16
 kume: dijital-pazarlama
 etiket: DİJİTAL PAZARLAMA
 kapak: Bütçe hesabı
 simge: kredi
-kisa_cevap: Google Ads bütçesi hedeften geriye doğru hesaplanır: önce ayda kaç yeni müşteri istediğinizi ve kaç talepten bir müşteri çıktığını belirleyin, sitenizin kaç tıklamadan bir talep aldığını tahmin edin, Anahtar Kelime Planlayıcısı'ndan tıklama maliyetini öğrenin ve gereken tıklama sayısını bu maliyetle çarpın. Ardından bütçeyi günlük tutara çevirin, birkaç haftalık bir test döneminde gerçek rakamları ölçün ve bütçeyi yalnızca talep başına maliyet hedefinizin altındayken artırın.
+kisa_cevap: Google Ads'de bütçeyi ayarlamak için Kampanyalar sayfasında kampanyayı bulun, "Bütçe" sütunundaki kurşun kalem simgesine tıklayın, yeni ortalama günlük bütçeyi yazıp kaydedin; aylık tutarı 30,4'e bölerek günlük bütçeyi bulursunuz. Ne kadar ayıracağınız ise hedeften geriye doğru hesaplanır: önce ayda kaç yeni müşteri istediğinizi ve kaç talepten bir müşteri çıktığını belirleyin, sitenizin kaç tıklamadan bir talep aldığını tahmin edin, Anahtar Kelime Planlayıcısı'ndan tıklama maliyetini öğrenin ve gereken tıklama sayısını bu maliyetle çarpın. Bütçeyi yalnızca talep başına maliyet hedefinizin altındayken artırın.
 ---
 Google reklamı vermek isteyen işletmelerin ilk sorusu hep aynıdır: "Ayda ne kadar ayırmalıyım?" Bu soruya tek bir rakamla cevap veren herkes tahmin yürütüyor demektir. Bir kombi servisinin, bir dil kursunun ve bir konut projesinin ihtiyacı birbirinden çok farklıdır.
 
-Ama bütçeyi tahminle değil, hesapla belirlemek mümkün. Yöntem basit: ulaşmak istediğiniz sonuçtan başlayıp geriye doğru gitmek. Bu yazıda bu hesabı 6 adımda, örnek bir hesapla anlattık.
+Ama bütçeyi tahminle değil, hesapla belirlemek mümkün. Yöntem basit: ulaşmak istediğiniz sonuçtan başlayıp geriye doğru gitmek. Bu yazıda önce bütçenin Google Ads panelinde nasıl ayarlandığını, ardından ne kadar ayırmanız gerektiğini 6 adımda, örnek bir hesapla anlattık.
+
+## Google Ads'de bütçe nasıl ayarlanır? Panelde 5 adım
+
+Tutarı zaten biliyorsanız ayarlamak bir dakikadan kısa sürer:
+
+1. Google Ads hesabınızda sol menüden **Kampanyalar**'ı açın.
+2. Bütçesini ayarlamak istediğiniz kampanyayı bulun.
+3. **"Bütçe"** sütunundaki **kurşun kalem** simgesine tıklayın.
+4. Yeni **ortalama günlük bütçeyi** yazın. Aylık bir tutarla çalışıyorsanız onu 30,4'e bölün; örneğin ayda 6.000 TL için günlük bütçe yaklaşık 197 TL'dir.
+5. **Kaydet**'e basın.
+
+Bütçeyi istediğiniz zaman değiştirebilirsiniz. Yine de her gün oynamak yerine birkaç günlük sonucu görüp karar vermek daha sağlıklıdır; tek bir günün verisi yanıltıcı olabilir.
+
+### Günlük, paylaşılan ve toplam bütçe: hangisini seçmelisiniz?
+
+Google Ads'de üç bütçe türü vardır:
+
+| Bütçe türü | Nasıl çalışır? | Ne zaman uygun? |
+| --- | --- | --- |
+| Ortalama günlük bütçe | Her kampanyanın kendi günlük tutarı vardır | Çoğu işletme için başlangıç noktası; sürekli yayındaki kampanyalar |
+| Paylaşılan bütçe | Tek bir günlük tutarı birden fazla kampanya ortak kullanır; birinin harcamadığı tutar diğerine geçer | Aynı hedefe çalışan birkaç arama kampanyanız varsa |
+| Toplam kampanya bütçesi | Başlangıç ve bitiş tarihi olan kampanyanın tamamı için sabit bir tutar girilir | Açılış, kampanya dönemi, etkinlik gibi süresi belli işler |
+
+Paylaşılan bütçeyi **Araçlar → Bütçeler ve teklif → Paylaşılan bütçeler** bölümünden oluşturursunuz; Maksimum Performans kampanyalarında kullanılamaz. Toplam kampanya bütçesi ise yalnızca yeni kampanya oluştururken seçilebilir ve sonradan değiştirilemez; bu yüzden emin değilseniz günlük bütçeyle başlayın.
+
+Ayarı biliyorsanız geriye asıl soru kalıyor: ne kadar?
 
 ## 1. Hedefi müşteri sayısıyla yazın
 
@@ -76,7 +103,18 @@ Bütçeniz küçükse onu her yere yaymak yerine daraltın: reklamları yalnızc
 - Hangi kelimelerin ve reklam metinlerinin **talep getirdiğini** ölçün. Bunun için form, telefon ve WhatsApp tıklamalarının dönüşüm olarak takip edilmesi şarttır; dönüşüm takibi olmadan bütçe kararı vermek karanlıkta yol almaktır. Form, telefon ve WhatsApp ölçümünü nasıl kuracağınızı [dönüşüm takibi rehberimizde](/blog/donusum-takibi-nasil-kurulur/) anlattık.
 - Örnek hesaptaki varsayımları gerçek rakamlarla değiştirin: gerçek tıklama maliyeti ve gerçek talep oranı.
 
-Test döneminden sonra bütçeyi şu durumda artırın: **talep başına maliyetiniz hedefinizin altındaysa** ve Google kampanyanızı **"Bütçe nedeniyle sınırlı"** olarak gösteriyorsa. Bu, daha fazla bütçeyle aynı maliyetle daha fazla talep alabileceğiniz anlamına gelir. Talep maliyeti hedefinizin üstündeyse bütçeyi artırmak yerine önce kelimeleri, reklam metinlerini ve sitenizi iyileştirin.
+Test döneminden sonra bütçeyi şu durumda artırın: **talep başına maliyetiniz hedefinizin altındaysa** ve Google kampanyanızı **"Bütçeyle sınırlı"** olarak gösteriyorsa. Bu, daha fazla bütçeyle aynı maliyetle daha fazla talep alabileceğiniz anlamına gelir. Talep maliyeti hedefinizin üstündeyse bütçeyi artırmak yerine önce kelimeleri, reklam metinlerini ve sitenizi iyileştirin.
+
+## Bütçe ve teklif ayarı: ikisi aynı şey değil
+
+Bütçe, günde ortalama ne kadar harcamak istediğinizdir. **Teklif** ise bir tıklama ya da bir talep için ne kadar ödemeye hazır olduğunuzdur. Bütçeniz doğru olsa bile yanlış teklif stratejisi parayı yanlış yere harcatabilir:
+
+- **Tıklamaları artırma:** Google, bütçeniz dahilinde olabildiğince çok tıklama almaya çalışır. Henüz dönüşüm verisi olmayan yeni kampanyalarda işe yarar.
+- **Dönüşümleri artırma:** Bütçenin tamamını en çok talebi getirecek şekilde harcamayı hedefler. Dönüşüm takibi doğru kurulmadan seçilmemelidir.
+- **Hedef EBM (işlem başına maliyet):** Bir talep için ödemek istediğiniz ortalama tutarı siz belirlersiniz. 4. adımda bulduğunuz talep maliyeti burada işinize yarar.
+- **Manuel TBM:** Her kelimenin en yüksek tıklama teklifini kendiniz belirlersiniz. Kontrol sizdedir ama düzenli takip ister.
+
+Kampanyanız "Bütçeyle sınırlı" görünüyorsa tek çözüm bütçeyi artırmak değildir. Google'ın kendi önerilerinden biri teklifi biraz düşürmektir: tıklama başına daha az ödediğinizde aynı bütçeyle daha fazla tıklama alabilirsiniz. Teklifi çok düşürürseniz reklamınız görünmez olabilir; bu yüzden birkaç gün sonra sonucu kontrol edin.
 
 ## Sık yapılan hatalar
 
@@ -96,5 +134,23 @@ Test döneminden sonra bütçeyi şu durumda artırın: **talep başına maliyet
 - Birkaç hafta test edin; bütçeyi yalnızca talep başına maliyet hedefinizin altındayken artırın.
 
 Google reklamı mı yoksa SEO mu ile başlamanız gerektiğinden emin değilseniz [Google Ads mi SEO mu?](/blog/google-ads-mi-seo-mu/) yazımıza, dijital pazarlamaya hangi sırayla başlamanız gerektiğine [küçük işletmeler için dijital pazarlama rehberimize](/blog/kucuk-isletmeler-icin-dijital-pazarlama/) göz atabilirsiniz. Reklamları bir ajansla yürütmeyi düşünüyorsanız ajans ücretinin nasıl belirlendiğini ve hesabın kimin adına açılması gerektiğini [Google Ads ajansıyla çalışmak](/blog/google-ads-ajansiyla-calismak/) yazımızda anlattık.
+
+## Sık sorulan sorular
+
+### Google Ads günlük bütçemi neden aştı?
+
+Aramaların yoğun olduğu günlerde Google, çoğu kampanyada günlük bütçenizin iki katına kadar harcayabilir. Ay toplamında ise günlük bütçenizin 30,4 katından fazla ödeme yapmazsınız. Kampanya ay ortasında başladıysa ya da bütçe ay içinde değiştiyse günlük harcamalara değil, dönemin toplamına bakın.
+
+### Google Ads için en az ne kadar bütçe gerekir?
+
+Herkes için geçerli bir alt sınır yoktur. Pratik ölçü şudur: günlük bütçeniz, hedeflediğiniz kelimelerde en azından birkaç tıklama alabilmelidir. Günlük bütçe tek bir tıklamanın maliyetine yakınsa veri birikmez ve neyin işe yaradığını öğrenemezsiniz. Böyle bir durumda kelime sayısını ve bölgeyi daraltın.
+
+### Bütçeyi ne zaman artırmalıyım?
+
+Talep başına maliyetiniz hedefinizin altındaysa ve kampanya "Bütçeyle sınırlı" görünüyorsa. Talep maliyeti yüksekse önce kelimeleri, reklam metinlerini ve sitenizi iyileştirin.
+
+### Reklamı durdurmadan harcamayı azaltabilir miyim?
+
+Evet. Günlük bütçeyi düşürebilir, reklamları yalnızca telefonu açabildiğiniz saatlerde gösterebilir ya da talep getirmeyen kelimeleri durdurabilirsiniz. Önce talep getirmeyen kelimelerden başlamak, iyi çalışan kısmı korur.
 
 > Clickbait Dijital olarak Google reklamlarına her zaman bu hesapla başlıyoruz: hedefinizi ve sitenizin talep alma oranını birlikte belirliyor, küçük bir test bütçesiyle gerçek rakamları ölçüyor ve bütçeyi yalnızca talep getiren aramalara yoğunlaştırıyoruz. Ayrıntılar için [Ankara Google Ads ajansı](/ankara-google-ads-ajansi/) sayfamıza bakabilirsiniz. Çayyolu'ndaki ofisimizde yüz yüze görüşebilir, Türkiye'nin her yerinden online çalışabiliriz.
