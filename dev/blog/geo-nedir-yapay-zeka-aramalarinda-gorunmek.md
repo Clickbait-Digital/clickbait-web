@@ -1,10 +1,10 @@
 ---
 baslik: GEO nedir? İşletmeniz ChatGPT ve Gemini'nin cevaplarında nasıl görünür?
 title: GEO Nedir? SEO Farkı ve Yapay Zeka Görünürlüğü | Clickbait
-description: GEO nedir, ne demek, SEO'dan farkı ne? İşletmenizin ChatGPT, Gemini, Perplexity ve Google'ın yapay zeka özetlerinde görünmesi için 7 adım, GEO, SEO ve AEO karşılaştırması ve görünürlüğü ölçme tablosu.
-ozet: Müşterileriniz artık yalnızca Google'da arama yapmıyor, yapay zeka asistanlarına da soru soruyor. GEO'nun ne olduğunu, SEO ile ilişkisini ve işletmenizin bu cevaplarda görünmesi için atabileceğiniz adımları anlattık.
+description: GEO nedir, SEO'dan farkı ne? ChatGPT ve Gemini'de görünmek için 7 adım ve kendi sitemizde yaptığımız testin sonucu: 7 haftada yanlış bilgiler nasıl düzeldi?
+ozet: ChatGPT'ye kendi ajansımızı sorduk; eski adresimizi ve artık vermediğimiz bir hizmeti anlattı. Yedi hafta sonra aynı soruları yeniden sorduk. GEO'nun ne olduğunu, bu arada neleri değiştirdiğimizi ve sizin atabileceğiniz 7 adımı anlattık.
 tarih: 2026-10-21
-guncelleme: 2026-12-11
+guncelleme: 2026-12-17
 kume: dijital-pazarlama
 etiket: DİJİTAL PAZARLAMA
 kapak: Yapay zeka aramaları
@@ -33,6 +33,28 @@ Kısacası GEO ayrı bir dünya değildir: iyi bir SEO'nun ve soruya net cevap v
 Hayır. Yapay zeka asistanları cevap hazırlarken çoğu zaman arama motorlarının dizinlerinden ve web'deki sayfalardan yararlanır; Google'ın yapay zeka özetleri de Google'ın dizinindeki sayfalara dayanır. Yani Google'da ve Bing'de bulunamayan, ne anlattığı anlaşılmayan bir sitenin yapay zeka cevaplarında görünmesi de zordur. GEO, iyi bir SEO'nun üzerine eklenen bir katmandır. SEO'nun temellerini [SEO nedir, ne zaman sonuç verir?](/blog/seo-nedir-ne-zaman-sonuc-verir/) yazımızda anlattık.
 
 Farkı şurada: Klasik aramada amaç kullanıcının sitenize tıklamasıdır. Yapay zeka cevabında ise kullanıcı çoğu zaman cevabı okuyup geçer. Bu yüzden işletmenizin adının, ne yaptığının ve neden tercih edilmesi gerektiğinin cevabın içinde **doğru** geçmesi önem kazanır.
+
+## Kendi sitemizde denedik: 7 haftada ne değişti?
+
+Anlattıklarımızı önce kendi ajansımızda denedik. 20 Ekim 2026'da, web sitemizi yeniledikten hemen sonra ChatGPT'ye işletmemizi sorduk. Aldığımız cevap iç açıcı değildi: bizi tanıyordu ama eski hâlimizle. 9 Aralık'ta yeniden sorduk.
+
+| ChatGPT ne biliyordu? | 20 Ekim 2026 | 9 Aralık 2026 |
+|---|---|---|
+| Adresimiz | Eski adres; kaynakların "tutarsız" olduğunu da belirtti | Doğru (Çayyolu) |
+| Hizmetlerimiz | Artık vermediğimiz bir hizmeti sayıyor, yapay zeka danışmanlığını doğrulayamıyor | Güncel; iki gün önce sitemize eklediğimiz yazılım hizmeti bile var |
+| İşletme adımız | Eski yazım | Doğru yazım |
+| Dayandığı kaynaklar | Eski sitemizin kopyası ve LinkedIn sayfamız | Güncel sitemiz ve Google haritası |
+
+Arada yaptıklarımız şunlardı: siteyi Bing Webmaster Tools'a ekledik ve değişen sayfaları IndexNow ile bildirdik, LinkedIn sayfamızdaki adı, adresi ve hizmetleri güncelledik, her hizmet sayfasının başına kısa bir tanım koyduk, llms.txt dosyası hazırladık.
+
+Bu deneyden çıkardığımız dört ders:
+
+- **Siteyi yenilemek tek başına yetmiyor.** Yapay zeka aracı bir süre sitenizin eski kopyasını okumaya devam edebilir.
+- **Unuttuğunuz profiller konuşmaya devam ediyor.** Eski adresimiz yalnızca eski sitemizin kopyasında değil, bir rehber kaydında ve LinkedIn sayfamızda da duruyordu.
+- **Google'daki sıra ile yapay zekanın önerdiği firmalar aynı değil.** Ekim testinde önerilen ajanslar, Google'ın ilk sayfasındakilerden büyük ölçüde farklıydı.
+- **Kendi hesabınızla yaptığınız test sizi yanıltır.** ChatGPT, hafıza kapalıyken bile ajansın bize ait olduğunu bildiğini söyledi. Bu yüzden "bizi önerdi" sonucunu başarı saymıyoruz; yalnızca bilgilerin doğruluğuna bakıyoruz. Öneri testini oturumu kapalı bir pencerede yapın.
+
+Bir uyarı: bu tek bir işletmenin deneyimi. Hangi değişikliğin ne kadar etkili olduğunu ayrı ayrı ölçemedik; sizde süre daha kısa ya da daha uzun olabilir.
 
 ## Yapay zeka araçları bir işletmeyi nasıl "tanır"?
 
@@ -81,13 +103,9 @@ Klasik SEO'da sırayı ve tıklamayı Search Console'da görürsünüz. Yapay ze
 | "[İşletme adınız] ne iş yapar?" | Bilgi doğru mu? | | | |
 | "[Semtiniz]de iyi bir [sektörünüz] önerir misin?" | Kaçıncı sırada? | | | |
 
-Cevaplar kişiye, konuma ve zamana göre değişebildiği için tek bir testten sonuç çıkarmayın; aylar içindeki eğilime bakın. Biz kendi sitemiz için bu testi ayda bir yapıyoruz.
+Cevaplar kişiye, konuma ve zamana göre değişebildiği için tek bir testten sonuç çıkarmayın; aylar içindeki eğilime bakın.
 
 ## Sık sorulan sorular
-
-### GEO ile SEO aynı şey mi?
-
-Hayır, ama birbirinden ayrılmazlar. SEO, sitenizin arama sonuçlarında üst sıralarda görünmesi için yapılır; GEO ise yapay zeka araçlarının verdiği cevaplarda adınızın doğru geçmesini hedefler. Yapay zeka araçları büyük ölçüde arama motorlarının dizinlerinden ve web'deki sayfalardan yararlandığı için iyi bir SEO, GEO'nun temelidir.
 
 ### GEO için ayrı bir web sitesi ya da ayrı içerik gerekir mi?
 

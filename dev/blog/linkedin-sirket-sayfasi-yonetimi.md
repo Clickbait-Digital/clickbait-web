@@ -22,7 +22,7 @@ Paylaşım yapmaya başlamadan önce sayfanın kendisi eksiksiz olmalıdır. Say
 - **Logo ve kapak görseli:** Logo küçük boyutta okunmalı, kapak görseli ne yaptığınızı ya da kime hizmet verdiğinizi göstermelidir. Logonuz küçük boyutta okunmuyorsa [logo yenileme rehberimize](/blog/logo-yenileme/) bakabilirsiniz.
 - **Hakkında metni:** Ne yaptığınızı, kimlere hizmet verdiğinizi ve sizi farklı kılan şeyi sade bir dille anlatın. İlk cümleler en önemlisidir; çünkü metnin geri kalanı "daha fazla göster" ile açılır.
 - **Uzmanlık alanları:** Hizmetlerinizi, insanların arayacağı kelimelerle yazın. LinkedIn içinde ve Google'da bulunmanıza yardım eder.
-- **Web sitesi, sektör, şirket büyüklüğü ve konum:** Eksiksiz ve web sitenizdeki bilgilerle aynı olmalıdır. Adresinizin her yerde aynı yazılması, hem müşterileriniz hem de arama motorları için güven verir.
+- **Web sitesi, sektör, şirket büyüklüğü ve konum:** Eksiksiz ve web sitenizdeki bilgilerle aynı olmalıdır. Adresinizin her yerde aynı yazılması, hem müşterileriniz hem de arama motorları için güven verir. Yapay zeka asistanları da bu sayfayı okuyor: ChatGPT'nin eski LinkedIn bilgilerimiz yüzünden bizi nasıl yanlış tanıttığını [GEO nedir?](/blog/geo-nedir-yapay-zeka-aramalarinda-gorunmek/) yazımızda anlattık.
 - **Çalışanların sayfaya bağlanması:** Çalışanlarınız kendi profillerinde şirketinizi iş yeri olarak seçtiğinde, sayfanızda görünürler. Boş görünen bir "çalışanlar" bölümü, küçük ya da pasif bir firma izlenimi verir.
 
 ## 2. Ne paylaşmalı?
