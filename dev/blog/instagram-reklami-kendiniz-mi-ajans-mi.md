@@ -110,7 +110,7 @@ Müşterileriniz sizi Google'da da arıyorsa, yalnızca Instagram'a odaklanmak e
 ## Ajansla çalışmaya karar verirseniz dikkat edin
 
 - **Hesaplar sizin adınıza açılsın.** Meta iş hesabı ve reklam hesabı sizin olmalı; ajans yönetici olarak erişmelidir. Ajansı değiştirdiğinizde geçmiş veriler ve kampanyalar sizde kalır.
-- **Reklam bütçesi ile ajans ücreti ayrı yazılsın.** Reklam bütçesi doğrudan Meta'ya ödenir; ajans ücreti teklifte ayrı bir kalem olarak görünmelidir.
+- **Reklam bütçesi ile ajans ücreti ayrı yazılsın.** Reklam bütçesi doğrudan Meta'ya ödenir; ajans ücreti teklifte ayrı bir kalem olarak görünmelidir. Reklamın yanında düzenli paylaşım da istiyorsanız [sosyal medya yönetimi paketlerinin](/blog/sosyal-medya-yonetimi-ucreti/) neleri kapsadığını da karşılaştırın.
 - **Rapor beğeniyle değil, taleple ölçülsün.** Aylık raporda harcanan bütçe, gelen mesaj, arama ve form sayısı ve bir talebin kaça mal olduğu yer almalıdır.
 - **Görseller yayından önce onayınıza gelsin.** Markanız adına ne söylendiğini bilmek sizin hakkınız.
 - **Gerçek işlere bakın.** Ajansın yönettiği hesapları ve markaları sorun. Bir ajansın sizin sektörünüze benzer işleri olması, öğrenme süresini kısaltır.

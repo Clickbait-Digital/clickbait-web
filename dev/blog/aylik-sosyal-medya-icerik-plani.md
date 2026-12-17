@@ -103,6 +103,6 @@ En iyi sonuç veren konuları ve formatları bir sonraki ayın planında artır�
 - İçerikleri önceden hazırlayıp tek seferde onaya sunun.
 - Ay sonunda ölçün, bir sonraki ayı buna göre güncelleyin.
 
-Sosyal medyanızı bir ajansla yürütmeyi düşünüyorsanız [sosyal medya ajansı seçerken dikkat edilmesi gereken 9 şey](/blog/sosyal-medya-ajansi-secerken-dikkat-edilmesi-gerekenler/) yazımıza, içeriklerinizi reklamla daha fazla kişiye ulaştırmak için [Instagram reklamı nasıl verilir?](/blog/instagram-reklami-nasil-verilir/) rehberimize göz atabilirsiniz.
+Sosyal medyanızı bir ajansla yürütmeyi düşünüyorsanız [sosyal medya ajansı seçerken dikkat edilmesi gereken 9 şey](/blog/sosyal-medya-ajansi-secerken-dikkat-edilmesi-gerekenler/) yazımıza, ücretin neye göre değiştiği için [aylık sosyal medya yönetimi fiyatları](/blog/sosyal-medya-yonetimi-ucreti/) yazımıza, içeriklerinizi reklamla daha fazla kişiye ulaştırmak için [Instagram reklamı nasıl verilir?](/blog/instagram-reklami-nasil-verilir/) rehberimize göz atabilirsiniz.
 
 > Clickbait Dijital olarak markaların sosyal medya hesaplarını bu yöntemle yönetiyoruz: her ayın planını ve tasarımlarını yayından önce onayınıza sunuyor, paylaşımları takvime göre yayınlıyor ve ay sonunda sonuçları raporluyoruz. Ayrıntılar için [Ankara sosyal medya yönetimi](/sosyal-medya-yonetimi/) sayfamıza bakabilirsiniz. Çayyolu'ndaki ofisimizde yüz yüze görüşebilir, Türkiye'nin her yerinden online çalışabiliriz.

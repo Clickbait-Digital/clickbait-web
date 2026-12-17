@@ -1,19 +1,20 @@
 ---
-baslik: Sosyal medya yönetimi ücretini neler belirler?
-title: Sosyal Medya Yönetimi Ücreti: Fiyatı Belirleyen 8 Etken | Clickbait
-description: Sosyal medya yönetimi ücreti neden ajanstan ajansa bu kadar değişiyor? Platform ve paylaşım sayısından video üretimine, mesaj yönetiminden reklama kadar fiyatı belirleyen 8 etken ve teklifleri karşılaştırma tablosu.
+baslik: Sosyal medya yönetimi fiyatları: ücreti belirleyen 8 etken ve paketler
+title: Sosyal Medya Yönetimi Fiyatları: 8 Etken ve Paketler | Clickbait
+description: Sosyal medya yönetimi fiyatları neden bu kadar değişiyor? Ücreti belirleyen 8 etken, size uygun paket kapsamı, ajans ve serbest çalışan farkı, teklif karşılaştırma tablosu.
 ozet: Sosyal medya yönetimi için aldığınız teklifler arasında büyük farklar görmeniz şaşırtıcı değil; çünkü her teklif aynı işi kapsamıyor. Aylık ücreti belirleyen 8 etkeni, teklifleri yan yana koyarken bakmanız gereken kalemleri ve düşük fiyatın gizli maliyetlerini anlattık.
 tarih: 2026-12-07
+guncelleme: 2026-12-17
 kume: sosyal-medya-yonetimi
 etiket: SOSYAL MEDYA
 kapak: Fiyat rehberi
 simge: kredi
 cagri: sosyal-medya-yonetimi
-kisa_cevap: Sosyal medya yönetimi ücretini yönetilen platform sayısı, aylık paylaşım sayısı ve formatı (post, story, reels), tasarım ve video üretiminin kapsamı, fotoğraf ya da video çekimi gerekip gerekmediği, metin yazımı ve içerik planlaması, yorum ve mesajlara kimin cevap verdiği, raporlamanın derinliği ve sponsorlu reklam yönetiminin dahil olup olmadığı belirler. Teklifleri karşılaştırırken aylık ücrete değil, bu kalemlerden hangilerinin teklife dahil olduğuna bakılmalıdır.
+kisa_cevap: Sosyal medya yönetimi fiyatlarının tek bir listesi yoktur; ücret aylık belirlenir ve işin kapsamına göre değişir. Fiyatı yönetilen platform sayısı, aylık paylaşım sayısı ve formatı (post, story, reels), tasarım ve video üretiminin kapsamı, fotoğraf ya da video çekimi gerekip gerekmediği, metin yazımı ve içerik planlaması, yorum ve mesajlara kimin cevap verdiği, raporlamanın derinliği ve sponsorlu reklam yönetiminin dahil olup olmadığı belirler. Teklifleri karşılaştırırken aylık ücrete değil, bu kalemlerden hangilerinin teklife dahil olduğuna bakılmalıdır.
 ---
 Sosyal medya hesaplarınızı yönetmesi için birkaç ajanstan ya da serbest çalışandan teklif aldıysanız, rakamlar arasında kat kat fark görmüş olabilirsiniz. Bu fark çoğu zaman birinin "pahalı", diğerinin "uygun" olmasından değil, **tekliflerin aynı işi kapsamamasından** kaynaklanır. Bir teklif ayda birkaç hazır şablonlu gönderiyi kapsarken, diğeri içerik planını, kısa videoları, çekimi, mesaj yönetimini ve raporlamayı birlikte teklif ediyor olabilir.
 
-Bu yazıda rakam vermiyoruz; çünkü ücret işin kapsamına göre değişir ve tek bir rakam sizi yanıltır. Bunun yerine ücreti belirleyen 8 etkeni ve teklifleri doğru karşılaştırmanın yolunu anlattık. Ajansı nasıl seçeceğinizi ise [sosyal medya ajansı seçerken dikkat edilecek 9 şey](/blog/sosyal-medya-ajansi-secerken-dikkat-edilmesi-gerekenler/) yazımızda ayrıca ele aldık.
+Bu yazıda fiyat listesi vermiyoruz; çünkü ücret işin kapsamına göre değişir ve tek bir rakam sizi yanıltır. Bunun yerine ücreti belirleyen 8 etkeni ve teklifleri doğru karşılaştırmanın yolunu anlattık. Ajansı nasıl seçeceğinizi ise [sosyal medya ajansı seçerken dikkat edilecek 9 şey](/blog/sosyal-medya-ajansi-secerken-dikkat-edilmesi-gerekenler/) yazımızda ayrıca ele aldık.
 
 ## 1. Kaç platform yönetilecek?
 
@@ -83,6 +84,34 @@ Teklifte reklam varsa iki şeyi kontrol edin:
 
 Reklamı kendiniz mi yönetmeniz, ajansa mı vermeniz gerektiğini [Instagram reklamını kendiniz mi yönetmeli, ajansa mı vermeli?](/blog/instagram-reklami-kendiniz-mi-ajans-mi/) yazımızda karşılaştırdık.
 
+## Sosyal medya yönetimi paketleri: hangi kapsam size uygun?
+
+Ajanslar hizmeti çoğu zaman paketler hâlinde sunar. Paket adları her ajansta farklıdır, ama kapsamlar genellikle üç düzeyde toplanır. Aşağıdaki tablo bir fiyat listesi değil, ihtiyacınızı tarif etmenize yardımcı olacak genel bir çerçevedir:
+
+| Düzey | Genellikle neleri kapsar? | Kimler için uygun? |
+|---|---|---|
+| Temel | Tek platform, az sayıda görselli gönderi ve story, aylık plan | Hesabını düzenli ve güncel tutmak isteyen küçük işletmeler |
+| Düzenli | Bir ya da iki platform, markaya özel şablonlar, kaydırmalı gönderiler, birkaç kısa video, aylık rapor | Sosyal medyadan mesaj ve randevu bekleyen işletmeler |
+| Kapsamlı | Birden fazla platform, düzenli çekim ve video, yorum yönetimi, reklam yönetimi, ayrıntılı rapor | Rekabetin yoğun olduğu sektörler, birden fazla şubesi ya da projesi olan markalar |
+
+Paket seçerken iki soru işinizi kolaylaştırır: Paketin içinde kullanmayacağınız bir şey var mı? İhtiyacınız olan ama paketin dışında kalan bir şey var mı? İkisinden birine "evet" diyorsanız hazır paket yerine size göre hazırlanmış bir teklif isteyin. En üst paketle başlamak da zorunda değilsiniz; birkaç ay sonra ihtiyaca göre kapsam büyütülebilir.
+
+## Ajans, serbest çalışan ya da kendi ekibiniz: maliyet nasıl değişir?
+
+Sosyal medyayı yönetmenin üç yolu vardır. Karşılaştırırken yalnızca aylık ödemeye değil, size kalan işe de bakın:
+
+| Yol | Ne ödersiniz? | Size ne kalır? |
+|---|---|---|
+| Serbest çalışan | Genellikle daha düşük bir aylık ücret | Çekim, reklam ve raporlama için ayrı kişiler bulmak; izin ya da yoğunluk dönemlerinde yedek |
+| Ajans | Kapsama göre aylık ücret | Onay vermek, bilgi ve görüntü paylaşmak |
+| Kendi çalışanınız | Maaş, SGK, izinler, tasarım ve video programları, ekipman | Yönetmek, eğitmek; tasarım, metin ve videoyu tek kişiden beklemek |
+
+Kendi çalışanınız işinizi en yakından bilen kişidir; her gün içerik üreten işletmelerde mantıklıdır. Ayda sınırlı sayıda içerik yeterliyse tam zamanlı bir çalışanın maliyeti çoğu zaman işin gereğinden fazladır.
+
+## Sosyal medya reklamlarının maliyeti ayrı bir konudur
+
+"Sosyal medya fiyatı" denildiğinde bazen yönetim ücreti, bazen de reklam harcaması kastedilir. Reklam harcamasını siz belirlersiniz: günlük ya da toplam bir bütçe girersiniz ve bu tutar Meta'ya ödenir. Reklamın bir mesaj ya da talep başına kaça mal olacağı ise hedef kitlenize, bölgenize, rekabete ve reklam görselinizin kalitesine göre değişir. Bu yüzden küçük bir bütçeyle denemek, gerçek maliyetinizi öğrenmenin en güvenli yoludur. Adımları [Instagram reklamı nasıl verilir?](/blog/instagram-reklami-nasil-verilir/) yazımızda bulabilirsiniz.
+
 ## Teklifleri yan yana koyun: karşılaştırma tablosu
 
 Aldığınız teklifleri aşağıdaki gibi bir tabloya yazın. Boş kalan her satır, ya teklifte olmayan ya da sonradan ek ücret çıkabilecek bir kalemdir.
@@ -130,6 +159,10 @@ Ajans ne kadar net bilgiyle başlarsa teklif o kadar doğru olur. Teklif isterke
 
 ## Sık sorulan sorular
 
+### Sosyal medya yönetimi fiyatları neden internet sitelerinde yazmıyor?
+
+Çünkü aynı hizmet adı altında çok farklı işler yapılır. Tek platformda birkaç görsel ile çekim, video ve reklam yönetimini içeren bir çalışmanın fiyatı aynı olamaz. Net bir fiyat almak için yukarıdaki "Teklif isterken neler paylaşmalısınız?" bölümündeki 7 bilgiyi paylaşmanız çoğu zaman yeterlidir.
+
 ### Sosyal medya yönetimi neden aylık ücretle yapılır?
 
 Sosyal medya bir kerelik bir iş değildir; her ay yeni plan, yeni tasarım, yeni paylaşım ve rapor gerekir. Bu yüzden ücret genellikle aylık olarak belirlenir ve kapsam (platform, paylaşım sayısı, video, çekim) teklifte yazılır.
@@ -146,4 +179,4 @@ Genellikle hayır. Reklam bütçesi reklamların gösterilmesi için doğrudan M
 
 Pek çok ajans birkaç aylık başlangıç dönemiyle çalışır; sosyal medyada sonuçların oturması için genellikle birkaç ay gerekir. Sözleşme süresini ve fesih koşullarını teklif aşamasında sormanız yeterlidir.
 
-> Clickbait Dijital olarak Ankara'da markaların sosyal medya hesaplarını ağırlıklı olarak Instagram ve LinkedIn'de yönetiyoruz; her ayın planı ve tasarımları yayından önce onayınıza sunuluyor. Teklifimizde platformları, paylaşım sayılarını ve formatlarını, raporlamayı ve reklam yönetiminin dahil olup olmadığını ayrı ayrı yazıyoruz. Nasıl çalıştığımızı [sosyal medya yönetimi](/sosyal-medya-yonetimi/) sayfamızda anlattık; Çayyolu'ndaki ofisimizde ya da online görüşebiliriz.
+> Clickbait Dijital olarak Ankara'da markaların sosyal medya hesaplarını ağırlıklı olarak Instagram ve LinkedIn'de yönetiyoruz; her ayın planı ve tasarımları yayından önce onayınıza sunuluyor. Teklifimizde platformları, paylaşım sayılarını ve formatlarını, raporlamayı ve reklam yönetiminin dahil olup olmadığını ayrı ayrı yazıyoruz. Nasıl çalıştığımızı [Ankara sosyal medya yönetimi](/sosyal-medya-yonetimi/) sayfamızda anlattık; Çayyolu'ndaki ofisimizde ya da online görüşebiliriz.

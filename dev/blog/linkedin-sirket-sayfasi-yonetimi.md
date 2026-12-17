@@ -96,7 +96,7 @@ Buna karşılık LinkedIn'de bir tıklamanın maliyeti çoğu zaman diğer platf
 
 ### LinkedIn şirket sayfasını kim yönetmeli?
 
-Sayfanın en yetkili yöneticisi her zaman şirketinizden biri olmalıdır; bir ajansla çalışıyorsanız ajansa ayrı bir yönetici rolü verilmelidir. Böylece ajans ya da çalışan değişse bile sayfa şirketinizde kalır. İçerik üretimi ve paylaşımlar ise şirket içinden biri ya da bir ajans tarafından yürütülebilir.
+Sayfanın en yetkili yöneticisi her zaman şirketinizden biri olmalıdır; bir ajansla çalışıyorsanız ajansa ayrı bir yönetici rolü verilmelidir. Böylece ajans ya da çalışan değişse bile sayfa şirketinizde kalır. İçerik üretimi ve paylaşımlar ise şirket içinden biri ya da bir ajans tarafından yürütülebilir. Ajansa vermenin maliyetini merak ediyorsanız [sosyal medya yönetimi fiyatlarını belirleyen 8 etken](/blog/sosyal-medya-yonetimi-ucreti/) yazımıza bakabilirsiniz.
 
 ### Şirket sayfası mı, kurucunun kişisel profili mi daha önemli?
 
