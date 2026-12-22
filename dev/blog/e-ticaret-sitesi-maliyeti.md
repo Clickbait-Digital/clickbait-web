@@ -71,7 +71,7 @@ Açık kaynak bir altyapıda eklenti ve sistem güncellemeleri, yedekleme ve gü
 
 ### 11. Reklam ve pazarlama
 
-Yeni açılan bir mağazaya ziyaretçi kendiliğinden gelmez. İlk aylarda satışların büyük kısmı genellikle Google Alışveriş ve Instagram reklamlarından gelir; aynı anda kategori sayfaları ve içeriklerle organik trafik büyütülür. Reklam bütçesi ve yönetim ücreti, çoğu mağazanın en büyük süren gideridir ve bütçe planına baştan eklenmelidir. Reklam bütçesini nasıl belirleyeceğinizi [Google Ads bütçesi nasıl belirlenir?](/blog/google-ads-butcesi-nasil-belirlenir/) yazımızda adım adım anlattık.
+Yeni açılan bir mağazaya ziyaretçi kendiliğinden gelmez. İlk aylarda satışların büyük kısmı genellikle Google Alışveriş ve Instagram reklamlarından gelir; aynı anda kategori sayfaları ve içeriklerle organik trafik büyütülür. Reklam bütçesi ve yönetim ücreti, çoğu mağazanın en büyük süren gideridir ve bütçe planına baştan eklenmelidir. Alışveriş ve arama reklamlarını [Google reklam yönetimi](/ankara-google-ads-ajansi/) hizmetimizle birlikte planlayabilirsiniz. Reklam bütçesini nasıl belirleyeceğinizi [Google Ads bütçesi nasıl belirlenir?](/blog/google-ads-butcesi-nasil-belirlenir/) yazımızda adım adım anlattık.
 
 ## Her satışta kesilenler
 

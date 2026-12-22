@@ -49,7 +49,7 @@ Google Analytics bunları ücretsiz ölçer; doğru kurulduğunda reklam hesapla
 
 Hizmetiniz Google'da aranıyorsa en sıcak müşteriler oradadır: ihtiyacı olan, şu an çözüm arayan kişiler. Burada iki yol var:
 
-- **Google Ads:** Reklamınız ilk gün görünür, bütçeyi siz belirlersiniz ve yalnızca tıklamalar için ödersiniz. Ödemeyi durdurduğunuzda görünürlük de durur.
+- **Google Ads:** Reklamınız ilk gün görünür, bütçeyi siz belirlersiniz ve yalnızca tıklamalar için ödersiniz. Ödemeyi durdurduğunuzda görünürlük de durur. Kurulumu bir uzmana bırakmak isterseniz [Ankara Google reklam ajansı](/ankara-google-ads-ajansi/) sayfamızda nasıl çalıştığımızı anlattık.
 - **SEO:** Sitenizin aynı aramalarda reklam ödemeden üst sıralara çıkması için yapılan çalışmadır. Sonuç vermesi aylar sürer ama kalıcıdır. Ankara'daki işletmeler için bu çalışmayı nasıl yürüttüğümüzü [Ankara SEO ajansı](/ankara-seo/) sayfamızda anlattık.
 
 Küçük işletmeler için sık işe yarayan yol, Google Ads ile başlayıp hangi aramaların talep getirdiğini öğrenmek ve SEO'yu bu aramalara göre planlamaktır. İkisinin farkını [Google Ads mi SEO mu?](/blog/google-ads-mi-seo-mu/) yazımızda, SEO'nun ne zaman sonuç verdiğini [SEO nedir, ne zaman sonuç verir?](/blog/seo-nedir-ne-zaman-sonuc-verir/) yazımızda anlattık.

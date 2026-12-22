@@ -1,14 +1,14 @@
 ---
-baslik: Instagram reklamı nasıl verilir? Adım adım rehber
-title: Instagram Reklamı Nasıl Verilir? 2026 Adım Adım Rehber
-description: Instagram reklamı nasıl verilir? Öne çıkar mı, Reklam Yöneticisi mi; kitle, bütçe ve görsel seçimiyle ilk reklamınızı adım adım kurun.
+baslik: Instagram reklam verme rehberi: adım adım nasıl yapılır?
+title: Instagram Reklam Verme: Telefondan ve Bilgisayardan 7 Adım
+description: Instagram'da reklam verme adımları: telefondan "Öne çıkar", bilgisayardan Reklam Yöneticisi. Ne gerekli, hangi hedef seçilmeli, iPhone'da ek ücrete dikkat.
 ozet: Instagram'da reklam vermek birkaç dokunuşla mümkün, ama bütçeyi boşa harcamamak için doğru hedefi, doğru kitleyi ve doğru görseli seçmek gerekiyor. Hesap hazırlığından sonuçları ölçmeye kadar süreci adım adım anlattık.
 tarih: 2026-10-20
 kume: dijital-pazarlama
 etiket: DİJİTAL PAZARLAMA
 kapak: Adım adım rehber
 simge: hedef
-guncelleme: 2026-12-04
+guncelleme: 2026-12-22
 kisa_cevap: Instagram reklamı vermenin iki yolu vardır: profildeki bir gönderiyi "Öne çıkar" düğmesiyle tanıtmak ya da Meta Reklam Yöneticisi'nden kampanya kurmak. Sağlıklı bir başlangıç için hesabınızı profesyonel hesaba çevirip bir Meta işletme hesabına bağlayın, kampanya hedefini seçin, kitleyi ve bütçeyi belirleyin, reklamı hazırlayıp yayına alın ve sonuçları ölçerek iyileştirin.
 ---
 Instagram'da reklam vermek teknik olarak birkaç dakikalık bir iş. Bir gönderinin altındaki "Öne çıkar" düğmesine basıp bütçe girmeniz yeterli. Zor olan kısım, reklamın gerçekten müşteri getirmesi: doğru kişilere gösterilmesi, durup bakılacak bir görselle çıkması ve bütçenin sonuç vermeyen yerlere harcanmaması.
@@ -21,6 +21,15 @@ Instagram reklamı vermenin iki yolu var:
 
 - **Öne çıkar (gönderiyi tanıtma):** Instagram uygulamasında, profilinizdeki bir gönderinin ya da reels videosunun altındaki "Öne çıkar" düğmesiyle yapılır. Hızlı ve kolaydır. Hedef, kitle ve bütçe seçenekleri sınırlıdır.
 - **Meta Reklam Yöneticisi:** Instagram ve Facebook reklamlarının birlikte yönetildiği paneldir. Kampanya hedefini, kitleyi, reklamın nerede görüneceğini ve ölçümü çok daha ayrıntılı ayarlamanızı sağlar. Aynı anda birden fazla görseli ve kitleyi deneyebilirsiniz.
+
+| | Öne çıkar | Reklam Yöneticisi |
+|---|---|---|
+| Nereden yapılır? | Instagram uygulamasından ya da instagram.com'dan | Bilgisayardan (telefon uygulaması da var) |
+| Kurulum | Birkaç dakika | İlk seferde daha uzun |
+| Hedef seçenekleri | Profil, site ziyareti, mesaj | Bilinirlikten satışa kadar hepsi |
+| Birden fazla görsel denemek | Sınırlı | Kolay |
+| Site ziyaretçisine yeniden reklam | Sınırlı | Var |
+| Kime uygun? | Tek bir gönderiyi duyurmak isteyene | Düzenli müşteri isteyene |
 
 Bir etkinliği duyurmak ya da beğenilen bir gönderiyi daha fazla kişiye göstermek için "Öne çıkar" yeterli olabilir. Düzenli müşteri kazanmak, mesaj ya da form toplamak ve bütçenin karşılığını görmek istiyorsanız Reklam Yöneticisi'ni kullanmanızı öneririz. Aşağıdaki adımlar Reklam Yöneticisi'ne göre anlatıldı. Çoğu "Öne çıkar" için de geçerli. Reklamları kendiniz yönetmekle bir ajansa vermek arasında kararsızsanız [Instagram reklamını kendiniz mi yönetmeli, ajansa mı vermeli?](/blog/instagram-reklami-kendiniz-mi-ajans-mi/) yazımız karar vermenize yardımcı olur.
 
@@ -36,7 +45,29 @@ En hızlı yol, Instagram uygulamasındaki "Öne çıkar" düğmesidir. Hesabın
 
 Seçeneklerin adları uygulamanın sürümüne göre biraz değişebilir. Öne çıkarılan gönderinin sonuçlarını gönderinin altındaki "İstatistikleri gör" bölümünden izleyebilirsiniz. Daha fazla hedef, kitle ve görsel seçeneği için aşağıda anlattığımız Reklam Yöneticisi adımlarını kullanın.
 
-## Başlamadan önce: hesap hazırlığı
+### iPhone kullanıyorsanız ödeme ekranına dikkat edin
+
+Meta'nın yardım sayfasına göre iPhone'daki Instagram uygulamasından öne çıkarılan gönderilerin ödemesi Apple üzerinden alınabiliyor ve Apple bu ödemeye **%30 hizmet bedeli** ekliyor. Bu kural ülkeye göre değişebildiği için, onaylamadan önce ödeme ekranındaki toplam tutara bakın. Ek bir bedel görüyorsanız aynı gönderiyi telefonunuzun ya da bilgisayarınızın tarayıcısından instagram.com'a girerek öne çıkarabilirsiniz. Meta bu yolda Apple bedelinin alınmadığını belirtiyor.
+
+## Bilgisayardan Instagram reklam verme
+
+Bilgisayardan reklam vermek için Meta Reklam Yöneticisi kullanılır. Panel üç katmandan oluşur; hangi ayarın nerede olduğunu bilmek işinizi çok kolaylaştırır:
+
+| Katman | Burada neye karar verirsiniz? | Örnek |
+|---|---|---|
+| Kampanya | Reklamın hedefi | Etkileşim (mesaj) |
+| Reklam seti | Kitle, konum, bütçe, tarih, görüneceği yerler | Çankaya çevresi, 28–55 yaş |
+| Reklam | Görsel, metin, düğme | Mekân videosu, "Mesaj gönder" |
+
+1. Bilgisayarınızda Meta Reklam Yöneticisi'ni açın ve doğru reklam hesabını seçtiğinizden emin olun.
+2. **"Oluştur"** düğmesine basıp kampanya hedefini seçin.
+3. Reklam setinde kitleyi, bütçeyi ve tarihleri girin.
+4. Reklam bölümünde Instagram hesabınızı seçin, görseli ve metni ekleyin. İsterseniz yeni görsel yerine Instagram'daki mevcut bir gönderinizi de kullanabilirsiniz.
+5. Önizlemeden reklamın akışta, story'de ve reels'te nasıl göründüğüne bakıp yayınlayın.
+
+Her adımda neye göre karar vereceğinizi aşağıdaki 7 adımda ayrıntılı anlattık.
+
+## Instagram reklam vermek için ne gerekli?
 
 Reklama başlamadan önce şu dört şeyin hazır olması, ileride yaşanacak birçok sorunu önler:
 
@@ -59,6 +90,17 @@ Reklam Yöneticisi'nde yeni bir kampanya açtığınızda ilk olarak hedef seçm
 - **Satışlar:** Sitenizden satış yapmak için. Pikselin doğru kurulmuş olması gerekir.
 
 Yerel işletmeler için en sık kullanılan kurgu, reklamı gören kişinin **tek dokunuşla WhatsApp'tan ya da Instagram mesajından yazabildiği** kampanyalardır. Takipçi kazanmak ya da beğeni toplamak tek başına satış getirmez. Hedefi, ölçebileceğiniz bir sonuca (mesaj, form, arama, satış) göre seçin.
+
+### Hangi işletme hangi hedefle başlamalı?
+
+| İşletme | İlk hedef | Neyi saymalı? |
+|---|---|---|
+| Emlak ofisi, tadilat, yerel hizmet | Etkileşim: WhatsApp ya da mesaj | Gelen mesaj ve randevu |
+| Kurs, eğitim kurumu | Potansiyel müşteriler: form | Dolu form ve aranan kişi |
+| Kafe, restoran, mağaza | Bilinirlik, dar konumla | Mekâna gelen müşteri |
+| İnternet mağazası | Satışlar (piksel kurulu) | Sipariş ve sipariş başına maliyet |
+
+Bu tablo bir başlangıç önerisidir; ilk sonuçlardan sonra kendi rakamlarınıza göre değiştirin.
 
 ## 2. Kitleyi belirleyin
 
@@ -139,6 +181,10 @@ Meta her reklamı yayından önce reklam politikalarına göre inceler. İncelem
 ### Reklamım neden reddedildi?
 
 En sık sebepler; yanıltıcı ya da abartılı vaatler, kişinin özelliklerini hedef alan ifadeler ("Kilolu musunuz?" gibi), izin gerektiren konular (sağlık, finans, konut, alkol) ve görselde çok fazla yazı ya da düşük kalite. Reklam Yöneticisi'nde ret gerekçesi yazar; düzeltip yeniden gönderebilir ya da itiraz edebilirsiniz.
+
+### Facebook sayfam olmadan Instagram'da reklam verebilir miyim?
+
+Uygulamadaki "Öne çıkar" ile çoğu durumda Facebook sayfası bağlamadan reklam verebilirsiniz. Reklam Yöneticisi'nde ise reklamlar genellikle bir Facebook sayfasına bağlı çalışır. Sayfanız yoksa birkaç dakikada açabilirsiniz; aktif olarak paylaşım yapmanız gerekmez.
 
 ### Takipçi kazanmak için reklam vermeli miyim?
 

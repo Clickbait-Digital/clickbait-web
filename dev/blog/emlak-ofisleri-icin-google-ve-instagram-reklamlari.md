@@ -78,7 +78,7 @@ Emlakta satış uzun sürer ve çoğu zaman reklamdan gelen bir aramayla başlar
 - Gelen her talebi basit bir tabloya yazın: hangi reklam, hangi ilan, sonuç ne oldu (yer gösterme, teklif, satış ya da portföy sözleşmesi).
 - Bütçeyi, gerçek görüşmeye dönen bölge ve ilan türlerine kaydırın.
 
-Başlangıç bütçesini nasıl hesaplayacağınızı [Google Ads bütçesi nasıl belirlenir?](/blog/google-ads-butcesi-nasil-belirlenir/) yazımızda adım adım gösterdik.
+Arama reklamlarını sizin yerinize kurmamızı isterseniz [Ankara'da Google Ads yönetimi](/ankara-google-ads-ajansi/) sayfamıza bakabilirsiniz. Başlangıç bütçesini nasıl hesaplayacağınızı [Google Ads bütçesi nasıl belirlenir?](/blog/google-ads-butcesi-nasil-belirlenir/) yazımızda adım adım gösterdik.
 
 ## 7. Kurallara ve dürüstlüğe dikkat edin
 

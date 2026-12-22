@@ -95,7 +95,7 @@ Reklam bütçeniz çok küçükse ajans ücreti bütçenin büyük bir kısmın�
 
 ### 6. Birden fazla kanala ihtiyacım var mı?
 
-Müşterileriniz sizi Google'da da arıyorsa, yalnızca Instagram'a odaklanmak eksik kalabilir. Google ve Instagram reklamlarını aynı planda yürütmek, bütçeyi hangi kanalın daha çok talep getirdiğine göre kaydırmayı kolaylaştırır. Hangi kanalın size uygun olduğunu [Google Ads mi SEO mu?](/blog/google-ads-mi-seo-mu/) yazımızda da tartıştık.
+Müşterileriniz sizi Google'da da arıyorsa, yalnızca Instagram'a odaklanmak eksik kalabilir. Google ve Instagram reklamlarını aynı planda yürütmek, bütçeyi hangi kanalın daha çok talep getirdiğine göre kaydırmayı kolaylaştırır. Google tarafında ne yaptığımızı [Ankara Google Ads ajansı](/ankara-google-ads-ajansi/) sayfamızda bulabilirsiniz. Hangi kanalın size uygun olduğunu [Google Ads mi SEO mu?](/blog/google-ads-mi-seo-mu/) yazımızda da tartıştık.
 
 **Nasıl yorumlamalı?** İlk üç sorunun cevabı "düzenli müşteri istiyorum, zamanım yok, görsel hazırlayamıyorum" ise ajansla çalışmak büyük olasılıkla daha verimli olur. "Önce denemek istiyorum, zamanım var, görsellerim hazır" ise kendiniz başlayın; sonuçları ölçün ve gerekirse sonra ajansa geçin.
 
