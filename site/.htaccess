@@ -41,3 +41,13 @@ Header set Cache-Control "no-cache"
 Header set Cache-Control "public, max-age=604800"
 </FilesMatch>
 </IfModule>
+
+# --- Güvenlik başlıkları ---
+# HSTS bilerek 30 gün ve alt alan adları hariç (includeSubDomains ekleme: webmail vb. etkilenebilir).
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=2592000"
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
