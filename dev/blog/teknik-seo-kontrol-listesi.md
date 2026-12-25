@@ -15,7 +15,7 @@ Bir sitenin Google'da üst sıralara çıkması için iyi içerik gerekir, ama t
 
 Ekim 2026'da Ankara'daki 101 işletme sitesini incelediğimiz [araştırmamızda](/blog/ankara-isletme-siteleri-arastirmasi-2026/) sitelerin %26'sında ana başlık (H1) yoktu, %42'sinde işletme bilgisini Google'a anlatan yapılandırılmış veri bulunmuyordu ve %87'sinde sayfanın ana içeriği telefonda 4 saniyeden geç yükleniyordu. Bunların hepsi teknik SEO konusu ve çoğu kolayca düzeltilebilir.
 
-Aşağıdaki 12 maddeyi kendi sitenizde kontrol edebilirsiniz; e-ticaret siteniz varsa yazının sonundaki ek kontrollere de bakın. Çoğu için ücretsiz olan **Google Search Console** ve **PageSpeed Insights** yeterli.
+Aşağıdaki 12 maddeyi kendi sitenizde kontrol edebilirsiniz; e-ticaret siteniz varsa yazının sonundaki ek kontrollere de bakın. Çoğu için ücretsiz olan **Google Search Console** ve **PageSpeed Insights** yeterli. Bu kontrole size gelen puanlı bir e-posta yüzünden başladıysanız önce [ücretsiz SEO raporu e-postalarını nasıl okumalı?](/blog/seo-raporu-e-postasi/) yazımıza bakın.
 
 ## 1. Sayfalarınız Google'ın dizininde mi?
 

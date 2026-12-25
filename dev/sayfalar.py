@@ -6,7 +6,7 @@ Metinleri değiştirmek için aşağıdaki HIZMETLER listesini düzenleyip çal�
 
     python3 dev/sayfalar.py
 """
-import urllib.parse, json, os, re, datetime, html, sys
+import urllib.parse, json, os, re, datetime, html, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cizimler import cizim, kart_simgesi, blog_kapagi   # açılış bölümündeki hizmete özel çizimler
@@ -1199,11 +1199,25 @@ def blok_degistir(dosya, ad, yeni):
     a = s.index(f'<!-- ▼▼▼▼▼ BÖLÜM: {ad} — BAŞLANGIÇ ▼▼▼▼▼ -->'); b = s.index(f'<!-- ▲▲▲▲▲ BÖLÜM: {ad} — BİTİŞ ▲▲▲▲▲ -->') + len(f'<!-- ▲▲▲▲▲ BÖLÜM: {ad} — BİTİŞ ▲▲▲▲▲ -->')
     open(p, 'w', encoding='utf-8').write(s[:a] + yeni + s[b:])
 
+def _son_yayin_tarihleri():
+    """Son commit'teki site haritasının tarihleri. İçeriği değişmeyen sayfa eski tarihini korur; Google'a yanlış lastmod gitmez."""
+    depo = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+    try:
+        eski = subprocess.run(['git', 'show', 'HEAD:site/sitemap.xml'], cwd=depo, capture_output=True, text=True, check=True).stdout
+        fark = subprocess.run(['git', 'status', '--porcelain', '--', 'site'], cwd=depo, capture_output=True, text=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return {}
+    degisen = {l[3:].strip('"') for l in fark.splitlines()}
+    tarihler = dict(re.findall(r'<loc>' + re.escape(ALAN) + r'(.*?)</loc><lastmod>(.*?)</lastmod>', eski))
+    return {u: t for u, t in tarihler.items() if f'site{u}index.html' not in degisen}
+
 def site_haritasi():
     son = max([y['tarih'] for y in YAZILAR], default=BUGUN)
     urller = [('/', 'weekly', '1.0', BUGUN)] + [(f'/{h["adres"]}/', 'monthly', '0.9', BUGUN) for h in HIZMETLER] \
            + [(f'/{h["adres"]}/', 'monthly', '0.8', BUGUN) for h in ANKARA + SEKTORLER] \
-           + [('/blog/', 'weekly', '0.7', son)] + [(f'/blog/{y["adres"]}/', 'monthly', '0.6', y['tarih']) for y in YAZILAR] + [('/kvkk/', 'yearly', '0.2', BUGUN)]
+           + [('/blog/', 'weekly', '0.7', son)] + [(f'/blog/{y["adres"]}/', 'monthly', '0.6', y.get('guncelleme') or y['tarih']) for y in YAZILAR] + [('/kvkk/', 'yearly', '0.2', BUGUN)]
+    ayni = _son_yayin_tarihleri()
+    urller = [(u, c, p, t if u.startswith('/blog/') else ayni.get(u, t)) for u, c, p, t in urller]
     satir = ''.join(f'  <url><loc>{ALAN}{u}</loc><lastmod>{t}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>\n' for u, c, p, t in urller)
     open(os.path.join(KOK, 'sitemap.xml'), 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + satir + '</urlset>\n')
 

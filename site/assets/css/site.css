@@ -91,3 +91,6 @@
 .yazi-tablo td { padding: .65rem .9rem; border-top: 1px solid #f1f5f9; vertical-align: top; }
 .yazi .cagri a { color: #fff; font-weight: 700; }
 .yazi .cagri a.rounded-full { color: #0f172a; text-decoration: none; }
+
+/* Mobil alt çubuk: "WhatsApp’tan yaz" yazısı düğme kenarına dayanmasın diye sağ düğme biraz geniş */
+nav[aria-label="Hızlı iletişim"] > div { grid-template-columns: 5fr 6fr; }

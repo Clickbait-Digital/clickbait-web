@@ -28,7 +28,7 @@ Bu soruların cevabı, firmaların tekliflerini karşılaştırmanızı kolayla�
 
 ### 1. Sitemizi incelediniz mi, ilk tespitleriniz neler?
 
-İyi bir SEO firması teklif vermeden önce sitenize bakar ve size somut tespitlerle gelir: "Hizmet sayfalarınız Google'da dizine eklenmemiş", "Site telefonda çok yavaş açılıyor", "Her hizmet tek bir sayfada toplanmış" gibi. Sitenize hiç bakmadan standart bir paket öneren firma, işinizi değil satacağı paketi düşünüyordur.
+İyi bir SEO firması teklif vermeden önce sitenize bakar ve size somut tespitlerle gelir: "Hizmet sayfalarınız Google'da dizine eklenmemiş", "Site telefonda çok yavaş açılıyor", "Her hizmet tek bir sayfada toplanmış" gibi. Sitenize hiç bakmadan standart bir paket öneren firma, işinizi değil satacağı paketi düşünüyordur. Otomatik araçla hazırlanmış puanlı raporları nasıl okuyacağınızı [istemeden gelen SEO raporları](/blog/seo-raporu-e-postasi/) yazımızda kendi örneğimizle anlattık.
 
 ### 2. Hangi aramalarda görünmemizi hedefliyorsunuz?
 

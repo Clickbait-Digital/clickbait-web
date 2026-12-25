@@ -105,7 +105,7 @@ Aylık ücreti belirgin biçimde düşük bir teklif cazip görünebilir. Ama ş
 
 - **Sıra garantisi:** Google kimseye sıra garantisi vermez. "1 haftada ilk sayfa" diyen bir teklif ya gerçeği söylemiyordur ya da kimsenin aramadığı bir kelimede ilk sayfayı kastediyordur.
 - **Toplu bağlantı:** Düşük kaliteli sitelerden alınan toplu bağlantılar, sitenizin Google'daki güvenini zedeleyebilir; temizlemek aylar sürebilir.
-- **Rapor var, iş yok:** Her ay aynı şablon rapor gelir ama sitede hiçbir şey değişmez.
+- **Rapor var, iş yok:** Her ay aynı şablon rapor gelir ama sitede hiçbir şey değişmez. Rapordaki [SEO puanının ne anlama geldiğini](/blog/seo-raporu-e-postasi/) de bilmekte fayda var: o puanı Google vermiyor.
 - **Kopya içerik:** Başka sitelerden ya da yapay zekadan düzenlenmeden alınan metinler sitenize değer katmaz.
 - **Hesaplar firmanın adına:** Search Console ve Analytics firmanın adına açıldığında, yollarınızı ayırdığınızda geçmiş verilerinize erişiminizi kaybedebilirsiniz.
 
