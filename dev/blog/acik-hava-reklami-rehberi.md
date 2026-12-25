@@ -71,6 +71,8 @@ Teklif alırken bu kalemlerin her birinin ayrı yazılmasını isteyin; böylece
 
 Kiralık panolar genellikle belediyeden izinli mecra şirketleri tarafından satılır; izin süreci onların sorumluluğundadır. Kendi binanıza ya da işyerinizin önüne afiş, pano veya tabela asacaksanız bağlı olduğunuz belediyeden izin almanız ve ilan ve reklam vergisini ödemeniz gerekebilir. Bina giydirme gibi büyük uygulamalarda bu süreç birkaç hafta sürebileceği için kampanya takvimine baştan eklenmelidir.
 
+Bu yazı reklam vermek isteyen işletmeler için hazırlandı. Kendi duvarınızı, cephenizi ya da arsanızı reklam alanı olarak önermek istiyorsanız teklifinizi telefonla değil, **info@clickbait.com.tr** adresine konum ve fotoğrafla birlikte e-postayla gönderin.
+
 ## Sonucu nasıl ölçersiniz?
 
 Açık hava reklamının kaç kişiye ulaştığını internet reklamındaki gibi tam olarak saymak mümkün değildir. Ama etkisini görmek için birkaç yöntem vardır:

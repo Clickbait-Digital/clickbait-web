@@ -747,9 +747,32 @@ IKON_LI = '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hid
 
 IKON_TEL = '<svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>'
 IKON_WA = '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 01-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 01-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 012.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.03-17.47A11.3 11.3 0 0012.05.7C5.79.7.7 5.8.7 12.05c0 2 .52 3.95 1.52 5.67L.6 23.3l5.71-1.5a11.3 11.3 0 005.43 1.38h.01c6.26 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02z"/></svg>'
-WA_METIN = 'Merhaba%20Clickbait%2C%20web%20sitenizden%20yaz%C4%B1yorum.'
+# WhatsApp'a hazır gelen mesaj: hangi sayfadan, ne için yazıldığı mesajdan anlaşılsın
+WA_GENEL = 'Merhaba, web sitenizden yazıyorum. Teklif almak istediğim hizmet: '
+WA_HIZMET = {
+  'yapay-zeka-danismanligi': 'yapay zeka danışmanlığı',
+  'web-tasarim': 'web tasarım',
+  'dijital-pazarlama': 'dijital pazarlama',
+  'sosyal-medya-yonetimi': 'sosyal medya yönetimi',
+  'kreatif-hizmetler': 'logo ve kurumsal kimlik',
+  'yazilim-ve-mobil-uygulama': 'yazılım ve mobil uygulama',
+  'ankara-seo': 'SEO',
+  'ankara-google-ads-ajansi': 'Google Ads yönetimi',
+  'ankara-reklam-ajansi': 'reklam kampanyam',
+  'ankara-e-ticaret-sitesi': 'e-ticaret sitesi',
+  'ankara-instagram-reklam-ajansi': 'Instagram reklam yönetimi',
+  'insaat-firmalari-icin-reklam-ajansi': 'inşaat projemin tanıtımı',
+  'doktorlar-icin-seo': 'kliniğimin web sitesi ve SEO çalışması',
+  'psikologlar-icin-web-sitesi': 'psikolog web sitesi',
+  'egitim-kurumlari-icin-dijital-pazarlama': 'eğitim kurumumun dijital pazarlaması',
+  'oteller-icin-dijital-pazarlama': 'otelimin web sitesi ve dijital pazarlaması',
+}
+def wa_adresi(mesaj=WA_GENEL): return WHATSAPP + '?text=' + urllib.parse.quote(mesaj, safe='')
+def wa_hizmet(h): return wa_adresi(f'Merhaba, {WA_HIZMET[h["adres"]]} için teklif almak istiyorum.')
+def wa_yazi(y): return wa_adresi(f'Merhaba, sitenizdeki “{y["baslik"]}” yazısından geliyorum, {cagri_konusu(y)[3]} hakkında bilgi almak istiyorum.')
 
-def alt_bilgi():
+def alt_bilgi(wa=None):
+    wa = wa or wa_adresi()
     hiz = ''.join(f'<li><a class="hover:text-slate-900" href="/{h["adres"]}/">{e(h["kisa"])}</a></li>' for h in HIZMETLER)
     return f'''<!-- ▼▼▼▼▼ BÖLÜM: ALT BİLGİ — BAŞLANGIÇ ▼▼▼▼▼ -->
 <footer class="bg-white border-t border-slate-200 pt-12 pb-[calc(7rem+env(safe-area-inset-bottom,0px))] md:pb-[calc(2.5rem+env(safe-area-inset-bottom,0px))]">
@@ -774,6 +797,7 @@ def alt_bilgi():
       <div class="md:col-span-3">
         <p class="text-xs font-bold tracking-widest text-slate-900">İLETİŞİM</p>
         <ul class="mt-4 grid gap-2.5"><li><a class="hover:text-slate-900" href="{TEL_LINK}">{TEL_GORUNEN}</a></li><li><a class="hover:text-slate-900" href="mailto:info@clickbait.com.tr">info@clickbait.com.tr</a></li><li><a class="hover:text-slate-900" href="{HARITA}" target="_blank" rel="noopener">Ümit Mah. Meksika Cad. No:56/21<br>Çayyolu, Ankara</a></li><li><a class="inline-flex items-center gap-1.5 font-semibold text-slate-900 hover:underline" href="{HARITA}" target="_blank" rel="noopener">Haritada aç <span aria-hidden="true">↗</span></a></li><li><a class="inline-flex items-center gap-1.5 font-semibold text-slate-900 hover:underline" href="{YORUM}" target="_blank" rel="noopener">Google’da bizi değerlendirin <span aria-hidden="true">★</span></a></li><li><a class="inline-flex items-center gap-1.5 rounded-full bg-[#D8F83C] px-3 py-1.5 text-xs font-bold text-black hover:bg-[#c7e92e]" href="#analiz" data-analiz>Ücretsiz site analizi <span aria-hidden="true">↗</span></a></li></ul>
+        <p class="mt-5 text-xs leading-relaxed text-slate-500">İş başvurusu ve reklam alanı (duvar, cephe, arsa) teklifleri için lütfen e-posta gönderin: <a class="font-semibold text-slate-700 underline underline-offset-2 hover:text-slate-900" href="mailto:info@clickbait.com.tr?subject=Ba%C5%9Fvuru%20%2F%20alan%20teklifi">info@clickbait.com.tr</a></p>
       </div>
     </div>
     <nav aria-label="Ankara hizmetleri" class="mt-10 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-600"><span class="font-bold tracking-widest text-slate-900">ANKARA</span>{''.join(f'<a class="hover:text-slate-900" href="/{x["adres"]}/">{e(x["kisa"])}</a>' for x in ANKARA)}</nav>
@@ -788,7 +812,7 @@ def alt_bilgi():
       <span class="shrink-0 w-8 h-8 min-[380px]:w-9 min-[380px]:h-9 rounded-full bg-white/10 flex items-center justify-center">{IKON_TEL}</span>
       <span class="min-w-0 leading-tight whitespace-nowrap"><span class="block text-xs min-[360px]:text-[13px] min-[380px]:text-sm font-bold">Hemen ara</span><span class="block text-[11px] text-white/70">{TEL_GORUNEN}</span></span>
     </a>
-    <a href="{WHATSAPP}?text={WA_METIN}" target="_blank" rel="noopener" data-iletisim="whatsapp" class="flex items-center gap-2 rounded-full bg-[#D8F83C] text-black pl-2 pr-3 py-2 shadow-lg shadow-black/20 active:scale-[0.97] transition-transform">
+    <a href="{wa}" target="_blank" rel="noopener" data-iletisim="whatsapp" class="flex items-center gap-2 rounded-full bg-[#D8F83C] text-black pl-2 pr-3 py-2 shadow-lg shadow-black/20 active:scale-[0.97] transition-transform">
       <span class="shrink-0 w-8 h-8 min-[380px]:w-9 min-[380px]:h-9 rounded-full bg-black/10 flex items-center justify-center">{IKON_WA}</span>
       <span class="min-w-0 leading-tight whitespace-nowrap"><span class="block text-xs min-[360px]:text-[13px] min-[380px]:text-sm font-bold">WhatsApp’tan yaz</span><span class="block text-[11px] text-black/60">Hemen yanıtlıyoruz</span></span>
     </a>
@@ -1071,7 +1095,7 @@ def hizmet_sayfasi(h):
     <p class="mt-6 max-w-2xl text-base md:text-lg text-white leading-relaxed">{e(h['giris'])}</p>
     <div class="mt-8 flex flex-wrap items-center gap-3.5">
       <a class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-xs font-bold tracking-wider text-black bg-[#D8F83C] hover:bg-[#c7e92e] transition-all shadow-lg hover:scale-105" href="#teklif"><span>ÜCRETSİZ ÖN GÖRÜŞME</span><span class="w-5 h-5 rounded-full bg-black text-[#D8F83C] flex items-center justify-center text-xs" aria-hidden="true">↗</span></a>
-      <a class="inline-flex items-center justify-center px-6 py-3 rounded-full text-xs font-bold tracking-wider text-white bg-black/25 hover:bg-black/35 border border-white/20 transition-all" href="{WHATSAPP}" target="_blank" rel="noopener">WHATSAPP’TAN YAZIN</a>
+      <a class="inline-flex items-center justify-center px-6 py-3 rounded-full text-xs font-bold tracking-wider text-white bg-black/25 hover:bg-black/35 border border-white/20 transition-all" href="{wa_hizmet(h)}" target="_blank" rel="noopener">WHATSAPP’TAN YAZIN</a>
     </div>
     </div>
     <div class="lg:col-span-5">{cizim(h['adres'])}</div>
@@ -1157,7 +1181,7 @@ def hizmet_sayfasi(h):
         <p class="mt-4 max-w-md text-white leading-relaxed">Formu doldurun, çalışma saatlerinde sizi arayalım. İhtiyacınızı dinleyip size uygun bir yol haritası çıkaralım; ilk görüşme ücretsiz.</p>
         <div class="mt-6 flex flex-wrap gap-3">
           <a class="inline-flex items-center px-5 py-2.5 rounded-full text-xs font-bold tracking-wider text-white bg-black/25 hover:bg-black/35 border border-white/20 transition-all" href="{TEL_LINK}">{TEL_GORUNEN}</a>
-          <a class="inline-flex items-center px-5 py-2.5 rounded-full text-xs font-bold tracking-wider text-white bg-black/25 hover:bg-black/35 border border-white/20 transition-all" href="{WHATSAPP}" target="_blank" rel="noopener">WHATSAPP’TAN YAZIN</a>
+          <a class="inline-flex items-center px-5 py-2.5 rounded-full text-xs font-bold tracking-wider text-white bg-black/25 hover:bg-black/35 border border-white/20 transition-all" href="{wa_hizmet(h)}" target="_blank" rel="noopener">WHATSAPP’TAN YAZIN</a>
         </div>
       </div>
       <div class="md:col-span-7">
@@ -1187,7 +1211,7 @@ def hizmet_sayfasi(h):
 <!-- ▲▲▲▲▲ BÖLÜM: GÖRÜŞME ÇAĞRISI — BİTİŞ ▲▲▲▲▲ -->
 </main>
 
-{alt_bilgi()}
+{alt_bilgi(wa_hizmet(h))}
 </div>
 <script src="/assets/js/site.js"></script>
 </body>
@@ -1207,7 +1231,14 @@ def _son_yayin_tarihleri():
         fark = subprocess.run(['git', 'status', '--porcelain', '--', 'site'], cwd=depo, capture_output=True, text=True, check=True).stdout
     except (OSError, subprocess.CalledProcessError):
         return {}
-    degisen = {l[3:].strip('"') for l in fark.splitlines()}
+    def oz(m):   # ortak bölümler (alt bilgi, WhatsApp bağlantıları, yazı kartındaki okuma süresi) içerik değişikliği sayılmaz
+        m = re.sub(r'<!-- ▼+ BÖLÜM: ALT BİLGİ — BAŞLANGIÇ.*?ALT BİLGİ — BİTİŞ ▲+ -->', '', m, flags=re.S)
+        return re.sub(r'https://wa\.me/[^"]*|\d+ dk', '', m)
+    def degisti(yol):
+        if not yol.endswith('.html'): return True
+        onceki = subprocess.run(['git', 'show', f'HEAD:{yol}'], cwd=depo, capture_output=True, text=True)
+        return bool(onceki.returncode) or oz(onceki.stdout) != oz(open(os.path.join(depo, yol), encoding='utf-8').read())
+    degisen = {y for y in (l[3:].strip('"') for l in fark.splitlines()) if not os.path.isfile(os.path.join(depo, y)) or degisti(y)}
     tarihler = dict(re.findall(r'<loc>' + re.escape(ALAN) + r'(.*?)</loc><lastmod>(.*?)</lastmod>', eski))
     return {u: t for u, t in tarihler.items() if f'site{u}index.html' not in degisen}
 
@@ -1479,10 +1510,13 @@ CAGRILAR = {
 CAGRI_ANAHTAR = [('instagram', 'instagram'), ('emlak', 'instagram'), ('google-ads', 'google-ads'), ('donusum', 'google-ads'), ('woocommerce', 'e-ticaret'),
                  ('seo', 'seo'), ('geo-', 'seo'), ('google-isletme', 'seo'), ('acik-hava', 'reklam')]
 
-def cagri_kutusu(y, buyuk=False):
+def cagri_konusu(y):
     anahtar = y.get('cagri') or next((c for k, c in CAGRI_ANAHTAR if k in y['adres']), y['kume'])
-    sayfa, baslik, metin, konu = CAGRILAR.get(anahtar, CAGRILAR[y['kume']])
-    wa = WHATSAPP + '?text=' + urllib.parse.quote(f'Merhaba, {konu} hakkında bilgi almak istiyorum.')
+    return CAGRILAR.get(anahtar, CAGRILAR[y['kume']])
+
+def cagri_kutusu(y, buyuk=False):
+    sayfa, baslik, metin, konu = cagri_konusu(y)
+    wa = wa_yazi(y)
     dugmeler = (f'<div class="!mt-5 flex flex-wrap gap-2">'
         f'<a href="{TEL_LINK}" class="inline-flex items-center gap-2 rounded-full bg-[#D8F83C] text-black px-5 py-2.5 text-xs font-bold tracking-wider hover:scale-105 transition-all">HEMEN ARA · {TEL_GORUNEN}</a>'
         f'<a href="{wa}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-white text-slate-900 px-5 py-2.5 text-xs font-bold tracking-wider hover:scale-105 transition-all">WHATSAPP’TAN YAZ ↗</a></div>')
@@ -1563,7 +1597,7 @@ def yazi_sayfasi(y):
   </div>
 </main>
 {diger_html}
-{alt_bilgi()}
+{alt_bilgi(wa_yazi(y))}
 </div>
 <script src="/assets/js/site.js"></script>
 </body>

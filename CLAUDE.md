@@ -43,6 +43,7 @@ Görseller ve tasarım "her şey oturduktan sonra" tekrar ele alınacak.
   kullanıcının sohbete verdiği güncelleme bağlantısı çalıştırılır; anahtarı yine repoya yazma.
   Push'tan hemen sonra bağlantı GitHub önbelleği yüzünden 2–3 dakika eski sürümü görebilir ("Site güncel (sürüm N-1)"); ~45 sn arayla tekrar dene.
 - Mobilde tüm sayfaların altında sabit "Hemen ara / WhatsApp'tan yaz" çubuğu var (`alt_bilgi()` içinde); tıklamalar `iletisim_tiklama` olayı.
+  WhatsApp düğmeleri sayfaya özel hazır mesajla açılır (`dev/sayfalar.py` → `WA_HIZMET`, `wa_yazi()`; 25.12.2026); yeni hizmet/Ankara/sektör sayfasında `WA_HIZMET`'e satır ekle. Alt bilgide iş başvurusu ve reklam alanı teklifleri e-postaya yönlendirilir: gelen aramaların hiçbiri iş için değildi (duvarını kiralamak isteyenler, iş/kariyer soranlar). Başarı ölçüsü iş için gelen arama sayısı.
 - `guncelle.php` ve onun gizli anahtarı repoda YOK ve repoya asla yazılmamalı (repo herkese açık). Anahtar kullanıcıda.
 - İletişim formu: `site/contact.php`, Gmail SMTP (smtp.gmail.com:465). Şifre sunucuda `/home/clickbait/clickbait-ayarlar.php`
   dosyasında; repoya veya sohbete şifre yazdırma. Hata olursa form "Hata kodu: …" gösterir.
