@@ -69,7 +69,7 @@ Ardından ekibe bu kuralları kendi işleri üzerinden gösteren kısa bir eğit
 ## Sık yapılan hatalar
 
 - **Yasaklamak:** Yapay zekayı tamamen yasaklayan şirketlerde çalışanlar çoğu zaman araçları gizlice kişisel hesaplarıyla kullanmaya devam eder. Kontrollü izin, yasaktan daha güvenlidir.
-- **Bütün dosyayı yüklemek:** Bir tablonun tek sütunuyla ilgili bir soru için bütün müşteri listesini yüklemek.
+- **Bütün dosyayı yüklemek:** Bir tablonun tek sütunuyla ilgili bir soru için bütün müşteri listesini yüklemek. Aidat borcu listeleri bunun tipik bir örneğidir; Kurulun bu konudaki kararını [site yönetimleri için yapay zeka rehberimizde](/blog/site-yonetiminde-yapay-zeka/) özetledik.
 - **Ücretsiz sürümle iş yürütmek:** Şirket işini, ayarları ve sözleşmesi şirketin kontrolünde olmayan kişisel hesaplarla yapmak.
 - **Kuralı yazıp eğitmemek:** Politika metni hazırlanır ama kimse okumaz.
 

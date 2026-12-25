@@ -20,7 +20,7 @@ Ortak noktaları şu: tekrar ediyorlar, cevabı belli ve yanlış cevabın bedel
 
 - **Sık sorulan sorular:** Çalışma saatleri, adres, kargo süresi, ödeme seçenekleri, randevu nasıl alınır gibi sorular. Cevaplar zaten bellidir; yapay zeka bunları sizin metinlerinizden, günün her saatinde verebilir.
 - **Durum sorguları:** "Siparişim nerede?", "Randevum ne zaman?" gibi sorular. Yapay zeka sipariş ya da randevu sisteminize bağlıysa bilgiyi doğrudan gösterebilir.
-- **Mesajları ayırma ve yönlendirme:** Gelen mesajın konusunu (teklif, şikâyet, teknik destek, fatura) ve aciliyetini belirleyip doğru kişiye ya da ekibe iletmek.
+- **Mesajları ayırma ve yönlendirme:** Gelen mesajın konusunu (teklif, şikâyet, teknik destek, fatura) ve aciliyetini belirleyip doğru kişiye ya da ekibe iletmek. Dağınık bir mesajın iki ayrı iş kaydına nasıl bölündüğünü [apartman ve site yönetimi örneğinde](/blog/site-yonetiminde-yapay-zeka/) gösterdik.
 - **Çalışan için cevap taslağı:** Yapay zeka cevabı hazırlar, çalışan okuyup düzeltir ve gönderir. Müşteriyle doğrudan konuşmadığı için en güvenli başlangıç noktasıdır.
 - **Özetleme:** Uzun bir yazışmayı ya da telefon görüşmesi notunu, işi devralan çalışan için birkaç satırda özetlemek.
 - **Bilgi tabanı:** Ekibin sık kullandığı cevapları, ürün bilgilerini ve süreçleri, çalışanların soru sorarak bulabileceği bir kaynağa dönüştürmek.
