@@ -35,7 +35,7 @@ Satış rakamları, reklam sonuçları ya da operasyon verileri gibi düzenli ra
 
 ## 3. Teklif ve sözleşme taslakları
 
-Daha önce hazırladığınız teklifleri örnek alarak, yeni bir müşteri için ilk taslağı dakikalar içinde oluşturabilirsiniz. Burada önemli olan, yapay zekanın ürettiği metni **son metin değil, taslak** olarak görmektir. Fiyatlar, tarihler ve yasal maddeler mutlaka bir kişi tarafından kontrol edilmelidir.
+Daha önce hazırladığınız teklifleri örnek alarak, yeni bir müşteri için ilk taslağı dakikalar içinde oluşturabilirsiniz. Burada önemli olan, yapay zekanın ürettiği metni **son metin değil, taslak** olarak görmektir. Fiyatlar, tarihler ve yasal maddeler mutlaka bir kişi tarafından kontrol edilmelidir. Kamu ihalelerine giriyorsanız şartname okuma ve belge takibi için ayrı bir yöntem gerekir; bunu [ihale dosyası hazırlamada yapay zeka](/blog/ihale-dosyasi-hazirlama-yapay-zeka/) yazımızda adım adım gösterdik.
 
 ## 4. Müşteri e-postalarına ilk taslak
 
