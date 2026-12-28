@@ -557,10 +557,10 @@ SEKTORLER = [
   },
   {
     'adres': 'doktorlar-icin-seo', 'kisa': 'Doktorlar ve klinikler', 'ust': 'dijital-pazarlama', 'renk': 'blue', 'sektor': True,
-    'guncelleme': '2026-10-30',
-    'title': 'Doktorlar İçin SEO | Klinik ve Hekim Sitesi | Clickbait',
-    'description': 'Doktorlar ve klinikler için SEO: sağlık tanıtım kurallarına uygun, reklam dili kullanmayan bilgilendirici içerik, hızlı web sitesi ve aylık rapor.',
-    'h1': 'Doktorlar ve klinikler için SEO: kurallara uygun, hastanın sorusunu cevaplayan bir site',
+    'guncelleme': '2026-12-28',
+    'title': 'Doktorlar İçin SEO Hizmeti ve Klinik SEO | Clickbait',
+    'description': 'Doktorlar ve klinikler için SEO hizmeti: tanıtım yönetmeliğine uygun, onayınızdan geçen içerik ve hızlı site. Kuralları okuyun, 3 soruda teklif isteyin.',
+    'h1': 'Doktorlar ve klinikler için SEO hizmeti: kurallara uygun, hastanın sorusunu cevaplayan bir site',
     'giris': 'Hekimler ve sağlık kuruluşları için reklam yolları sınırlı; hastalar ise hekimini, tedavisini ve muayenehanesini Google’da araştırıyor. Web sitenizi ve içeriklerinizi reklam dili kullanmadan, doğru ve bilgilendirici bir dille hazırlıyor, Google’da bulunmanız için teknik SEO’yu aynı ekipte yürütüyoruz.',
     'kapsam': 'Doktorlar ve klinikler için neler yapıyoruz?',
     'kartlar': [
@@ -578,7 +578,10 @@ SEKTORLER = [
       ('Ölçüm ve rapor', 'Sıralamaları izliyor, her ay neyin değiştiğini raporluyoruz.'),
     ],
     'metin': [
-      ('Doktorlar için SEO neden önemli?', 'Sağlık Bakanlığı’nın tanıtım ve bilgilendirme kuralları, hekimlerin ve sağlık kuruluşlarının açık ya da gizli reklam yapmasını yasaklıyor; sosyal medyada reklam, fiyat ve kampanya duyurusu, hasta teşekkürlerinin tanıtım amacıyla kullanılması da bu kapsamda. Öte yandan hastalar bir hekime gitmeden önce şikâyetini, tedavi seçeneklerini ve hekimin uzmanlığını Google’da araştırıyor. Bu yüzden doğru ve bilgilendirici bir web sitesiyle Google’da bulunmak, sağlık alanında en sağlam görünürlük yoludur. Önemli olan, sitedeki içeriğin tanıtım değil bilgilendirme diliyle yazılmasıdır.'),
+      ('Yönetmelik web sitesi ve arama motorları için ne diyor?', 'Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik 12 Kasım 2025’te yenilendi. [5. maddesine](https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm) göre hekimler ve sağlık tesisleri arama motorlarında **ücretli, sponsorlu ve öne çıkmaya yönelik olmamak şartıyla** yer alabilir. Arama motorlarında kullanılan anahtar kelimeler ve sonuç sayfasında görünen bilgiler de aynı ilkelere uymak zorundadır. Sitede bilgilerin **son güncelleme tarihi** ve site editörünün **iletişim bilgisi** açıkça yazmalıdır; ücret, indirim ve kampanya bilgisi verilemez. Bu yüzden SEO çalışmasını sıralama yarışı olarak değil, sitenin doğru, güncel ve teknik olarak sorunsuz olması için yürütüyoruz. “İlk sıraya çıkarırız” ya da “hasta getiririz” diyen bir teklif aldığınızda, bunun yönetmeliğe nasıl uyduğunu mutlaka sorun.'),
+      ('Klinik SEO ile tek hekimin sitesi arasında ne fark var?', 'Tek hekimin sitesinde konu hekimin kendisidir: uzmanlığı, eğitimi, ilgilendiği hastalıklar, muayenehane adresi ve sık sorulan sorular. Klinikte ise birden fazla hekim, bölüm ve bazen şube vardır. Bu yüzden her bölüm için ayrı bir bilgilendirme sayfası, her hekim için ayrı bir profil ve her şube için kendi adresi, telefonu ve çalışma saatleri gerekir. Hepsi tek sayfada toplandığında hem hasta aradığını bulamaz hem de Google hangi sayfanın hangi soruyu cevapladığını anlayamaz. Çalışmaya sayfa listesini çıkararak başlıyor, eksik ve birbirini tekrar eden sayfaları size gösteriyoruz.'),
+      ('Teklif istedikten sonra ne oluyor?', 'Önce kısa bir görüşme yapıyoruz: uzmanlık alanınız ne, siteniz var mı, sitede en çok neyi eksik buluyorsunuz? Siteniz varsa teknik durumunu ve kurallar açısından dikkat çeken ifadeleri inceliyoruz. Ardından yapılacak işleri, içerik sayısını, onay sürecini ve ücreti yazılı bir teklifte topluyoruz. İlk görüşme ücretsizdir ve sizi bir şeye bağlamaz. Sizden beklediğimiz en önemli şey, hazırladığımız tıbbi metinleri okuyup onaylamanızdır.'),
+      ('Doktorlar için SEO neden önemli?', 'Sağlık Bakanlığı’nın tanıtım ve bilgilendirme kuralları, hekimlerin ve sağlık kuruluşlarının açık ya da gizli reklam yapmasını yasaklıyor; sosyal medyada reklam, fiyat ve kampanya duyurusu, hasta teşekkürlerinin tanıtım amacıyla kullanılması da bu kapsamda. Öte yandan hastalar bir hekime gitmeden önce şikâyetini, tedavi seçeneklerini ve hekimin uzmanlığını Google’da araştırıyor. Bu yüzden doğru ve bilgilendirici bir web sitesi, hastanın aradığı cevabı sizden okumasını sağlar. Önemli olan, sitedeki içeriğin tanıtım değil bilgilendirme diliyle yazılmasıdır.'),
       ('Sağlık sitelerinde nelere dikkat ediyoruz?', 'Sitede fiyat, indirim ve kampanya bilgisi kullanmıyoruz. Hasta teşekkürlerini ve memnuniyet yorumlarını tanıtım amacıyla yayınlamıyoruz. “En iyi”, “garantili”, “kesin sonuç” gibi abartılı ya da yanıltıcı ifadeler yazmıyoruz. Önce-sonra görsellerini kuralların koşullarını karşılamadan kullanmıyoruz. Sitede yalnızca hekimin gerçek uzmanlık alanlarını anlatıyor, tıbbi bilgileri hekimin onayı olmadan yayınlamıyoruz. Hukuki danışmanlık vermiyoruz; tereddüt olan konularda tabip odanızın ve hukuk danışmanınızın görüşünü esas alıyoruz.'),
       ('Hastalar Google’da ne arıyor?', 'Hastaların aramaları genellikle üç türdür: bir şikâyet ya da hastalık hakkında bilgi (“diş eti çekilmesi neden olur?”), tedavi süreci hakkında sorular (“implant tedavisi kaç seans sürer?”) ve semt ile uzmanlık adıyla yapılan aramalar (“çayyolu diş hekimi”). İyi bir hekim sitesi bu üçünü de karşılar: uzmanlık alanlarını ve hekimi tanıtan sayfalar, hastaların sık sorduğu sorulara verilen doğru cevaplar, adres, ulaşım, çalışma saatleri ve tek dokunuşla arama. Bir sitede hangi sayfaların bulunması gerektiğini [kurumsal web sitesinde olması gereken 8 sayfa](/blog/kurumsal-web-sitesinde-olmasi-gereken-sayfalar/) yazımızda anlattık.'),
       ('Google sağlık sitelerine neden daha sıkı bakar?', 'Google, sağlık gibi insanların hayatını doğrudan etkileyen konulardaki sayfalarda içeriğin kim tarafından yazıldığına ve ne kadar güvenilir olduğuna özellikle dikkat eder. Bu yüzden sağlık sitelerinde yazıların hekimin adıyla ve uzmanlığıyla yayınlanması, güncelleme tarihinin görünmesi, bilgilerin doğru ve sade olması sıralamayı da etkiler. Sitenizdeki her yazıyı bu ölçütlere göre hazırlıyor, teknik tarafta da [teknik SEO kontrol listemizdeki](/blog/teknik-seo-kontrol-listesi/) maddeleri uyguluyoruz. SEO’nun nasıl çalıştığını ve ne zaman sonuç verdiğini [SEO nedir, ne zaman sonuç verir?](/blog/seo-nedir-ne-zaman-sonuc-verir/) yazımızda anlattık.'),
@@ -587,6 +590,8 @@ SEKTORLER = [
     'ilgili': ['seo-nedir-ne-zaman-sonuc-verir', 'teknik-seo-kontrol-listesi', 'kurumsal-web-sitesinde-olmasi-gereken-sayfalar', 'ankara-isletme-siteleri-arastirmasi-2026'],
     'sss': [
       ('Doktorlar SEO çalışması yaptırabilir mi?', 'Kurallar reklamı sınırlar; doğru ve objektif bilgilendirmeyi değil. Bu yüzden SEO çalışmasını reklam değil bilgilendirme diliyle yürütüyor, içeriklerin kurallara uygunluğunu yayından önce sizinle birlikte kontrol ediyoruz.'),
+      ('Doktorlar Google’a reklam verebilir mi?', 'Yönetmelik sponsorlu tanıtımı kural olarak yasaklıyor. Sağlık tesisleri için açılışı izleyen ilk bir ay ve Bakanlıkça kabul edilen yeni tıbbi yöntemler istisna; yetkili tesislerin yurt dışına yönelik sağlık turizmi tanıtımı ise ayrı kurallara bağlı. Durumunuzu reklam vermeden önce il sağlık müdürlüğüne ya da hukuk danışmanınıza sormanızı öneririz.'),
+      ('Doktorlar için SEO hizmetinin ücreti ne kadar?', 'Tek bir liste fiyatımız yok; ücret sitenin mevcut durumuna, bölüm ve hekim sayısına, hazırlanacak içerik miktarına ve yeni site gerekip gerekmediğine göre değişir. Bu sayfadaki 3 soruyu cevaplayıp gönderin, size kapsamı ve ücreti yazılı olarak iletelim.'),
       ('Sitede fiyat ve kampanya bilgisi verebilir miyim?', 'Sağlık hizmetlerinde fiyat ve kampanya duyurusu tanıtım kurallarıyla sınırlandığı için hekim ve klinik sitelerinde fiyat ve kampanya bilgisi kullanmıyoruz.'),
       ('Hasta yorumlarını sitede kullanabilir miyim?', 'Hasta teşekkürlerinin ve memnuniyet paylaşımlarının tanıtım amacıyla kullanılması yasaklandığı için sitede hasta yorumlarına yer vermiyoruz.'),
       ('Sağlık yazılarını kim yazıyor?', 'Taslakları biz hazırlıyoruz; tıbbi bilgiler sizin onayınızdan geçmeden yayınlanmıyor. Yazılar sizin adınız ve uzmanlığınızla yayınlanıyor.'),
@@ -799,6 +804,16 @@ TEKLIF_SECICI = {
                               ('Yaklaşık kaç ürününüz var?', False, ['50’den az', '50–500', '500’den fazla']), _ZAMAN],
   'ankara-reklam-ajansi': [('Hangi mecraları düşünüyorsunuz?', True, ['TV', 'Radyo', 'Açık hava', 'Google', 'Instagram ve Facebook', 'Siz önerin']),
                            ('Neyi tanıtacaksınız?', False, ['Markamı', 'Bir ürünü ya da kampanyayı', 'Konut ya da inşaat projesini']), _ZAMAN],
+  'doktorlar-icin-seo': [('Sizi en iyi hangisi anlatıyor?', False, ['Tek hekimim', 'Klinik ya da merkez', 'Diş kliniği']),
+                         ('Neye ihtiyacınız var?', True, ['Yeni web sitesi', 'Mevcut siteyi yenilemek', 'SEO çalışması', 'Bilgilendirici yazılar']), _ZAMAN],
+  'psikologlar-icin-web-sitesi': [('Sizi en iyi hangisi anlatıyor?', False, ['Tek başıma çalışıyorum', 'Terapi merkezi']),
+                                  ('Neye ihtiyacınız var?', True, ['Yeni web sitesi', 'Mevcut siteyi yenilemek', 'SEO çalışması', 'Bilgilendirici yazılar']), _ZAMAN],
+  'insaat-firmalari-icin-reklam-ajansi': [('Projeniz hangi aşamada?', False, ['Lansman öncesi', 'Satışta', 'Son daireler']),
+                                          ('Neye ihtiyacınız var?', True, ['Proje web sitesi', 'Google ve Instagram reklamı', 'Açık hava', 'TV ve radyo', 'Siz önerin']), _ZAMAN],
+  'egitim-kurumlari-icin-dijital-pazarlama': [('Kurumunuz hangisi?', False, ['Dil kursu', 'Kurs ya da akademi', 'Okul']),
+                                              ('Neye ihtiyacınız var?', True, ['Web sitesi', 'SEO', 'Google reklamı', 'Instagram reklamı']), _ZAMAN],
+  'oteller-icin-dijital-pazarlama': [('Tesisiniz hangisi?', False, ['Şehir oteli', 'Butik otel', 'Apart otel']),
+                                     ('Neye ihtiyacınız var?', True, ['Web sitesi', 'Doğrudan rezervasyon', 'Google ve Instagram reklamı', 'SEO']), _ZAMAN],
 }
 
 def teklif_secici(h):
