@@ -182,6 +182,28 @@ var GA_ID = 'G-3GSS5F5FTT';   // Google Analytics ölçüm kimliği
   document.querySelectorAll('form[data-form]').forEach(bagla);
 })();
 
+/* ---- "3 soruda teklif isteyin" kutusu: seçimleri WhatsApp mesajına ve alttaki formun not alanına yazar ---- */
+(function () {
+  document.querySelectorAll('[data-secici]').forEach(function (kutu) {
+    var wa = kutu.querySelector('[data-secici-wa]'), form = kutu.querySelector('[data-secici-form]'), not = document.getElementById('h-note'), son = '';
+    function secimler() {
+      return [].map.call(kutu.querySelectorAll('[data-soru]'), function (f) {
+        var d = [].map.call(f.querySelectorAll('input:checked'), function (i) { return i.value; });
+        return d.length ? f.dataset.soru + ' ' + d.join(', ') : '';
+      }).filter(Boolean).join('\n');
+    }
+    function yenile() {
+      var s = secimler();
+      wa.href = wa.href.split('?')[0] + '?text=' + encodeURIComponent(kutu.dataset.secici + (s ? '\n\n' + s : ''));
+      if (not && (!not.value.trim() || not.value === son)) { not.value = s; son = s; }   /* ziyaretçinin kendi yazdığının üzerine yazma */
+    }
+    kutu.addEventListener('change', yenile); yenile();
+    function olay(yol) { if (window.gtag) gtag('event', 'teklif_secici', { yol: yol, sayfa: location.pathname, secim: kutu.querySelectorAll('input:checked').length }); }
+    wa.addEventListener('click', function () { olay('whatsapp'); });
+    form.addEventListener('click', function () { olay('form'); var ad = document.getElementById('h-name'); if (ad) setTimeout(function () { ad.focus({ preventScroll: true }); }, 700); });
+  });
+})();
+
 /* ---- Ücretsiz site analizi penceresi ----
    Kendiliğinden açılma: sayfaya girdikten 6 sn sonra (çerez bandı açıksa, karar verilince).
    Kapatılırsa 7 gün, form gönderildiyse bir daha kendiliğinden açılmaz.

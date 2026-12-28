@@ -165,9 +165,9 @@ HIZMETLER = [
     ],
   },
   {
-    'adres': 'sosyal-medya-yonetimi', 'kisa': 'Sosyal medya yönetimi', 'renk': 'dark', 'guncelleme': '2026-11-16',
+    'adres': 'sosyal-medya-yonetimi', 'kisa': 'Sosyal medya yönetimi', 'renk': 'dark', 'guncelleme': '2026-12-28',
     'title': 'Ankara Sosyal Medya Ajansı ve Yönetimi | Clickbait',
-    'description': 'Ankara sosyal medya ajansı: aylık içerik planı, post, story ve reels tasarımı, paylaşım takvimi ve raporlama. Instagram ve LinkedIn’de markanızın sesi oluyoruz.',
+    'description': 'Ankara sosyal medya ajansı: içerik planı, tasarım, reels, çekim ve aylık rapor. Paylaşım sayısı teklifte yazar, onayınız olmadan yayın yapılmaz. Teklif isteyin.',
     'h1': 'Ankara sosyal medya ajansı: planlı, tutarlı ve markanıza ait içerikler',
     'giris': 'Her ay hedeflerinize göre bir içerik planı hazırlıyor, tasarımları üretiyor, paylaşımları takvime göre yayınlıyor ve ay sonunda sonuçları raporluyoruz. Ankara’daki markalarla yüz yüze, Türkiye genelindeki markalarla online çalışıyoruz.',
     'kartlar': [
@@ -185,6 +185,9 @@ HIZMETLER = [
       ('Rapor ve iyileştirme', 'Ay sonunda sonuçları paylaşıp bir sonraki ayın planını güncelliyoruz.'),
     ],
     'metin': [
+      ('Sosyal medya ajansından hangi kapsamda hizmet almalısınız?', 'İhtiyaç üç düzeyde toplanır. **Hesabınız düzenli ve güncel görünsün yeter** diyorsanız tek platform, aylık plan ve görsel ağırlıklı paylaşımlar işinizi görür. **Sosyal medyadan mesaj ve randevu bekliyorsanız** markaya özel şablonlar, kaydırmalı gönderiler ve kısa videolar gerekir. **Rekabetin yoğun olduğu bir sektördeyseniz ya da birden fazla şubeniz veya projeniz varsa** düzenli çekim, birden fazla platform ve sponsorlu reklam birlikte planlanmalıdır. Gereğinden büyük bir kapsamla başlamanızı istemeyiz: ilk görüşmede hedefinizi dinliyor, size uyan düzeyi ve ayda kaç paylaşım yapılacağını teklife yazıyoruz. Ücretin nelere göre değiştiğini [sosyal medya yönetimi fiyatları](/blog/sosyal-medya-yonetimi-ucreti/) yazımızda anlattık.'),
+      ('Teklif istedikten sonra ne oluyor?', 'Önce kısa bir görüşme yapıyoruz: işiniz ne, müşteriniz kim, sosyal medyadan ne bekliyorsunuz? Hesabınız varsa birlikte bakıyoruz. Ardından kapsamı, paylaşım sayısını, onay sürecini ve aylık ücreti yazılı bir teklifte topluyoruz. Kabul ederseniz ilk ayın içerik planı ve tasarımları onayınıza geliyor. İlk görüşme ücretsizdir ve sizi bir şeye bağlamaz. Görüşmeyi Çayyolu’ndaki ofisimizde yüz yüze ya da online yapabiliriz.'),
+      ('Ajansla çalışınca size ne iş kalır?', 'Her gün ne paylaşacağınızı düşünmezsiniz. Sizden beklediğimiz üç şey var: ay başında kampanya ve yeniliklerinizi bize söylemek, hazırladığımız planı ve tasarımları onaylamak, bir de işinizin içinden fotoğraf ya da bilgi paylaşmak. Çekim gerekiyorsa gününü önceden birlikte belirliyoruz. Sosyal medyadan gelen fiyat ve randevu sorularına kimin cevap vereceğini de baştan konuşuyoruz; çünkü geç cevaplanan mesaj, iyi hazırlanmış bir paylaşımın emeğini boşa çıkarır.'),
       ('Ankara’da sosyal medya yönetimini nasıl yürütüyoruz?', 'Her ay markanızın o ayki hedefini belirleyerek başlıyoruz: bilinirlik mi, etkileşim mi, yoksa mesaj ve randevu gibi talepler mi? Ardından önemli tarihleri ve kampanyalarınızı takvime işliyor, 3–5 içerik başlığı belirliyor ve ayın paylaşımlarını tarih, format ve konuya göre bir takvimde topluyoruz. Metinler ve tasarımlar ay başlamadan hazırlanıp tek seferde onayınıza sunuluyor; onaylanan içerikler takvime göre yayınlanıyor. Bu süreci örnek bir takvimle [aylık sosyal medya içerik planı nasıl hazırlanır?](/blog/aylik-sosyal-medya-icerik-plani/) yazımızda anlattık.'),
       ('Ay sonunda neyi raporluyoruz?', 'Takipçi sayısından çok işe yarayan ölçülere bakıyoruz: içeriklerin kaç kişiye ulaştığı, kaç kez kaydedilip paylaşıldığı, profil ziyaretleri ve sosyal medyadan gelen mesaj ve talepler. En iyi sonuç veren konu ve formatları bir sonraki ayın planında artırıyor, işe yaramayanları azaltıyoruz. İçeriklerinizi daha fazla kişiye ulaştırmak isterseniz sponsorlu paylaşımları [Ankara Instagram reklam ajansı](/ankara-instagram-reklam-ajansi/) hizmetimizle aynı plana ekliyoruz.'),
       ('Instagram ve LinkedIn’de aynı içerik mi paylaşılıyor?', 'Hayır. Aynı konu iki platformda farklı bir biçimde anlatılıyor. Instagram’da görsel, kısa video ve story ağırlıklı, daha samimi bir dil kullanıyoruz; amaç markanızı yakından tanıtmak ve mesaj ya da randevu almak. LinkedIn’de ise karar vericilere ve iş ortaklarına konuşuyoruz: şirket haberleri, projeler, ekip ve uzmanlığınızı gösteren yazılar ön planda. Örneğin yeni bir hizmet duyurusu Instagram’da kısa bir reels, LinkedIn’de nedenini ve kimlere uygun olduğunu anlatan bir paylaşım olarak hazırlanıyor. Bütün tasarımlar aynı renk, yazı tipi ve şablonlarla üretildiği için markanız iki platformda da tanınır kalıyor; şablonların nasıl hazırlandığını [kurumsal kimlik nedir?](/blog/kurumsal-kimlik-nedir/) yazımızda anlattık.'),
@@ -193,6 +196,9 @@ HIZMETLER = [
     'sss': [
       ('Hangi platformlarda hizmet veriyorsunuz?', 'Ağırlıklı olarak Instagram ve LinkedIn’de çalışıyoruz. Markanıza uygunsa diğer platformlar için de plan hazırlıyoruz.'),
       ('İçerikleri yayından önce görebilir miyiz?', 'Evet. Aylık plan ve tasarımlar onayınıza sunulur, yalnızca onaylanan içerikler yayınlanır.'),
+      ('Sosyal medya yönetimi aylık ücreti ne kadar?', 'Tek bir liste fiyatımız yok; ücret platform sayısına, aylık paylaşım ve video sayısına, çekim gerekip gerekmediğine ve reklam yönetiminin dahil olup olmadığına göre değişir. Bu sayfadaki 3 soruyu cevaplayıp gönderin, size kapsamı ve ücreti yazılı bir teklifle iletelim.'),
+      ('Hesap şifremizi vermemiz gerekiyor mu?', 'Instagram ve Facebook için şifre paylaşmak yerine Meta Business üzerinden bize yetki verebilirsiniz. Hesap sizin kalır, yetkiyi istediğiniz zaman kaldırabilirsiniz.'),
+      ('Hesabımız yok ya da uzun süredir boş, yine de başlayabilir miyiz?', 'Evet. Önce profil bilgilerini, görselleri ve iletişim düğmelerini düzenliyor, ardından ilk ayın içerik planına geçiyoruz.'),
       ('Ayda kaç paylaşım yapılıyor?', 'Paylaşım sayısı hedeflerinize ve seçtiğiniz pakete göre belirlenir; teklifte net sayıyı yazıyoruz.'),
       ('Sponsorlu reklamlar dahil mi?', 'Sponsorlu paylaşımları dijital pazarlama hizmetimiz kapsamında yönetiyoruz. İki hizmeti birlikte alabilirsiniz.'),
       ('Ankara’daki sosyal medya ajansları arasında nasıl seçim yapmalıyım?', 'Ajansın yönettiği gerçek hesaplara bakın; aylık plan ve onay süreci olup olmadığını, kapsamın ve paylaşım sayılarının yazılı olduğunu, mesaj ve yorumlara kimin cevap vereceğini ve hesapların sizin adınıza kalacağını kontrol edin. Ayrıntılı listeyi blogumuzdaki “Sosyal medya ajansı seçerken dikkat edilmesi gereken 9 şey” yazısında topladık.'),
@@ -771,6 +777,56 @@ def wa_adresi(mesaj=WA_GENEL): return WHATSAPP + '?text=' + urllib.parse.quote(m
 def wa_hizmet(h): return wa_adresi(f'Merhaba, {WA_HIZMET[h["adres"]]} için teklif almak istiyorum.')
 def wa_yazi(y): return wa_adresi(f'Merhaba, sitenizdeki “{y["baslik"]}” yazısından geliyorum, {cagri_konusu(y)[3]} hakkında bilgi almak istiyorum.')
 
+# "3 soruda teklif isteyin" kutusu: (soru, birden çok seçilebilir mi, seçenekler). Yalnızca gerçekten verilen hizmetleri yaz.
+# Seçimler site.js'te (data-secici) WhatsApp mesajına ve sayfa altındaki formun not alanına yazılır.
+_ZAMAN = ('Ne zaman başlamak istersiniz?', False, ['Hemen', 'Bu ay içinde', 'Birkaç ay içinde', 'Önce fiyat almak istiyorum'])
+TEKLIF_SECICI = {
+  'sosyal-medya-yonetimi': [('Hangi hesaplar yönetilecek?', True, ['Instagram', 'LinkedIn', 'Diğer', 'Henüz hesabımız yok']),
+                            ('Neye ihtiyacınız var?', True, ['İçerik planı ve tasarım', 'Reels ve kısa video', 'Fotoğraf ve video çekimi', 'Sponsorlu reklam']), _ZAMAN],
+  'web-tasarim': [('Nasıl bir site istiyorsunuz?', False, ['Kurumsal site', 'E-ticaret sitesi', 'Mevcut sitemi yenilemek']),
+                  ('Neler hazır?', True, ['Logo', 'Metinler', 'Fotoğraflar', 'Henüz hiçbiri']), _ZAMAN],
+  'yapay-zeka-danismanligi': [('Ne yapmak istiyorsunuz?', True, ['Ekibime eğitim', 'Bir iş sürecini hızlandırmak', 'Nereden başlayacağımı öğrenmek']),
+                              ('Ekibiniz kaç kişi?', False, ['1–10', '11–50', '50’den fazla']), _ZAMAN],
+  'yazilim-ve-mobil-uygulama': [('Ne yaptırmak istiyorsunuz?', True, ['iOS ve Android uygulama', 'Web yazılımı ya da CRM', 'Programları birbirine bağlamak']),
+                                ('Hangi aşamadasınız?', False, ['Fikir aşamasında', 'Ne istediğim yazılı', 'Mevcut yazılımım var']), _ZAMAN],
+  'ankara-seo': [('Şu anki durumunuz hangisi?', False, ['Google’da çıkmıyorum', 'Sıralamam düştü', 'Çıkıyorum ama talep gelmiyor', 'Sitem henüz yok']),
+                 ('Müşteriniz nerede?', False, ['Ankara', 'Türkiye geneli']), _ZAMAN],
+  'ankara-google-ads-ajansi': [('Daha önce Google reklamı verdiniz mi?', False, ['Hayır, ilk kez', 'Evet, kendim verdim', 'Evet, bir ajansla']),
+                               ('Reklamdan ne bekliyorsunuz?', True, ['Telefon ve WhatsApp', 'Form ve teklif talebi', 'Online satış']), _ZAMAN],
+  'ankara-instagram-reklam-ajansi': [('Reklamdan ne bekliyorsunuz?', True, ['Mesaj ve randevu', 'Online satış', 'Daha çok kişinin tanıması']),
+                                     ('Reklam görselleri hazır mı?', False, ['Hazır', 'Siz hazırlayın']), _ZAMAN],
+  'ankara-e-ticaret-sitesi': [('Hangisi size uyuyor?', False, ['Yeni mağaza açıyorum', 'Mevcut mağazamı yeniliyorum']),
+                              ('Yaklaşık kaç ürününüz var?', False, ['50’den az', '50–500', '500’den fazla']), _ZAMAN],
+  'ankara-reklam-ajansi': [('Hangi mecraları düşünüyorsunuz?', True, ['TV', 'Radyo', 'Açık hava', 'Google', 'Instagram ve Facebook', 'Siz önerin']),
+                           ('Neyi tanıtacaksınız?', False, ['Markamı', 'Bir ürünü ya da kampanyayı', 'Konut ya da inşaat projesini']), _ZAMAN],
+}
+
+def teklif_secici(h):
+    sorular = TEKLIF_SECICI.get(h['adres'])
+    if not sorular: return ''
+    def soru(i, metin, coklu, secenekler):
+        tur = 'checkbox' if coklu else 'radio'
+        cipler = ''.join(f'<label class="cursor-pointer"><input type="{tur}" name="ts{i}" value="{e(x)}" class="peer sr-only"><span class="inline-flex min-h-[44px] items-center rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition-colors hover:border-slate-900 peer-checked:border-[#111315] peer-checked:bg-[#111315] peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-sky-500 peer-focus-visible:ring-offset-2">{e(x)}</span></label>' for x in secenekler)
+        ek = ' <span class="font-medium text-slate-500">(birden çok seçebilirsiniz)</span>' if coklu else ''
+        return f'<fieldset data-soru="{e(metin)}"><legend class="text-sm md:text-base font-bold text-slate-900">{i}. {e(metin)}{ek}</legend><div class="mt-3 flex flex-wrap gap-2">{cipler}</div></fieldset>'
+    return f'''
+<!-- ▼▼▼▼▼ BÖLÜM: TEKLİF SEÇİCİ — BAŞLANGIÇ ▼▼▼▼▼ -->
+<section class="pt-10 md:pt-14 bg-white" aria-labelledby="teklif-secici">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div data-secici="Merhaba, {e(WA_HIZMET[h['adres']])} için teklif almak istiyorum." class="rounded-[32px] bg-[#fafafa] border border-slate-200 p-6 md:p-10">
+      <h2 id="teklif-secici" class="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">3 soruda teklif isteyin</h2>
+      <p class="mt-2 max-w-2xl text-base text-slate-600 leading-relaxed">Size uyanları seçin, mesajınızı biz hazırlayalım. Göndermeden önce okuyup değiştirebilirsiniz.</p>
+      <div class="mt-7 grid gap-7">{''.join(soru(i, *q) for i, q in enumerate(sorular, 1))}</div>
+      <div class="mt-8 flex flex-wrap items-center gap-3">
+        <a data-secici-wa class="inline-flex min-h-[48px] items-center justify-center px-6 py-3 rounded-full text-xs font-bold tracking-wider text-black bg-[#D8F83C] hover:bg-[#c7e92e] transition-colors" href="{wa_hizmet(h)}" target="_blank" rel="noopener">WHATSAPP’TAN TEKLİF İSTE</a>
+        <a data-secici-form class="inline-flex min-h-[48px] items-center justify-center px-6 py-3 rounded-full text-xs font-bold tracking-wider text-white bg-[#111315] hover:bg-black transition-colors" href="#teklif">BENİ ARAYIN</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ▲▲▲▲▲ BÖLÜM: TEKLİF SEÇİCİ — BİTİŞ ▲▲▲▲▲ -->
+'''
+
 def alt_bilgi(wa=None):
     wa = wa or wa_adresi()
     hiz = ''.join(f'<li><a class="hover:text-slate-900" href="/{h["adres"]}/">{e(h["kisa"])}</a></li>' for h in HIZMETLER)
@@ -1114,7 +1170,7 @@ def hizmet_sayfasi(h):
   </div>
 </section>
 <!-- ▲▲▲▲▲ BÖLÜM: KISACA — BİTİŞ ▲▲▲▲▲ -->
-
+{teklif_secici(h)}
 <!-- ▼▼▼▼▼ BÖLÜM: NELER YAPIYORUZ — BAŞLANGIÇ ▼▼▼▼▼ -->
 <section class="py-20 md:py-28 bg-white" aria-labelledby="neler">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
