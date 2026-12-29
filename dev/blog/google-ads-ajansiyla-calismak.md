@@ -97,7 +97,7 @@ Raporda yalnızca tıklama, gösterim ve tıklama oranı varsa bu rapor size iş
 6. Sözleşmenin süresi ne, çalışmayı bırakmak istersem ne olur?
 7. Benim sektörüme ya da bütçe ölçeğime benzer hangi hesapları yönetiyorsunuz?
 
-Ajans seçerken sorulacak soruların daha geniş bir listesini [sosyal medya ajansı](/blog/sosyal-medya-ajansi-secerken-dikkat-edilmesi-gerekenler/) ve [SEO firması](/blog/seo-firmasi-secerken-sorulacak-sorular/) seçimiyle ilgili yazılarımızda bulabilirsiniz; çoğu Google Ads ajansı için de geçerlidir.
+Ajans seçerken sorulacak soruların daha geniş bir listesini [sosyal medya ajansı](/blog/sosyal-medya-ajansi-secerken-dikkat-edilmesi-gerekenler/) ve [SEO firması](/blog/seo-firmasi-secerken-sorulacak-sorular/) seçimiyle ilgili yazılarımızda bulabilirsiniz; çoğu Google Ads ajansı için de geçerlidir. Reklamla birlikte organik sonuçlarda da ilerlemek istiyorsanız [Ankara SEO ajansı olarak nasıl çalıştığımıza](/ankara-seo/) bakabilirsiniz.
 
 ## Sık sorulan sorular
 

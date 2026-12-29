@@ -292,8 +292,8 @@ HIZMETLER = [
 ANKARA = [
   {
     'adres': 'ankara-seo', 'kisa': 'Ankara SEO', 'ust': 'dijital-pazarlama', 'renk': 'blue',
-    'title': 'Ankara SEO Ajansı | Aylık SEO Hizmeti | Clickbait', 'guncelleme': '2026-11-23',
-    'description': 'Ankara SEO hizmeti: teknik SEO, yerel SEO, Google İşletme Profili ve içerikle sitenizi Google’da öne çıkarmak için çalışıyoruz. Her ay şeffaf rapor.',
+    'title': 'Ankara SEO Ajansı | Gerçek Sonuçlarla SEO Hizmeti | Clickbait', 'guncelleme': '2026-12-29',
+    'description': 'Ankara SEO ajansı Clickbait’te SEO çalışmanızı kurucumuz bizzat yürütür. Yönettiğimiz sitelerin Search Console sonuçlarını görün, kalem kalem teklif alın.',
     'h1': 'Ankara SEO ajansı: Google’da sizi arayan müşteriler sizi bulsun',
     'giris': 'Sitenizin teknik altyapısını düzeltiyor, müşterilerinizin Ankara’da ve Türkiye genelinde gerçekten aradığı kelimelere göre içerik planlıyor, Google İşletme Profilinizi güçlendiriyoruz. Her ay neyin değiştiğini sade bir raporla paylaşıyoruz.',
     'kapsam': 'Ankara SEO ajansı olarak neler yapıyoruz?',
@@ -312,6 +312,8 @@ ANKARA = [
       ('Ölçüm ve iyileştirme', 'Sıralamaları izliyor, yükselmeye yakın sayfaları güçlendiriyoruz.'),
     ],
     'metin': [
+      ('“Ankara SEO” aramasında kendi sitemizde ne oldu?', 'Size önereceğimiz çalışmayı önce kendi sitemizde yapıyoruz. Bu sayfa “ankara seo” aramasında 16–22 Kasım 2026 haftasında ortalama 34. sıradaydı; 21–27 Aralık haftasında ortalaması 7. sıra oldu (kaynak: kendi Search Console verimiz). Arada sayfadaki sonuç verilerini yeniledik, sayfanın başlığını netleştirdik ve sitedeki ilgili yazıları bu sayfaya bağladık. Dürüst olmak gerekirse aynı haftalarda Google’ın genel algoritma güncellemeleri de vardı; yükselişin tamamını kendimize yazamayız ve sıralar her gün değişir. Kendi sitemizi nasıl takip ediyorsak sizinkini de öyle takip ediyoruz: her ay aynı aramaları ölçüyor, yükseleni de düşeni de rapora yazıyoruz.'),
+      ('Teklif istediğinizde ne oluyor?', '[Kısa formu doldurmanız](#teklif) ya da WhatsApp’tan sitenizin adresini yazmanız yeterli. Önce sitenizi inceliyoruz: teknik durumu, Google’da hangi aramalarda göründüğü ve aynı aramalardaki rakipleriniz. Sizden iki şeyi öğrenmek istiyoruz: en çok hangi hizmetinize müşteri arıyorsunuz ve müşterileriniz Ankara’da mı, Türkiye genelinde mi? Ardından gördüklerimizi sizinle konuşuyor, her ay neler yapılacağını kalem kalem yazan bir teklif hazırlıyoruz. SEO yerine reklamla başlamanız daha doğruysa bunu da açıkça söylüyoruz.'),
       ('Ankara’da SEO neden ayrı bir çalışma ister?', 'Birisi “Ankara diş kliniği” ya da “Çayyolu emlak ofisi” diye aradığında Google sonuçları arayanın konumuna göre sıralar. Bu yüzden Ankara’da hizmet veren bir işletme için SEO yalnızca web sitesinden ibaret değildir: Google İşletme Profili, müşteri yorumları, adres ve telefon bilgilerinin her yerde aynı olması da sıralamayı etkiler. Çalışmaya bu yerel sinyallerle başlıyor, ardından Türkiye genelinde aranan kelimelere geçiyoruz. Profilinizi nasıl güçlendireceğinizi [Google İşletme Profili rehberimizde](/blog/google-isletme-profili-ile-yerel-aramalarda-one-cikmak/) anlattık.'),
       ('Ankara’daki işletme sitelerinde en sık gördüğümüz eksikler', 'Ekim 2026’da Ankara’da 18 sektörden 101 işletme sitesini aynı yöntemle inceledik. Sitelerin yalnızca %9’u Google’ın mobil hız testinde 90 ve üzeri puan aldı; %87’sinde sayfanın ana içeriği telefonda 4 saniyeden geç yükleniyor. Ana sayfaların %26’sında konuyu söyleyen ana başlık (H1) yok, %10’unda Google’da görünen açıklama yazılmamış, %42’sinde işletme bilgisini Google’a bildiren yapılandırılmış veri bulunmuyor. Bu eksiklerin çoğu büyük bir yenileme gerektirmeden düzeltilebilir; SEO çalışmamıza da genellikle bunlarla başlıyoruz. Tüm bulgular ve yöntem [Ankara İşletme Siteleri Araştırması 2026](/blog/ankara-isletme-siteleri-arastirmasi-2026/) sayfasında.'),
       ('SEO mu, Google Ads mi?', 'Google Ads ile reklam verdiğiniz sürece üst sıralarda görünürsünüz; bütçe bittiğinde görünürlük de durur. SEO ise organik sonuçlarda kalıcı bir yer edinmek için yapılan çalışmadır: sonuç vermesi zaman alır ama tıklama başına ödeme yapmazsınız. Çoğu işletmeye ikisini birlikte yürütmeyi, reklamdan gelen verilerle SEO önceliklerini belirlemeyi öneriyoruz. Farkları [Google Ads mi SEO mu?](/blog/google-ads-mi-seo-mu/) yazımızda karşılaştırdık; reklam tarafı için [Ankara Google Ads ajansı](/ankara-google-ads-ajansi/) sayfamıza bakabilirsiniz.'),
@@ -324,7 +326,7 @@ ANKARA = [
     ],
     'sss': [
       ('SEO ne kadar sürede sonuç verir?', 'İlk iyileşmeler genellikle birkaç ay içinde görülmeye başlar. Rekabetin yüksek olduğu kelimelerde bu süre uzar. Sitenizin mevcut durumuna bakıp size gerçekçi bir takvim veriyoruz.'),
-      ('SEO fiyatları neye göre belirlenir?', 'Sitenizin teknik durumu, hedeflediğiniz kelimelerin sayısı ve rekabeti, ne kadar içerik üretileceği fiyatı belirler. Denetimden sonra kalem kalem teklif hazırlıyoruz.'),
+      ('Ankara’da SEO fiyatları ne kadar?', 'Ankara’da SEO için tek bir fiyat yoktur; her işletmenin sitesi ve hedefi farklıdır. Fiyatı sitenizin teknik durumu, hedeflediğiniz kelimelerin sayısı ve rekabeti ile her ay üretilecek içerik belirler. Bu yüzden önce sitenizi inceliyor, sonra kalem kalem teklif veriyoruz. Teklifleri karşılaştırırken nelere bakacağınızı blogumuzdaki “SEO hizmeti ücretini neler belirler?” yazısında anlattık.'),
       ('Sitemizi siz yapmadınız, yine de SEO yapabilir misiniz?', 'Evet. Önce mevcut sitenin altyapısını inceliyoruz. Düzeltilmesi gereken teknik sorunları raporluyor, sitenizi yapan ekiple ya da doğrudan biz düzenliyoruz.'),
       ('Yerel SEO nedir?', 'İşletmenizin “Ankara” ya da “yakınımdaki” gibi konum içeren aramalarda ve Google Haritalar’da görünmesi için yapılan çalışmadır. Google İşletme Profili, müşteri yorumları ve tutarlı iletişim bilgileri bu çalışmanın temelidir.'),
       ('Ankara’da SEO uzmanı mı, SEO ajansı mı?', 'Clickbait Dijital’de SEO çalışmalarını ajansın kurucusu Şakir Yavuz bizzat yürütüyor. Böylece bir SEO uzmanıyla doğrudan çalışırken tasarım, içerik ve reklam ihtiyaçlarınız için ajans ekibinden de destek alırsınız.'),
@@ -334,14 +336,14 @@ ANKARA = [
     ],
     'ilgili': ['seo-nedir-ne-zaman-sonuc-verir', 'teknik-seo-kontrol-listesi', 'geo-nedir-yapay-zeka-aramalarinda-gorunmek', 'seo-firmasi-secerken-sorulacak-sorular', 'ankara-isletme-siteleri-arastirmasi-2026'],
     'sonuclar': {
-      'donem': '22 Ağustos – 21 Kasım 2026 (son 3 ay)',
+      'donem': '28 Eylül – 27 Aralık 2026 (son 3 ay)',
       'siteler': [
-        {'ad': 'Active English', 'tur': 'Dil kursu · Ankara', 'adres': 'https://active-languages.com/', 'tiklama': '13.100', 'gosterim': '1,98 milyon', 'konum': '7,3',
-         'not': 'Adında “Ankara” geçen 526 farklı aramada görünüyor.', 'ornek': [('ankara dil kursları fiyatları', '2,3'), ('ankara ingilizce kursu fiyatları', '2,6'), ('ankara ispanyolca kursu', '5,9')]},
-        {'ad': 'Psychology Times', 'tur': 'Psikoloji yayını · Türkiye geneli', 'adres': 'https://psychologytimes.com.tr/', 'tiklama': '33.300', 'gosterim': '1,76 milyon', 'konum': '7,8',
-         'not': '1.000’den fazla farklı aramada görünüyor.', 'ornek': [('psychology times', '1,1'), ('pembe fil deneyi', '1,9'), ('psikolog feyzanur gündüz', '5,1')]},
-        {'ad': 'Rojin Nazik', 'tur': 'Psikolog · Ankara', 'adres': 'https://www.psikologrojinnazik.com/', 'tiklama': '1.000', 'gosterim': '46.800', 'konum': '13,5',
-         'not': 'Yerel bir psikolog sitesi; Ankara’daki psikolog ve terapi aramalarında görünüyor.', 'ornek': [('ankara aile terapisi fiyatları', '5,4'), ('ankara çift terapisi', '8,0'), ('ankara psikolog fiyatları', '11,0')]},
+        {'ad': 'Active English', 'tur': 'Dil kursu · Ankara', 'adres': 'https://active-languages.com/', 'tiklama': '43.100', 'gosterim': '5,12 milyon', 'konum': '6,8',
+         'not': 'Bir önceki 3 ayda (29 Haziran – 27 Eylül) 6.470 tıklama almıştı. Artışın çoğu dil öğrenme içeriklerinden geldi; site ayrıca adında “Ankara” geçen 483 farklı aramada görünüyor.', 'ornek': [('ankara dil kursları fiyatları', '2,2'), ('ankara ingilizce kursu fiyatları', '2,7'), ('ankara ispanyolca kursu', '6,7')]},
+        {'ad': 'Psychology Times', 'tur': 'Psikoloji yayını · Türkiye geneli', 'adres': 'https://psychologytimes.com.tr/', 'tiklama': '62.600', 'gosterim': '4,68 milyon', 'konum': '6,9',
+         'not': '1.000’den fazla farklı aramada görünüyor.', 'ornek': [('psychology times', '1,1'), ('metakognisyon', '3,2'), ('yeniden doğuş yöntemi', '3,5')]},
+        {'ad': 'Rojin Nazik', 'tur': 'Psikolog · Ankara', 'adres': 'https://www.psikologrojinnazik.com/', 'tiklama': '1.390', 'gosterim': '68.700', 'konum': '11,8',
+         'not': 'Yerel bir psikolog sitesi; Ankara’daki psikolog ve terapi aramalarında görünüyor.', 'ornek': [('ankara aile terapisi fiyatları', '4,4'), ('ankara çift terapisi', '6,2'), ('ankara psikolog fiyatları', '9,7')]},
       ],
     },
   },
@@ -1199,7 +1201,7 @@ def hizmet_sayfasi(h):
 </section>
 <!-- ▲▲▲▲▲ BÖLÜM: NELER YAPIYORUZ — BİTİŞ ▲▲▲▲▲ -->
 
-{metin_bolumu}{projeler_bolumu(h)}{sonuclar_bolumu(h)}{araclar_bolumu(h)}{uzman_bolumu(h)}
+{sonuclar_bolumu(h)}{metin_bolumu}{projeler_bolumu(h)}{araclar_bolumu(h)}{uzman_bolumu(h)}
 <!-- ▼▼▼▼▼ BÖLÜM: SÜREÇ VE NEDEN BİZ — BAŞLANGIÇ ▼▼▼▼▼ -->
 <section class="pb-20 md:pb-28 bg-white" aria-labelledby="surec">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-6">
