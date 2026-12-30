@@ -21,7 +21,7 @@ Dönüşüm, ziyaretçinin sitenizde sizin için değerli bir işi tamamlamasıd
 - **Form gönderimi:** Teklif, randevu ya da geri arama formu.
 - **Telefon araması:** Sitedeki numaraya dokunarak arama ya da reklamdaki arama düğmesi.
 - **WhatsApp mesajı:** "WhatsApp'tan yazın" düğmesine tıklama.
-- **Satın alma:** E-ticaret sitesinde tamamlanan sipariş.
+- **Satın alma:** [E-ticaret sitesinde](/ankara-e-ticaret-sitesi/) tamamlanan sipariş.
 - **Diğer:** Katalog indirme, bülten kaydı, yol tarifi alma.
 
 Reklamın amacı tıklama değil, bu işlerden biridir. Dönüşüm takibi de reklam paneline "bu tıklama bir talebe dönüştü" bilgisini geri gönderir.

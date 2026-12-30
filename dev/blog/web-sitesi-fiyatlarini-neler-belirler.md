@@ -20,7 +20,7 @@ Fiyatı en çok belirleyen şey, nasıl bir site istediğinizdir:
 
 - **Tanıtım sitesi:** Birkaç sayfadan oluşan, işletmenizi, hizmetlerinizi ve iletişim bilgilerinizi anlatan site.
 - **Kurumsal web sitesi:** Çok sayıda hizmet sayfası, referanslar, blog, birden fazla dil gibi bölümler içeren daha kapsamlı site.
-- **E-ticaret sitesi:** Ürün yönetimi, sepet, ödeme, kargo ve stok gibi işlevler içerir; kurulumu ve bakımı daha fazla emek ister.
+- **E-ticaret sitesi:** Ürün yönetimi, sepet, ödeme, kargo ve stok gibi işlevler içerir; kurulumu ve bakımı daha fazla emek ister. Neleri kapsadığını [e-ticaret sitesi kurulumu](/ankara-e-ticaret-sitesi/) sayfamızda anlattık.
 - **Özel yazılım gerektiren site:** Randevu sistemi, üye girişi, teklif hesaplayıcı ya da başka bir yazılımla entegrasyon gibi özel işlevler.
 
 Listede aşağı indikçe hem kurulum süresi hem de sonraki bakım ihtiyacı artar.
