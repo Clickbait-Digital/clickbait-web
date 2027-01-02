@@ -69,7 +69,7 @@ Tam bir kurumsal kimlik kılavuzu yaptırmıyor olsanız bile, logonun nasıl ku
 - Hangi zeminlerde hangi hâlinin (renkli, beyaz, siyah) kullanılacağı.
 - Yapılmaması gerekenler: logoyu esnetmek, renklerini değiştirmek, gölge eklemek, öğelerin yerini değiştirmek.
 
-Logonun yanında renk, yazı tipi ve şablonları da kapsayan daha geniş bir sistem istiyorsanız [kurumsal kimlik nedir, neleri kapsar?](/blog/kurumsal-kimlik-nedir/) yazımız işinize yarar.
+Logonun yanında renk, yazı tipi ve şablonları da kapsayan daha geniş bir sistem istiyorsanız [kurumsal kimlik nedir, neleri kapsar?](/blog/kurumsal-kimlik-nedir/) yazımız işinize yarar; kapsamı birlikte belirlemek isterseniz [Ankara'da kurumsal kimlik tasarımı](/kreatif-hizmetler/) sayfamıza bakabilirsiniz.
 
 ## 9. Kullanım haklarının yazılı olması
 

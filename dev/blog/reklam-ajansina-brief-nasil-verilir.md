@@ -61,7 +61,7 @@ Kampanyanın ne zaman yayında olması gerektiğini, sabit tarihleri (açılış
 
 ### 9. Zorunlular ve yasaklar
 
-Logo kullanımı, kurumsal renkler ve yazı tipleri, kullanılması zorunlu yasal metinler, sektörünüze özel reklam kuralları ve kesinlikle kullanılmasını istemediğiniz ifadeler. Marka kılavuzunuz varsa ekleyin; yoksa logonuzun ve kurumsal kimlik dosyalarınızın son hâllerini paylaşın. Hangi dosyaların gerektiğini [logo tasarlatırken teslim almanız gereken dosyalar](/blog/logo-tasarim-teslim-dosyalari/) yazımızda listeledik.
+Logo kullanımı, kurumsal renkler ve yazı tipleri, kullanılması zorunlu yasal metinler, sektörünüze özel reklam kuralları ve kesinlikle kullanılmasını istemediğiniz ifadeler. Marka kılavuzunuz varsa ekleyin; yoksa logonuzun ve kurumsal kimlik dosyalarınızın son hâllerini paylaşın. Hangi dosyaların gerektiğini [logo tasarlatırken teslim almanız gereken dosyalar](/blog/logo-tasarim-teslim-dosyalari/) yazımızda listeledik. Henüz bir kılavuzunuz yoksa [kurumsal kimlik ve logo tasarımı](/kreatif-hizmetler/) çalışmasını kampanyadan önce planlamak, reklam görsellerinin dağınık görünmesini önler.
 
 ### 10. Başarı ölçütü ve onay süreci
 

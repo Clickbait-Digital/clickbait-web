@@ -82,7 +82,7 @@ Yeni logoyu yalnızca beyaz bir sayfanın ortasında değerlendirmeyin. Instagra
 
 ### 4. Kullanım kurallarını yazın
 
-Yeni logonun yatay, dikey ve simge sürümlerini, renk kodlarını, çevresinde bırakılacak boşluğu ve yapılmaması gereken kullanımları kısa bir kılavuzda toplayın. Böylece yeni logo, eskisi gibi zamanla farklı sürümlere bölünmez.
+Yeni logonun yatay, dikey ve simge sürümlerini, renk kodlarını, çevresinde bırakılacak boşluğu ve yapılmaması gereken kullanımları kısa bir kılavuzda toplayın. Böylece yeni logo, eskisi gibi zamanla farklı sürümlere bölünmez. Kılavuzda neler bulunması gerektiğini [kurumsal kimlik çalışmaları](/kreatif-hizmetler/) sayfamızda anlattık.
 
 ## Yeni logoya geçiş planı
 
